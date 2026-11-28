@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CFA Sınavlarına Hazırlık — İbrahim Ethem Afacan</title>
-  <meta name="description" content="CFA nedir, üç seviyede neler sorulur ve CFA unvanı için hangi şartlar aranır.">
+  <meta name="description" content="CFA nedir, Level I sınavının yapısı, konuları ve ağırlıkları, ücretler, burslar, çalışma süresi, kaynaklar ve geçme puanı.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="İbrahim Ethem Afacan">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="CFA Sınavlarına Hazırlık">
-  <meta property="og:description" content="CFA nedir, üç seviyede neler sorulur ve CFA unvanı için hangi şartlar aranır.">
+  <meta property="og:description" content="CFA nedir, Level I sınavının yapısı, konuları ve ağırlıkları, ücretler, burslar, çalışma süresi, kaynaklar ve geçme puanı.">
   <meta property="og:url" content="https://ibrahimethemafacan.com/calisma-masasi/cfa-sinavlari/">
   <meta property="og:image" content="https://ibrahimethemafacan.com/img/og-calisma-masasi.png">
   <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ibrahim___ethem">
   <meta name="twitter:title" content="CFA Sınavlarına Hazırlık">
-  <meta name="twitter:description" content="CFA nedir, üç seviyede neler sorulur ve CFA unvanı için hangi şartlar aranır.">
+  <meta name="twitter:description" content="CFA nedir, Level I sınavının yapısı, konuları ve ağırlıkları, ücretler, burslar, çalışma süresi, kaynaklar ve geçme puanı.">
   <meta name="twitter:image" content="https://ibrahimethemafacan.com/img/og-calisma-masasi.png">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
@@ -36,6 +36,16 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="İEA">
   <script src="/pwa.js" defer></script>
+<style>
+.cfa-toc{display:flex;flex-wrap:wrap;gap:.4rem;margin:1.25rem 0 .5rem}
+.cfa-toc a{font-family:var(--sans);font-size:.8125rem;font-weight:600;padding:.3rem .65rem;border:1px solid var(--rule);border-radius:999px;text-decoration:none;color:var(--ink,inherit)}
+.cfa-tbl{overflow-x:auto;margin:1rem 0}
+.cfa-tbl table{border-collapse:collapse;width:100%;font-family:var(--sans);font-size:.875rem}
+.cfa-tbl th,.cfa-tbl td{text-align:left;padding:.5rem .7rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.cfa-tbl th{font-weight:700;font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+.prose h3{font-family:var(--sans);font-size:1rem;font-weight:700;margin:1.5rem 0 .35rem}
+.prose h2[id]{scroll-margin-top:1rem}
+</style>
 </head>
 <body>
   <header class="site-head">
@@ -57,31 +67,162 @@
     <article class="prose">
       <p class="calc-note"><a href="/calisma-masasi/">← Çalışma Masası</a></p>
       <h1>CFA Sınavlarına Hazırlık</h1>
-      <p>CFA (Chartered Financial Analyst), ABD merkezli CFA Institute'un verdiği, yatırım analizi ve portföy yönetimi alanında dünyanın en tanınan mesleki unvanıdır. 3 seviyeden oluşur.</p>
-      <p><strong>Level I:</strong> Temel kavramlar ve araçlar (etik, quant, ekonomi, finansal raporlama, kurumsal finans, hisse, sabit getirili, türev, alternatifler, portföy). Çoktan seçmeli.</p>
-      <p><strong>Level II:</strong> Varlık değerleme ve analiz uygulaması. Vaka bazlı çoktan seçmeli.</p>
-      <p><strong>Level III:</strong> Portföy yönetimi ve servet planlaması. Vaka bazlı sorular ve yazılı (essay) cevaplar.</p>
+      <p>CFA (Chartered Financial Analyst), ABD merkezli CFA Institute'un verdiği, yatırım analizi ve portföy yönetimi alanında dünyanın en tanınan mesleki unvanıdır. Üç seviyeli bir sınav sürecinden oluşur. Bu sayfa unvanın ne olduğunu, Level I sınavının yapısını, konularını, maliyetini ve nasıl hazırlanılacağını özetler.</p>
 
-      <h2>Charterholder nedir?</h2>
-      <p>Üç sınavı geçmek tek başına yetmez. CFA unvanı için ayrıca en az üç yıla yayılan 4.000 saatlik uygun iş deneyimi, CFA Institute üyeliği ve etik kurallara bağlılık şartı aranıyor. Hepsini tamamlayan kişi isminin yanına "CFA" yazabilir.</p>
-      <p>Türkiye'de yaklaşık 400 kişi CFA unvanına sahiptir.</p>
+      <nav class="cfa-toc" aria-label="Sayfa içeriği">
+        <a href="#nedir">CFA unvanı</a><a href="#kimler">Kimler için, SPL farkı</a><a href="#seviyeler">Seviyeler</a><a href="#yapi">Sınav yapısı</a><a href="#konular">Konular ve ağırlıklar</a><a href="#hesap">Hesap makinesi</a><a href="#ucret">Ücretler</a><a href="#burs">Burslar</a><a href="#calisma">Çalışma planı</a><a href="#kaynak">Kaynaklar</a><a href="#gecme">Geçme puanı</a><a href="#master">Yüksek lisansla karşılaştırma</a><a href="#site">Çalışma setleri</a>
+      </nav>
 
-      <h2>Bu sitede</h2>
-      <p>Çalışma Masası'nda CFA Level 1 müfredatının on konu alanının tamamı yayında:</p>
+      <h2 id="nedir">CFA unvanı nasıl alınır?</h2>
+      <p>Üç sınavı geçmek tek başına yetmez. CFA unvanı için ayrıca en az üç yıla yayılan 4.000 saatlik uygun iş deneyimi, CFA Institute üyeliği ve etik kurallara bağlılık şartı aranır. Hepsini tamamlayan ve yıllık üyelik aidatını ödeyen kişi isminin yanına "CFA" yazabilir; bu kişilere charterholder denir.</p>
+      <p>Üyeler aynı zamanda bulundukları bölgenin yerel topluluğuna (society) katılır. Türkiye'de bu topluluk CFA Society Istanbul'dur. Türkiye'de yaklaşık 400 kişi CFA unvanına sahiptir.</p>
+      <p>Sınav ABD merkezlidir ama yalnızca ABD'de çalışmak için değildir; içerik uluslararasıdır. ABD etkisi en çok muhasebe konularında hissedilir: müfredat, ABD muhasebe standartları (US GAAP) ile uluslararası standartları (IFRS) yan yana işler ve aradaki farkları sorar.</p>
+
+      <h2 id="kimler">Kimler alır? SPL lisanslarından farkı</h2>
+      <p>CFA sahipleri en çok araştırma analistliği, portföy yönetimi ve kurumsal finans alanlarında çalışır. Bunun yanında muhasebe, risk yönetimi, merkez bankası ve düzenleyici kurumlar gibi alanlarda da CFA sahibi kişiler vardır.</p>
+      <div class="cfa-tbl"><table>
+        <tr><th></th><th>SPL lisansları</th><th>CFA</th></tr>
+        <tr><td>Kapsam</td><td>Ulusal (Türkiye)</td><td>Uluslararası</td></tr>
+        <tr><td>Zorunluluk</td><td>Sermaye piyasası kurumlarında belirli unvan ve görevler için şart</td><td>Yasal şart değil; yetkinliği gösteren bir unvan</td></tr>
+        <tr><td>Dil</td><td>Türkçe</td><td>İngilizce</td></tr>
+        <tr><td>İçerik</td><td>Türkiye mevzuatı ağırlıklı</td><td>Yatırım analizi ve portföy yönetimi; ülke mevzuatı yok</td></tr>
+      </table></div>
+      <h3>CFA, SPL lisansının yerine geçer mi?</h3>
+      <p>Herkes için değil. SPL'nin açıkladığı denklik, lisanslama tebliğinin (VII-128.7) 26. maddesine dayanır ve iki gruptan birine girenleri kapsar: <strong>yabancı uyruklular</strong> ya da <strong>yurt dışında finansal piyasalarda en az 3 yıl çalıştığını belgeleyenler</strong>. Bu kişiler, diğer şartları da sağlamak kaydıyla, uluslararası belgelerine karşılık gelen lisansla çalışabilir:</p>
+      <div class="cfa-tbl"><table>
+        <tr><th>Belge</th><th>Karşılık gelen SPL lisansı</th></tr>
+        <tr><td>CFA Level 1</td><td>Sermaye Piyasası Faaliyetleri Düzey 1</td></tr>
+        <tr><td>CFA Level 2</td><td>Sermaye Piyasası Faaliyetleri Düzey 2</td></tr>
+        <tr><td>CFA Level 3</td><td>Sermaye Piyasası Faaliyetleri Düzey 3 ve/veya Türev Araçlar</td></tr>
+      </table></div>
+      <p>Türkiye'de yaşayan ve yurt dışında 3 yıllık finans deneyimi olmayan bir aday için CFA sınavını geçmek SPL lisansı kazandırmaz; lisansa tabi bir görevde çalışmak için SPL sınavlarına ayrıca girmek gerekir. Tabloda yer almayan belgeler için başvuru SPL'ye yapılır, Kurul değerlendirir ve sonucu bülteninde duyurur.</p>
+      <p class="calc-note">Kaynak: SPL, "Yabancı Belgeler ve Denkliği Kabul Edilen / Çalışma Hakkı Verilen Lisanslar". Başvurudan önce güncel şartları SPL'den teyit edin.</p>
+
+      <h2 id="seviyeler">Seviyeler</h2>
+      <div class="cfa-tbl"><table>
+        <tr><th>Seviye</th><th>Odak</th><th>Soru tarzı</th><th>Yılda</th></tr>
+        <tr><td>Level I</td><td>Temel kavramlar ve araçlar</td><td>Bağımsız çoktan seçmeli sorular</td><td>4 dönem</td></tr>
+        <tr><td>Level II</td><td>Varlık değerleme ve analiz uygulaması</td><td>Vaka metnine bağlı çoktan seçmeli sorular</td><td>3 dönem</td></tr>
+        <tr><td>Level III</td><td>Portföy yönetimi ve servet planlaması</td><td>Vaka bazlı sorular ve yazılı (essay) cevaplar</td><td>2 dönem</td></tr>
+      </table></div>
+      <p>Level I ve Level II aynı on konu alanını işler; seviye ilerledikçe ayrıntı, soru tarzı ve konu ağırlıkları değişir. Level III'te ağırlık portföy yönetimine kayar ve aday bir uzmanlık yolu (portföy yönetimi, özel piyasalar ya da özel servet yönetimi) seçer.</p>
+
+      <h2 id="yapi">Level I sınav yapısı</h2>
       <ul>
-        <li><a href="/calisma-masasi/cfa-level-1/english-for-the-exam/">English for the Exam (sınava yönelik İngilizce)</a></li>
-        <li><a href="/calisma-masasi/cfa-level-1/ethical-and-professional-standards/">Ethical and Professional Standards</a> (%10–15)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/quantitative-methods/">Quantitative Methods</a> (%11–14)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/economics/">Economics</a> (%6–9)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/financial-statement-analysis/">Financial Statement Analysis</a> (%11–14)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/corporate-issuers/">Corporate Finance</a> (%6–9)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/equity-investments/">Equities</a> (%11–14)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/fixed-income/">Fixed Income</a> (%11–14)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/derivatives/">Derivatives and Risk Management</a> (%6–9)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/alternative-investments/">Alternative Investments</a> (%6–9)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/portfolio-management/">Portfolio Construction</a> (%8–12)</li>
-        <li><a href="/calisma-masasi/cfa-level-1/mock-exam/">Full Mock Exam (180 soru, iki oturum)</a></li>
+        <li><strong>180 soru</strong>, iki oturumda 90'ar soru. Her oturum <strong>135 dakika</strong>; soru başına yaklaşık 90 saniye.</li>
+        <li>Oturumlar arasında isteğe bağlı bir ara vardır.</li>
+        <li>Sorular <strong>üç şıklıdır</strong> ve yanlış cevap doğruyu götürmez; hiçbir soru boş bırakılmamalıdır.</li>
+        <li>Sınav bilgisayar başında, sınav merkezinde yapılır ve dili İngilizcedir.</li>
+        <li>Yılda dört dönem vardır: <strong>Şubat, Mayıs, Ağustos, Kasım</strong>.</li>
+        <li>Level I'de sorular çoğunlukla doğrudandır: konuyu bilip bilmediğinizi ölçer. Uzun vaka metinleri Level II'de başlar.</li>
       </ul>
+      <p>1. oturumda Ethics, Quantitative Methods, Economics, Financial Statement Analysis ve Corporate Finance; 2. oturumda Equities, Fixed Income, Derivatives and Risk Management, Alternative Investments ve Portfolio Construction sorulur.</p>
+
+      <h2 id="konular">Konular ve ağırlıklar</h2>
+      <p>Aşağıdaki ağırlıklar Şubat 2027'den itibaren geçerlidir. CFA Institute tek bir yüzde değil, aralık açıklar. Her konunun adı o konunun çalışma sayfasına gider.</p>
+      <div class="cfa-tbl"><table>
+        <tr><th>Konu</th><th>Ağırlık</th><th>Tür</th></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/ethical-and-professional-standards/">Ethical and Professional Standards</a></td><td>%10–15</td><td>Sözel</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/quantitative-methods/">Quantitative Methods</a></td><td>%11–14</td><td>Sayısal</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/economics/">Economics</a></td><td>%6–9</td><td>Karma</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/financial-statement-analysis/">Financial Statement Analysis</a></td><td>%11–14</td><td>Karma</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/corporate-issuers/">Corporate Finance</a></td><td>%6–9</td><td>Karma</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/equity-investments/">Equities</a></td><td>%11–14</td><td>Karma</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/fixed-income/">Fixed Income</a></td><td>%11–14</td><td>Sayısal</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/derivatives/">Derivatives and Risk Management</a></td><td>%6–9</td><td>Sayısal</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/alternative-investments/">Alternative Investments</a></td><td>%6–9</td><td>Sözel</td></tr>
+        <tr><td><a href="/calisma-masasi/cfa-level-1/portfolio-management/">Portfolio Construction</a></td><td>%8–12</td><td>Karma</td></tr>
+      </table></div>
+      <p class="calc-note">Kasım 2026'ya kadar olan sınavlarda Ethics %15–20, Quantitative Methods %6–9 idi. Şubat 2027'de dört konunun adı da değişti: Corporate Issuers → Corporate Finance, Equity Investments → Equities, Derivatives → Derivatives and Risk Management, Portfolio Management → Portfolio Construction.</p>
+
+      <h3>Ethical and Professional Standards</h3>
+      <p>Kolay sanılır ama hafife alınmaması gereken bir konudur. Altı maddelik Code of Ethics ile yedi standart ve alt başlıklarından oluşur. Sorular kısa senaryolardır: bir davranışın ihlal olup olmadığını ve doğru davranışın ne olduğunu sorar. Ezber yetmez; Standards of Practice Handbook'taki örnek vakaları okumak ve çok soru çözmek gerekir. Sınava yakın bir dönemde tekrar edilmesi önerilir.</p>
+      <h3>Quantitative Methods</h3>
+      <p>Finans matematiğinin temelidir: paranın zaman değeri, getiri ölçümü, olasılık, örnekleme, hipotez testleri ve basit doğrusal regresyon. Çoklu regresyon Level II'de gelir. İstatistik ya da iktisat altyapısı olanlar için büyük ölçüde tekrardır; soru çözerek rahat ilerlenir. Şubat 2027'den itibaren sınavdaki ağırlığı belirgin biçimde arttı.</p>
+      <h3>Economics</h3>
+      <p>Başlangıç ve orta düzey iktisat: piyasa yapıları (tam rekabet, monopolcü rekabet, oligopol, monopol), iş çevrimleri, öncü ve gecikmeli göstergeler, para ve maliye politikası, uluslararası ticaret ve döviz kurları. İktisat dersi almamış olanlar da okuyup soru çözerek yapabilir.</p>
+      <h3>Financial Statement Analysis</h3>
+      <p>Çoğu adayın en çok zorlandığı konudur. İki nedeni var. Birincisi, muhasebe geçmişi olmayanlar bilanço, gelir tablosu ve nakit akış tablosunun kalemlerini, oranları ve tablolar arasındaki bağlantıları sıfırdan öğrenmek zorundadır. İkincisi, US GAAP ile IFRS arasındaki farklar (kiralama, stoklar, amortisman, değer düşüklüğü gibi kalemlerde) yoğun ezber ister. Türkiye'de uygulanan TFRS, IFRS ile uyumludur; bu konuda Türkiye'den gelen adayın avantajı vardır.</p>
+      <h3>Corporate Finance</h3>
+      <p>Şirketin kendisine bakar: kurumsal yönetim, işletme sermayesi ve likidite, yatırım kararları (NPV, IRR), sermaye yapısı ve sermaye maliyeti. Sözel ve sayısal kısımları dengelidir. İş hayatında şirket analizi yapanların en çok kullandığı konulardan biridir.</p>
+      <h3>Equities</h3>
+      <p>Hisse senedi piyasalarının işleyişi, endekslerin nasıl hesaplandığı (fiyat ağırlıklı, eşit ağırlıklı, piyasa değeri ağırlıklı), piyasa etkinliği, sektör ve şirket analizi, değerleme modelleri (temettü iskonto, çarpanlar).</p>
+      <h3>Fixed Income</h3>
+      <p>En yoğun ve en sayısal konulardan biridir; en çok zaman ayrılması gereken yer çoğu zaman burasıdır. Tahvil özellikleri, fiyatlama, getiri ölçüleri ve spread'ler, vade yapısı, durasyon ve konveksite, kredi analizi ve menkul kıymetleştirme. Türkiye'de günlük işte az karşılaşılan pek çok kavram içerdiği için erken başlamakta fayda var.</p>
+      <h3>Derivatives and Risk Management</h3>
+      <p>Forward, futures, swap ve opsiyonların mantığı, arbitraja dayalı fiyatlama ve değerleme. Altyapısı olanlar soru çözerek hızla ilerler; olmayanlar için mantık oturana kadar zaman alır, oturduktan sonra konu kısadır.</p>
+      <h3>Alternative Investments</h3>
+      <p>Geleneksel dışı yatırımları tanıtır: özel sermaye (private equity), girişim sermayesi, kaldıraçlı satın alma, gayrimenkul, altyapı, emtia ve doğal kaynaklar, hedge fonlar, dijital varlıklar. Büyük ölçüde sözeldir ve nispeten rahat bir konudur; sayısal kısmı ücret hesaplarıdır.</p>
+      <h3>Portfolio Construction</h3>
+      <p>CFA programının varlık nedenlerinden biridir ve sonraki seviyelerde ağırlığı artar. Portföy riski ve getirisi, çeşitlendirme, beta ve CAPM, yatırım politikası beyanı, davranışsal önyargılar ve risk yönetimi. Portföy yönetimini kariyer olarak isteyip istemediğinizi anlamak için iyi bir göstergedir.</p>
+
+      <h2 id="hesap">Finansal hesap makinesi</h2>
+      <p>Sınavda yalnızca iki modele izin verilir: <strong>Texas Instruments BA II Plus</strong> (Professional dahil) ve <strong>Hewlett Packard 12C</strong> (Platinum ve yıl dönümü sürümleri dahil). Başka hesap makinesi sınava alınmaz.</p>
+      <p>Net bugünkü değer, iç verim oranı, tahvil fiyatı ve istatistik hesaplarının tamamı bu makineyle yapılır. Çalışmaya ilk günden hesap makinesiyle başlayın; tuşlara hâkim olmak sınavda dakikalar kazandırır.</p>
+
+      <h2 id="ucret">Ücretler</h2>
+      <div class="cfa-tbl"><table>
+        <tr><th>Seviye</th><th>Erken kayıt</th><th>Normal kayıt</th></tr>
+        <tr><td>Level I</td><td>1.140 USD</td><td>1.490 USD</td></tr>
+        <tr><td>Level II</td><td>1.140 USD</td><td>1.490 USD</td></tr>
+        <tr><td>Level III</td><td>1.240 USD</td><td>1.590 USD</td></tr>
+      </table></div>
+      <ul>
+        <li>Bu tutarlar Şubat 2026 ve sonrasındaki sınavlar için açıklanan ücretlerdir; vergi eklenebilir.</li>
+        <li>Eskiden ilk kayıtta alınan 350 USD'lik tek seferlik kayıt ücreti kaldırıldı.</li>
+        <li>Üç seviyenin sınav ücretleri toplamı, kayıt dönemine göre yaklaşık 3.520–4.570 USD tutar.</li>
+        <li>Erken kayıt ile normal kayıt arasında 350 USD fark vardır; sınav dönemine karar verdiyseniz erken kaydolmak belirgin tasarruf sağlar.</li>
+      </ul>
+      <p class="calc-note">Ücretler ve kayıt tarihleri değişebilir. Kayıttan önce CFA Institute'un "Dates and Fees" sayfasını kontrol edin.</p>
+
+      <h2 id="burs">Burslar ve finansman</h2>
+      <div class="cfa-tbl"><table>
+        <tr><th>Burs</th><th>Kimler için</th><th>Sınav ücreti</th></tr>
+        <tr><td>Access Scholarship</td><td>Ücretin tamamını karşılamakta zorlananlar; yılda dört başvuru dönemi</td><td>400 USD</td></tr>
+        <tr><td>Student Scholarship</td><td>CFA Institute'a bağlı (affiliated) üniversitelerin öğrencileri</td><td>600 USD</td></tr>
+        <tr><td>Professor Scholarship</td><td>Üniversitelerde tam zamanlı öğretim üyeleri ve yöneticiler</td><td>İndirimli</td></tr>
+      </table></div>
+      <ul>
+        <li>Bursa <strong>sınava kaydolmadan önce</strong> başvurulur. Sonuç gelmeden kaydolan aday yüksek ücreti öder ve iade alamaz.</li>
+        <li>Bir kayıt için yalnızca bir bursa başvurulabilir.</li>
+        <li>Öğrenciyseniz üniversitenizin bağlı okul olup olmadığını ve okuldaki burs koordinatörünü öğrenin; başvuru tarihleri kaçırılmamalı.</li>
+        <li>Yerel topluluklar ve vakıflar zaman zaman ek destek (kurs, soru bankası, ücret iadesi) sağlar; CFA Society Istanbul'un duyurularını izleyin.</li>
+        <li>Çalışanlar için işveren sponsorluğu da yaygın bir seçenektir.</li>
+      </ul>
+
+      <h2 id="calisma">Çalışma planı</h2>
+      <ul>
+        <li>Yaygın tahmin seviye başına yaklaşık <strong>300 saat</strong>tir; altyapıya göre belirgin biçimde değişir.</li>
+        <li>İki ayda yoğun tempoyla geçenler vardır, ama çalışan biri için <strong>5–6 ay</strong> daha sağlıklı bir süredir.</li>
+        <li>Program kendi kendine çalışmaya (self-study) dayanır; zorunlu bir kurs yoktur.</li>
+        <li>Ağırlığı yüksek ve sayısal konulara (Fixed Income, Financial Statement Analysis, Quantitative Methods) erken başlayın.</li>
+        <li>Ethics'i sona bırakabilirsiniz, ama hafife almayın: sınava yakın dönemde okuyup bol soru çözmek en verimli yoldur.</li>
+        <li>Son haftaları süreli denemelere ayırın. Denemelerde <strong>%65–70</strong> bandı ve üstü güven verir.</li>
+        <li>İngilizcesi yeterli gelmeyenler için sınav dilini anlatan <a href="/calisma-masasi/cfa-level-1/english-for-the-exam/">English for the Exam</a> bölümü hazırladık.</li>
+      </ul>
+
+      <h2 id="kaynak">Kaynaklar</h2>
+      <ul>
+        <li><strong>Resmi kaynak:</strong> Sınava kayıtla birlikte CFA Institute'un Learning Ecosystem'i açılır: dijital müfredat, soru bankası ve deneme sınavları. Temel kaynak budur ve sınav soruları resmi müfredattan yazılır.</li>
+        <li><strong>Hazırlık şirketleri:</strong> Kaplan Schweser, UWorld, Mark Meldrum, AnalystPrep gibi kuruluşlar özet notlar, video anlatımlar ve ek soru bankaları sunar. Zorunlu değildir; müfredatı daha kısa sürede bitirmek isteyenler tercih eder.</li>
+        <li><strong>Ücretsiz kaynaklar:</strong> YouTube'da konu anlatan kanallar ve bu sitedeki çalışma setleri.</li>
+        <li><strong>Kendi defteriniz:</strong> Formülleri ve karıştırdığınız kavramları kendi cümlelerinizle yazdığınız bir defter, son hafta tekrarının en hızlı aracıdır.</li>
+      </ul>
+
+      <h2 id="gecme">Geçme puanı</h2>
+      <p>CFA Institute kaç doğruyla geçildiğini açıklamaz. Her sınav için bir asgari geçme puanı (Minimum Passing Score, MPS) belirlenir ve bu puan duyurulmaz. Adaya geçti ya da kaldı bilgisiyle birlikte konu bazında performansı gösterilir. Kesin bir eşik olmadığı için denemelerde %65–70'in üzerinde kalmak pratik bir hedef olarak kullanılır.</p>
+
+      <h2 id="master">Yüksek lisansla karşılaştırma</h2>
+      <p>İkisi birbirinin alternatifi olmak zorunda değildir. CFA çalışırken yürütülebilir ve maliyeti bir yüksek lisans programına göre düşüktür; yüksek lisans ise ağ, staj ve kariyer değişikliği imkânı sağlar. Yaygın bir görüş, öğrenciyken üç seviyeyi bitirmeye çalışmak yerine Level I ile alanları tanımanın ve sonraki seviyeleri iş deneyimiyle birlikte yürütmenin en güçlü birleşim olduğudur; unvan zaten iş deneyimi olmadan alınamaz.</p>
+
+      <h2 id="site">Çalışma Masası'ndaki CFA setleri</h2>
+      <p>Çalışma Masası'nda CFA Level 1'in on konu alanının tamamı yayında. Her konuda İngilizce notlar, çözümlü örnekler, İngilizce ve Türkçe açıklamalı terimler, üç şıklı çalışma soruları ve süreli deneme var.</p>
+      <ul>
+        <li><a href="/calisma-masasi/cfa-level-1/english-for-the-exam/">English for the Exam</a>: sınava yönelik İngilizce, 12 ünite</li>
+        <li>On konu: yukarıdaki tabloda her konunun adına tıklayın</li>
+        <li><a href="/calisma-masasi/cfa-level-1/mock-exam/">Full Mock Exam</a>: 180 soru, iki oturum, sınavdaki konu ağırlıklarıyla</li>
+      </ul>
+      <p class="calc-note">Bu sayfa ve sitedeki CFA materyalleri bağımsız çalışma kaynağıdır; CFA Institute ile bağlantılı değildir ve resmi müfredatın yerini tutmaz. Ücret, tarih ve kural bilgileri değişebilir; karar vermeden önce CFA Institute'un sitesinden doğrulayın.</p>
     </article>
   </main>
 
