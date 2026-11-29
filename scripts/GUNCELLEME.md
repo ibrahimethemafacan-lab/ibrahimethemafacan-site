@@ -14,6 +14,7 @@ Depo: `ibrahimethemafacan-lab/ibrahimethemafacan-site`, dal `main`, yerel kopya 
 - Her değişen sayfa için Playwright testi: pageerror yok, 390 px genişlikte `document.documentElement.scrollWidth` ≤ 390.
   Yerel sunucu: `npx -y http-server -p 8766 -s . -c-1 &`; kapatırken `pkill -f` KULLANMA (kabuğu öldürür);
   `for p in $(ps -eo pid,args | awk '/http-server -p 8766/{print $1}'); do kill $p; done`.
+- Arama motoru işaretlemesi: `python3 scripts/seo.py` her sayfanın <head>'ine canonical, açıklama ve yapısal veri (JSON-LD) bloğunu yazar, `sitemap.xml` ve `robots.txt` üretir. Sayfa üreten betikler (gundem.py, fonlar_build.py, cfa/build.py, cfa/mock.py) sonunda kendisi çağırır; elle yeni sayfa eklendiğinde ya da bir sayfanın başlığı/açıklaması değiştiğinde ayrıca çalıştır. Yalnızca bu betiğin çıktısını içeren commit'lerin mesajı `SEO:` ile başlamalı (site haritasındaki tarihler bu commit'leri saymaz).
 - `style.css` değişirse tüm html'lerde `style.css?v=` sürümünü artır. `index.html` değişince `python3 scripts/gundem.py` çalıştır (gündem bloğunu ve gundem/index.html'i yeniden üretir).
 - Veri kaynağı araçları: Matriks MCP `historicalData` (günlük kapanış), Fintables MCP `veri_sorgula` (fonlar, BTC), TCMB EVDS MCP `get_series_data`.
   EVDS "Too Many Requests" verirse 90 sn bekle, tek tek dene.

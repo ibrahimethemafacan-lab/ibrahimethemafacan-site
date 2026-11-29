@@ -208,3 +208,5 @@ if __name__ == '__main__':
     n = ana_sayfa(akis)
     arsiv(akis)
     print(f'ana sayfa: {n} kayıt · arşiv: {len(akis)} kayıt')
+    import subprocess, sys  # arama motoru işaretlemesini yenile (gundem/index.html ana sayfadan türetildiği için şart)
+    subprocess.run([sys.executable, os.path.join(KOK, 'scripts', 'seo.py')])

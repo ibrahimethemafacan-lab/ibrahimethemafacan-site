@@ -235,3 +235,7 @@ head=head.replace('  </style>','''    .oz-grid{display:grid;grid-template-column
 out='\n'.join([head,header,main,footer,script])
 open(SITE+'araclar/fonlar.html','w').write(out)
 print('ok',ytd_m,ytd_p)
+
+# arama motoru işaretlemesini (canonical, yapısal veri, site haritası) yenile
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'seo.py')])

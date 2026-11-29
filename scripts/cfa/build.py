@@ -252,3 +252,7 @@ hedef = KOK / f"calisma-masasi/cfa-level-1/{KONU['slug']}/index.html"
 hedef.parent.mkdir(parents=True, exist_ok=True)
 hedef.write_text(html, encoding="utf-8")
 print("yazıldı:", hedef.relative_to(KOK), f"{len(html)//1024} KB")
+
+# arama motoru işaretlemesini (canonical, yapısal veri, site haritası) yenile
+import subprocess as _sp, sys as _sys, os as _os
+_sp.run([_sys.executable, _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', 'seo.py')])
