@@ -102,3 +102,20 @@ Kullanıcının metnini aynen koy; yalnızca yazım hatası düzelt.
 2. Yeni ay TÜFE'si açıklandıysa `scripts/data/tufe.json` içine `"YYYY-AA": endeks` ekle (`TP.TUKFIY2025.GENEL`).
 3. `python3 scripts/kart_build.py` çalıştır; çıktıdaki son tarih ve aylık aralık beklenenle uyuşmalı.
 KK: son 4 hafta / 52 hafta önceki 4 hafta, nominal. KA: son 12 tam ay, haftalık tutar yedi güne eşit dağıtılıp takvim ayına toplanır, yıllık TÜFE ile arındırılır.
+
+## Makro: aylık seriler (`araclar/makro.html`, `var D`) — elle; ayın 15'i ve son haftası kontrol
+Otomatik betik bunlara dokunmaz. EVDS'de "Bitiş" tarihi sayfadaki son aydan yeniyse güncelle; pencere uzunluğunu koru (baştan bir ay düş).
+- `D.cari` — `TP.ODANA6.Q01` (milyon $ → milyar $, 2 hane). `m`: son 12 ay (geçmiş aylar revize olur, hepsini yeniden yaz), `r12`: 12 ay toplamı, `y` 2026* satırı: yılbaşından toplam.
+  Metinler: "(2026: Ocak–<Ay>)" ve "(Ocak–<Ay>)", kaynak notunda "krediler ve cari denge <Ay>".
+- `D.guven` — tüketici `TP.TG2.Y01`, reel kesim (mevsimsellikten arındırılmış) `TP.GY1.N2.MA`; `m` son 13 ay, `y` 2026* = yıl içi ortalama. KPI metni "Tüketici güveni, <Ay> 2026".
+- `D.pka` — Piyasa Katılımcıları Anketi `TP.PKAUO.` S01.D.U (ye), S01.E.U (t12), S01.I.U (ny), S04.H.U (pfye), S04.D.U (pf12), S05.B.U (usdye), S05.C.U (usd12); son 13 ay.
+  Metinler: pka-not "<Ay> 2026 anketinde" ve "<Ay>'da/de", KPI "…, <Ay> anketi".
+- Kredi — `TP.KREHACBS.A1` (bin TL): `D.para` 2026* satırında `kr` = yıllık % değişim, `krv` = trilyon TL; `D.kryoy` = aynı yüzde. Metin: "banka kredileri <Ay> sonuna kadar".
+- TÜFE — `D.para` 2026* `tf` = son yıllık TÜFE (scripts/data/tufe.json'dan), `rf` = ((1+pf/100)/(1+tf/100)−1)×100; metin "2026 reel faizi <Ay> itibarıyla".
+- Altın ETF akımları — `var ETF=[…]` aylık milyar $ (World Gold Council, Goldhub "Gold ETF Flows: <ay>", ayın ilk haftası); metinler "toplam altın varlığı <Ay> sonunda <ton> ton", "Ocak–<Ay> toplamı".
+- Paylaşım görseli `scripts/og/makro.html` (enflasyon beklentisi, tüketici güveni, cari denge) → render → `img/`; sayfadaki `og-makro.png?v=` sürümünü artır.
+
+## Muhteşem Yedili (`araclar/nasdaq.html`, `var D`) — cuma, piyasa güncellemesiyle birlikte
+Matriks `historicalData` barSource=nbbo, günlük: NVDA, AAPL, MSFT, GOOGL, AMZN, META, TSLA, QQQ için önceki güncelleme günü ve yeni günün kapanışı.
+Her seride 2026* değeri: usd = (1+eski usd)×(yeni/eski kapanış)−1; tl = (1+usd)×(USDTRY/42,9557)−1; cu ve ct = (1+2025 kümülatifi)×(1+usd ya da tl)−1.
+"Muhteşem Yedili (eşit ağırlık)" = yedi hissenin usd ve tl ortalaması. Sayfadaki tarih metinleri, `scripts/og/nasdaq.html` değerleri, görsel ve `og-nasdaq.png?v=`.
