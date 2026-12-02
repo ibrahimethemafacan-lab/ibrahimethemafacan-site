@@ -708,3 +708,32 @@ a.hub-i:hover b { color: var(--accent); }
 @media (min-width: 901px) {
   .hero-grid { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr) !important; grid-template-areas: "h h" "r hub"; gap: 32px 56px !important; }
 }
+
+/* Hallmark denetimi düzeltmeleri (2 Aralık 2026) */
+:root { --focus: #1A5FFF; }
+:root[data-theme="dark"] { --focus: #8AB4FF; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --focus: #8AB4FF; } }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+/* Telefonda başlık: logo ve tema düğmesi aynı satırda, menü altta */
+@media (max-width: 560px) {
+  .site-head .wrap { display: grid; grid-template-columns: 1fr auto; align-items: center; row-gap: 12px; }
+  .site-head .head-end { display: contents; }
+  .site-head .theme-toggle { grid-column: 2; grid-row: 1; }
+  .site-head .nav { grid-column: 1 / -1; }
+}
+/* En kalın 600 */
+main :is(b, strong), main .pos, main .neg, .chart svg text, .rt-tabs button, .cal-h button, .cal-g button.var,
+main .tools .tool .meta, main .tools .tool h3 .wt, .desk-h, .desk-sub a, .desk-tabs button, .konut-go, .jump a,
+.tabs button, details.tbl summary, .rk-row .vl, .zv .rk-row.em-row .nm, .seg button { font-weight: 600 !important; }
+/* Okuma genişliği */
+.calc-note, .desk-lede, .rt-foot, p.unit, .site-foot p { max-width: 65ch !important; }
+.cal-h button:focus-visible, .cal-g button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+@media (max-width: 380px) { .bubble { font-size: .95rem !important; } }
+/* Dokunma alanı */
+.seg button { min-height: 36px; }
+.cal-h button { width: 36px !important; height: 36px !important; }
+/* Çalışma Masası rehber bağlantıları hizalı */
+.bubble.alt { margin-left: 0 !important; }
+.bubble { text-wrap: balance; }
+@media (min-width: 821px) { .bubbles { flex-basis: 19.5rem !important; } }
+main .tools .tool h3, .prose h2 { text-wrap: balance; }
