@@ -1,7 +1,7 @@
 {
  "_not": "Getiriler ve Dünya piyasaları hesaplarının sabitleri. piyasa_guncelle.py okur ve günceller.",
- "son_tarih": "30 Kasım 2026",
- "og_v": 24,
+ "son_tarih": "1 Aralık 2026",
+ "og_v": 25,
  "getiriler": {
   "_not": "2025 sonu kapanışları (ytd tabanı) ve 2018 başından 2025 sonuna kümülatif getiri (%). bist/bist30: 2026 temettü düzeltme çarpanı ayrıca.",
   "y0": {
@@ -28,7 +28,7 @@
    "bist": 1.006,
    "bist30": 1.16
   },
-  "mevduat_ytd": 49.4,
+  "mevduat_ytd": 49.6,
   "tufe_ratio": 1.27507,
   "tufe_ay": "Ekim 2026",
   "konut_cum": 2800,
@@ -42,168 +42,169 @@
  },
  "dunya": {
   "_not": "y0: 2025-12 ay sonu; m0: içinde bulunulan ayın bir önceki ay sonu kapanışı; ay: m0'ın temsil ettiği ay etiketi. fx: para birimi başına [y0, m0]; tip m = USD başına (çarp), d = yabancı birim/USD (böl).",
-  "ay": "Kasım",
-  "onceki_ay": "Ekim",
-  "dow_notu": "30 Ekim",
+  "ay": "Aralık",
+  "onceki_ay": "Kasım",
+  "dow_notu": "30 Kasım",
   "varliklar": [
    [
     "S&P 500|ABD",
     "b",
     6905.4103,
-    7596.27519,
+    7345.17562,
     null
    ],
    [
     "Dow Jones|ABD",
     "b",
     48063.28906,
-    51770.31,
+    50823.73,
     null
    ],
    [
     "Nasdaq-100|ABD",
     "b",
     25249.84961,
-    28509.24023,
+    27065.42969,
     null
    ],
    [
     "DAX|Almanya",
     "b",
     24490.41016,
-    25822.10938,
+    25373.67969,
     "EUR"
    ],
    [
     "FTSE 100|İngiltere",
     "b",
     9931.37988,
-    10723.79004,
+    10695.16016,
     "GBP"
    ],
    [
     "CAC 40|Fransa",
     "b",
     8149.5,
-    7959.24023,
+    8150.10986,
     "EUR"
    ],
    [
     "Nikkei 225|Japonya",
     "b",
     50339.48047,
-    63290.10938,
+    60070.75,
     "JPY"
    ],
    [
     "KOSPI|Güney Kore",
     "b",
     4214.16992,
-    5730.74023,
+    5221.16992,
     "KRW"
    ],
    [
     "Şanghay|Çin",
     "b",
     3968.84009,
-    3599.02002,
+    3674.48999,
     "CNY"
    ],
    [
     "BIST 100|Türkiye",
     "b",
     11261.51953,
-    10759.55957,
+    11043.25977,
     "TRY"
    ],
    [
     "Altın|ons",
     "e",
     4313.39063,
-    3900.68994,
+    3637.13501,
     null
    ],
    [
     "Gümüş|ons",
     "e",
     71.08026,
-    49.2637,
+    44.0827,
     null
    ],
    [
     "Brent petrol|varil",
     "e",
     60.882,
-    113.14,
+    91.85699,
     null
    ],
    [
     "Dolar endeksi|DXY",
     "d",
     98.322,
-    101.917,
+    104.435,
     null
    ]
   ],
   "fx": {
    "EUR": [
     1.17521,
-    1.11697,
+    1.0884,
     "m"
    ],
    "GBP": [
     1.34476,
-    1.34007,
+    1.30421,
     "m"
    ],
    "JPY": [
     156.87601,
-    157.3985,
+    159.4745,
     "d"
    ],
    "KRW": [
     1444.64001,
-    1333.34998,
+    1325.27002,
     "d"
    ],
    "CNY": [
     6.9964,
-    6.66605,
+    6.6645,
     "d"
    ],
    "TRY": [
     42.9557,
-    49.94753,
+    50.81224,
     "d"
    ]
   },
-  "us10_son_ay": "2026-11"
+  "us10_son_ay": "2026-12",
+  "eski_ay": "Kasım"
  },
  "son_kapanis": {
-  "GLDGR": 5976.71143,
-  "XAGTRY": 2184.20825,
-  "USDTRY": 50.81224,
-  "XU100": 11043.25977,
-  "XU030": 13763.80957,
-  "NDX": 27065.42969,
-  "BTC": 58315.52,
-  "SPX500": 7345.17562,
-  "DJIC": 50823.73,
-  "DAX": 25373.67969,
-  "UKX": 10695.16016,
-  "PX1": 8150.10986,
-  "NIKX": 60070.75,
-  "KOSPI": 5221.16992,
-  "SHCOMP": 3674.48999,
-  "XAUUSD": 3637.13501,
-  "XAGUSD": 44.0827,
-  "BRENT": 91.85699,
-  "DXY": 104.435,
-  "USTBOND10Y": 4.93,
-  "EURUSD": 1.0884,
-  "GBPUSD": 1.30421,
-  "USDJPY": 159.4745,
-  "USDKRW": 1325.27002,
-  "USDCNY": 6.6645
+  "GLDGR": 5900.36328,
+  "XAGTRY": 2196.81201,
+  "USDTRY": 50.8333,
+  "XU100": 11140.62988,
+  "XU030": 13983.84961,
+  "NDX": 27523.76953,
+  "BTC": 60490.0,
+  "SPX500": 7400.52395,
+  "DJIC": 50935.32813,
+  "DAX": 25558.80078,
+  "UKX": 10785.38965,
+  "PX1": 8217.69043,
+  "NIKX": 60355.85156,
+  "KOSPI": 5284.58008,
+  "SHCOMP": 3653.21997,
+  "XAUUSD": 3610.2002,
+  "XAGUSD": 43.22065,
+  "BRENT": 94.15601,
+  "DXY": 104.721,
+  "USTBOND10Y": 5.06,
+  "EURUSD": 1.08589,
+  "GBPUSD": 1.30138,
+  "USDJPY": 160.89401,
+  "USDKRW": 1327.38989,
+  "USDCNY": 6.66355
  }
 }
