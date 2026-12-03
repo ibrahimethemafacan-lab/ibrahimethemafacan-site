@@ -19,12 +19,16 @@ jobs:
         run: |
           python3 scripts/tcmb_guncelle.py | tee sonuc.txt
           grep -q '^DEGISTI' sonuc.txt && echo "degisti=1" >> "$GITHUB_OUTPUT" || echo "degisti=0" >> "$GITHUB_OUTPUT"
+      - name: Yıl başından beri haftalık seriler (grafik verisi)
+        env:
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python3 scripts/tcmb_haftalik_json.py | tee sonuc2.txt
       - name: Yayınla
-        if: steps.run.outputs.degisti == '1'
         run: |
           git config user.name "tcmb-bot"
           git config user.email "noreply@ibrahimethemafacan.com"
-          git add araclar/makro.html
-          git commit -m "Makro: TCMB haftalık veriler (otomatik) — $(head -1 sonuc.txt)"
+          git add araclar/makro.html veriler/tcmb-haftalik.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Makro: TCMB haftalık veriler (otomatik) — $(head -1 sonuc.txt) / $(head -1 sonuc2.txt)"
           git pull --rebase origin main
           git push origin main
