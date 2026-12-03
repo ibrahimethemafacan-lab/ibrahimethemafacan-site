@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temel Finans Matematiği ve Değerleme Yöntemleri — Hap Not — İbrahim Ethem Afacan</title>
+  <meta name="description" content="Temel Finans Matematiği ve Değerleme Yöntemleri dersi için sınavdan önce okumalık hap not: en çok sorulan konular, ezber noktaları ve sınav tuzakları.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="İbrahim Ethem Afacan">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Temel Finans Matematiği ve Değerleme Yöntemleri — Hap Not">
+  <meta property="og:description" content="Temel Finans Matematiği ve Değerleme Yöntemleri dersi için sınavdan önce okumalık hap not: en çok sorulan konular, ezber noktaları ve sınav tuzakları.">
+  <meta property="og:url" content="https://ibrahimethemafacan.com/calisma-masasi/temel-finans-matematigi/hap-not/">
+  <meta property="og:image" content="https://ibrahimethemafacan.com/img/og-calisma-masasi.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ibrahim___ethem">
+  <meta name="twitter:title" content="Temel Finans Matematiği ve Değerleme Yöntemleri — Hap Not">
+  <meta name="twitter:description" content="Temel Finans Matematiği ve Değerleme Yöntemleri dersi için sınavdan önce okumalık hap not: en çok sorulan konular, ezber noktaları ve sınav tuzakları.">
+  <meta name="twitter:image" content="https://ibrahimethemafacan.com/img/og-calisma-masasi.png">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/favicon-192.png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <script src="/tema.js?v=1"></script>
+  <link rel="stylesheet" href="/style.css?v=20261124a">
+    <link rel="manifest" href="/manifest.webmanifest">
+  <script defer src="/sayac.js?v=2"></script>
+  <meta name="theme-color" content="#F5F8FC" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B1424" media="(prefers-color-scheme: dark)">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="İEA">
+  <script src="/pwa.js" defer></script>
+<style>
+.hap{max-width:46rem}
+.hap h1{margin-bottom:.4rem}
+.hap .hap-meta{font-family:var(--sans);font-size:14px;color:var(--muted);margin:0 0 1rem}
+.hap .hap-bar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1.6rem}
+.hap .hap-bar a,.hap .hap-bar button{font:600 14px var(--sans);height:38px;padding:0 14px;border-radius:8px;border:1px solid var(--rule);background:var(--panel);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;cursor:pointer}
+.hap .hap-bar button{background:var(--navy);border-color:var(--navy);color:#fff}
+:root[data-theme="dark"] .hap .hap-bar button{color:#06101F}
+.hap .toc{font-family:var(--sans);font-size:14px;border:1px solid var(--rule);border-radius:12px;padding:12px 16px;list-style:none;margin:0 0 2rem;background:var(--panel);columns:2 16rem;column-gap:2rem}
+.hap .toc li{margin:3px 0;break-inside:avoid}
+.hap .toc a{color:var(--ink);text-decoration:none}
+.hap .toc a:hover{color:var(--accent)}
+.hap h2{font-family:var(--sans);font-size:1.15rem;font-weight:600;color:var(--navy);border-top:2px solid var(--navy);padding-top:.7rem;margin:2.2rem 0 .8rem;scroll-margin-top:1rem}
+.hap h3{font-family:var(--sans);font-size:1rem;font-weight:600;margin:1.4rem 0 .4rem}
+.hap p,.hap li{font-size:1rem;line-height:1.6}
+.hap ul,.hap ol{padding-left:1.25rem;margin:.4rem 0 .9rem}
+.hap li{margin:.25rem 0}
+.hap strong{font-weight:600}
+.hap table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:14px;margin:.6rem 0 1.1rem;font-variant-numeric:tabular-nums}
+.hap th,.hap td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--rule)}
+.hap thead th{font-weight:600;color:var(--muted);border-bottom:1px solid var(--ink)}
+.hap .tw{overflow-x:auto}
+.hap .box{border:1px solid var(--rule);border-left:3px solid var(--navy);border-radius:8px;background:var(--panel);padding:10px 14px;margin:.9rem 0 1.1rem;font-family:var(--sans);font-size:14.5px}
+.hap .box p,.hap .box li{font-size:14.5px;line-height:1.55}
+.hap .box>b{display:block;font-size:12px;font-weight:600;color:var(--navy);margin-bottom:4px}
+.hap .box.tuzak{border-left-color:#C0392B}.hap .box.tuzak>b{color:#C0392B}
+.hap .box.formul{border-left-color:#0E8F7E}.hap .box.formul>b{color:#0E8F7E}
+.hap .box ul{margin:.2rem 0}
+.hap .son{font-family:var(--sans);font-size:13px;color:var(--muted);border-top:1px solid var(--rule);padding-top:1rem;margin-top:2.5rem}
+@media print{
+  @page{size:A4;margin:14mm 15mm 16mm}
+  .site-head,.site-foot,.hap .hap-bar,.hap .calc-note,.gc-sayac,.theme-toggle{display:none!important}
+  body{background:#fff!important;color:#000}
+  .wrap{max-width:none;padding:0}
+  .hap{max-width:none}
+  .hap h1{font-size:20pt;margin-top:0}
+  .hap p,.hap li{font-size:10.2pt;line-height:1.42}
+  .hap li{margin:1.5pt 0}
+  .hap th,.hap td{padding:3pt 5pt}
+  .hap .box{padding:6pt 9pt;margin:6pt 0 8pt}
+  .hap table,.hap .box,.hap .box p,.hap .box li{font-size:9pt}
+  .hap h2{font-size:12.5pt;margin:12pt 0 5pt;padding-top:5pt;break-after:avoid}
+  .hap h3{font-size:11pt;break-after:avoid}
+  .hap .box,.hap tr{break-inside:avoid}
+  .hap .toc{columns:2;font-size:9.5pt}
+  .hap a{color:inherit;text-decoration:none}
+}
+</style>
+<!-- seo:start -->
+  <link rel="canonical" href="https://ibrahimethemafacan.com/calisma-masasi/temel-finans-matematigi/hap-not/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ibrahimethemafacan.com/#website","url":"https://ibrahimethemafacan.com/","name":"İbrahim Ethem Afacan","inLanguage":"tr","publisher":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"Person","@id":"https://ibrahimethemafacan.com/#person","name":"İbrahim Ethem Afacan","url":"https://ibrahimethemafacan.com/hakkinda.html","jobTitle":"Portföy Yöneticisi","sameAs":["https://www.linkedin.com/in/ibrahim-ethem-afacan-563142a1/","https://x.com/ibrahim___ethem","https://www.instagram.com/ibrahimethemafacan"]},{"@type":"WebPage","@id":"https://ibrahimethemafacan.com/calisma-masasi/temel-finans-matematigi/hap-not/","url":"https://ibrahimethemafacan.com/calisma-masasi/temel-finans-matematigi/hap-not/","name":"Temel Finans Matematiği ve Değerleme Yöntemleri — Hap Not","description":"Temel Finans Matematiği ve Değerleme Yöntemleri dersi için sınavdan önce okumalık hap not: en çok sorulan konular, ezber noktaları ve sınav tuzakları.","inLanguage":"tr","isPartOf":{"@id":"https://ibrahimethemafacan.com/#website"},"author":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://ibrahimethemafacan.com/"},{"@type":"ListItem","position":2,"name":"Çalışma Masası","item":"https://ibrahimethemafacan.com/calisma-masasi/"},{"@type":"ListItem","position":3,"name":"Temel Finans Matematiği ve Değerleme Yöntemleri — Hap Not","item":"https://ibrahimethemafacan.com/calisma-masasi/temel-finans-matematigi/hap-not/"}]}]}</script>
+<!-- seo:end -->
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="brand" href="/"><img class="logo-light" src="/img/logo.png" alt="İbrahim Ethem Afacan" width="338" height="112"><img class="logo-dark" src="/img/logo-dark.png" alt="İbrahim Ethem Afacan" width="338" height="112"></a>
+      <div class="head-end">
+        <nav class="nav" aria-label="Ana menü">
+          <a href="/gundem/">Gündem</a>
+          <a href="/veriler/">Veriler</a>
+          <a href="/araclar/" aria-current="page">Araçlar</a>
+          <a href="/hakkinda.html">Hakkımda</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Karanlık moda geç" title="Karanlık moda geç"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="prose hap">
+      <p class="calc-note"><a href="/calisma-masasi/temel-finans-matematigi/">← Temel Finans Matematiği ve Değerleme Yöntemleri sınav defteri</a></p>
+      <h1>Temel Finans Matematiği ve Değerleme Yöntemleri: hap not</h1>
+      <p class="hap-meta">Sınavdan önce okumalık özet · SPF Düzey 3 ve Türev Araçlar · yaklaşık 10 dakika</p>
+      <div class="hap-bar"><button type="button" onclick="window.print()">PDF olarak kaydet</button><a href="/calisma-masasi/temel-finans-matematigi/">Sınav defterine dön</a></div>
+      <ol class="toc"><li><a href="#bu-ders-nasil-sorulur">Bu ders nasıl sorulur</a></li><li><a href="#1-paranin-zaman-degeri">1. Paranın zaman değeri</a></li><li><a href="#2-getiri-ve-risk">2. Getiri ve risk</a></li><li><a href="#3-portfoy-teorisi">3. Portföy teorisi</a></li><li><a href="#4-fvfm-ve-arbitraj-fiyatlama">4. FVFM ve arbitraj fiyatlama</a></li><li><a href="#5-temel-analiz-ve-degerleme">5. Temel analiz ve değerleme</a></li><li><a href="#6-teknik-analiz">6. Teknik analiz</a></li><li><a href="#7-tahvil-ve-bono-degerlemesi">7. Tahvil ve bono değerlemesi</a></li><li><a href="#8-portfoy-performans-olcumu">8. Portföy performans ölçümü</a></li><li><a href="#9-sik-cikan-kisa-hesaplar">9. Sık çıkan kısa hesaplar</a></li><li><a href="#10-son-gun-tablosu">10. Son gün tablosu</a></li></ol>
+<h2 id="bu-ders-nasil-sorulur">Bu ders nasıl sorulur</h2>
+<p>Soruların çoğu <strong>hesap sorusudur</strong>: bileşik faiz ve anüite, efektif faiz, ortalama getiriler, portföy riski, FVFM ile gerekli getiri, Gordon modeli, tahvil fiyatı ve süre, Sharpe ve Treynor. Teknik analiz ve Porter gibi bölümlerden ise kısa kavram soruları gelir. Bu notta formüller kutularda; her birinin yanında kitap tipi bir örnek var. Sınavda hesap makinesiyle hızlı çözmek için <strong>dönem sayısını ve dönemsel oranı doğru kurmak</strong> en kritik adımdır.</p>
+<div class="box ezber">
+<p><b>Derse girmeden önce kafada olması gerekenler</b></p>
+<ul>
+<li>Aylık ödemeli kredide <strong>yıllık oran / 12</strong>, dönem sayısı <strong>ay</strong>; dönem başı ödemede sonucu <strong>(1 + r)</strong> ile çarp</li>
+<li>Aritmetik ortalama ≥ geometrik ortalama; gerçekleşen birikimi <strong>geometrik</strong> verir</li>
+<li><strong>E(r) = rf + β × (E(rm) − rf)</strong>; β pazarda 1, risksiz varlıkta 0</li>
+<li><strong>Gordon: P0 = D1 / (r − g)</strong>, şart r &gt; g, payda <strong>gelecek yılın</strong> temettüsü</li>
+<li>Faiz düşüşünün fiyatı artırması, aynı artışın düşürmesinden büyüktür (konveksite)</li>
+</ul>
+</div>
+<h2 id="1-paranin-zaman-degeri">1. Paranın zaman değeri</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Faiz</th>
+<th>Formül</th>
+<th>Örnek (100 TL, %10, 5 yıl)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Basit</td>
+<td>GD = BD × (1 + r × t)</td>
+<td>150 TL</td>
+</tr>
+<tr>
+<td>Bileşik</td>
+<td>GD = BD × (1 + r)^t</td>
+<td>161,05 TL</td>
+</tr>
+<tr>
+<td>Sürekli bileşik</td>
+<td>GD = BD × e^(r × t)</td>
+<td>164,87 TL</td>
+</tr>
+</tbody>
+</table></div>
+<div class="box formul">
+<p><b>Efektif ve sürekli faiz</b></p>
+<ul>
+<li><strong>EYO = (1 + r/m)^m − 1</strong>. %20 yarıyıllık bileşik → (1,10)² − 1 = <strong>%21</strong>; %8 çeyreklik → <strong>%8,24</strong></li>
+<li>Sürekli bileşikte <strong>EYO = e^r − 1</strong>: %10 → <strong>%10,517</strong>. Ters yön: r = ln(1 + EYO); %21 EYO → <strong>%19,06</strong></li>
+<li>m arttıkça EYO artar; en büyük değer sürekli bileşikte</li>
+</ul>
+</div>
+<div class="box formul">
+<p><b>Bugünkü değer, anüite, perpetüite</b></p>
+<ul>
+<li>BD = NA / (1 + r)^t</li>
+<li><strong>Anüitenin GD'si</strong> (dönem sonu) = A × [(1 + r)^n − 1] / r</li>
+<li><strong>Anüitenin BD'si</strong> (dönem sonu) = A × [1 − 1/(1 + r)^n] / r; <strong>dönem başı</strong> ödemede × (1 + r)</li>
+<li><strong>Düz perpetüite</strong> BD = A / r. Yıllık kira 80.000 TL, getiri %40 → <strong>200.000 TL</strong></li>
+<li><strong>Büyüyen perpetüite</strong> BD = A1 / (r − g). Gelecek yıl kira 200.000, büyüme %8, iskonto %18 → <strong>2.000.000 TL</strong></li>
+</ul>
+</div>
+<p><strong>Kredi hesabı:</strong> 5.000.000 TL, 60 ay, yıllık %30 (aylık %2,5), ay sonu taksit → taksit <strong>161.767 TL</strong>. İlk taksitin <strong>faiz payı = kalan anapara × dönemsel faiz</strong> = 125.000 TL; anapara payı = taksit − faiz = 36.767 TL. Kalan borç = kalan taksitlerin bugünkü değeri.</p>
+<h3>Kitap tipi çözümler</h3>
+<ul>
+<li><strong>Birikim hedefi:</strong> 35.000 TL yıllık %20 bileşikle 10 yılda 35.000 × 1,2^10 = <strong>216.711 TL</strong> olur.</li>
+<li><strong>Bugünkü değer:</strong> 4 ay sonra 1.500 TL lazım, aylık %4 → 1.500 / 1,04^4 = <strong>1.282,2 TL</strong>.</li>
+<li><strong>Düzenli birikim:</strong> her ay sonu 600 TL, 3 ay, aylık %4 → 600 × 3,1216 = <strong>1.872,96 TL</strong>. Yıllık 10.000 TL, 5 yıl, %10 → <strong>61.051 TL</strong> (ilk ödeme 4 yıl faiz kazanır, sonuncu hiç kazanmaz).</li>
+<li><strong>Dönem başı ödemeli kredi:</strong> 1.000.000 TL, 12 ay, aylık %2 → taksit <strong>92.705 TL</strong>; toplam faiz 112.466 TL.</li>
+<li><strong>Uzun vadede bileşik etki:</strong> 1.000 TL, %10, 50 yıl → <strong>117.391 TL</strong>; bunun yalnızca 5.000 TL'si basit faizdir, gerisi faizin faizidir.</li>
+</ul>
+<div class="box tuzak">
+<p><b>Sınav tuzağı</b></p>
+<p>Gordon ve büyüyen perpetüitede paydaya <strong>bir sonraki dönemin</strong> nakit akışı yazılır. Soru "geçen yıl ödenen temettü 5 TL" diyorsa önce D1 = 5 × (1 + g) bulunur. XYZ örneği: D0 = 5, g = %9, r = %18 → D1 = 5,45; P0 = 5,45 / 0,09 = <strong>60,56 TL</strong>.</p>
+</div>
+<h2 id="2-getiri-ve-risk">2. Getiri ve risk</h2>
+<div class="box formul">
+<p><b>Getiri ölçüleri</b></p>
+<ul>
+<li><strong>Elde tutma getirisi</strong> = (P1 − P0 + D) / P0. 100 TL'lik hisse 110 TL oldu, 4 TL temettü → <strong>%14</strong></li>
+<li><strong>Çok dönem:</strong> (1 + R1)(1 + R2)…(1 + Rn) − 1. %11, %8, −%2 → <strong>%17,48</strong></li>
+<li><strong>Geometrik ortalama</strong> = [(1 + R1)…(1 + RT)]^(1/T) − 1. −%45, %32, %28 → aritmetik <strong>%5</strong>, geometrik <strong>−%2,4</strong></li>
+<li><strong>Yıllıklandırma:</strong> (1 + r dönem)^c − 1; aylık c = 12, haftalık 52, günlük 365 (soru 360 derse 360). Aylık %1,2 → <strong>%15,39</strong></li>
+<li><strong>Reel getiri:</strong> (1 + nominal) / (1 + enflasyon) − 1</li>
+<li><strong>Vergi sonrası:</strong> r × (1 − t)</li>
+<li><strong>Kaldıraçlı getiri:</strong> r + (B/Ö) × (r − r borç). %15 getiri, özkaynağın %50'si kadar %10 faizli borç → <strong>%17,5</strong></li>
+</ul>
+</div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Getiri yöntemi</th>
+<th>Ne zaman kullanılır</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Aritmetik ortalama</td>
+<td>Gelecek tek dönem için beklenen getiri tahmini</td>
+</tr>
+<tr>
+<td>Geometrik ortalama</td>
+<td>Geçmiş çok dönemli performans, gerçekleşen birikim</td>
+</tr>
+<tr>
+<td>Para ağırlıklı (İVO)</td>
+<td>Yatırımcının kendi deneyimi; nakit giriş-çıkışlarından etkilenir</td>
+</tr>
+<tr>
+<td>Zaman ağırlıklı</td>
+<td>Yönetici performansı; nakit akışlarından etkilenmez</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Para ağırlıklı getiri</strong> = iç verim oranı; yatırımcının giriş-çıkış zamanlamasını yansıtır. <strong>Zaman ağırlıklı getiri</strong> alt dönem getirilerinin bileşiğidir; nakit akışlarından etkilenmez, <strong>fon yöneticisi performansını</strong> ölçmek için kullanılır (GIPS standardı).</li>
+<li>Örneklem varyansında payda <strong>T − 1</strong>, anakütlede T.</li>
+<li><strong>Semivaryans</strong> yalnızca hedefin altındaki getirileri hesaba katar; aşağı yönlü riski ölçer.</li>
+</ul>
+<div class="box formul">
+<p><b>Portföy riski</b></p>
+<ul>
+<li>Kovaryans → <strong>korelasyon ρ = Cov / (σ1 × σ2)</strong>, −1 ile +1 arası</li>
+<li><strong>İki varlıklı portföy varyansı: σp² = w1²σ1² + w2²σ2² + 2w1w2ρσ1σ2</strong></li>
+<li>ρ = +1 ise risk ağırlıklı ortalamadır (çeşitlendirme yok); ρ = −1 ise uygun ağırlıkla risk <strong>sıfırlanabilir</strong></li>
+<li>Risksiz varlıkla birleşim: <strong>σp = w × σ riskli</strong></li>
+</ul>
+</div>
+<p><strong>Örnek (beklenen getiri ve risk):</strong> %60 olasılıkla %10, %40 olasılıkla %5 getiri → E(r) = 0,6 × 10 + 0,4 × 5 = <strong>%8</strong>; σ = √[0,6 × (10 − 8)² + 0,4 × (5 − 8)²] = √6 = <strong>%2,45</strong>.</p>
+<p><strong>Örnek (korelasyonun etkisi):</strong> C %12 getiri ve %18 risk, S %8 ve %10, eşit ağırlık → getiri her durumda %10; risk ρ = 0,5'te <strong>%12,3</strong>, ρ = 0'da <strong>%10,3</strong>, ρ = −0,5'te <strong>%7,8</strong>. Getiri değişmez, korelasyon düştükçe risk düşer.</p>
+<p><strong>Risk primi basamakları:</strong> devlet tahvili = nominal rf + vade primi; kurumsal tahvil = + kredi primi + likidite primi; hisse = + ilave risk primi. En yüksek prim hisse senedinde.</p>
+<h2 id="3-portfoy-teorisi">3. Portföy teorisi</h2>
+<ul>
+<li><strong>Fayda fonksiyonu: U = E(r) − ½ × A × σ².</strong> A &gt; 0 riskten kaçınan, A = 0 riske kayıtsız, A &lt; 0 riskten hoşlanan. Riskten kaçınanın kayıtsızlık eğrisi <strong>pozitif eğimli</strong>, kaçınma arttıkça daha dik.</li>
+<li>Örnek (A = 5): hisse fonu %25 getiri, %40 risk → U = 0,25 − 2,5 × 0,16 = −0,15; para piyasası fonu %15 ve %10 → U = 0,125 → <strong>para piyasası fonu seçilir</strong>.</li>
+<li><strong>Markowitz (1952):</strong> ortalama-varyans modeli. <strong>Etkin sınır:</strong> her risk düzeyinde en yüksek getiriyi veren portföyler; en sol noktası <strong>minimum varyans portföyü</strong>.</li>
+<li>Çeşitlendirme <strong>sistematik olmayan</strong> riski yok eder; varlık sayısı arttıkça portföy varyansı <strong>ortalama kovaryansa</strong> yaklaşır. Sistematik risk çeşitlendirmeyle yok edilemez.</li>
+<li><strong>Tobin (1958) ayrım teoremi:</strong> risksiz varlık eklenince tüm yatırımcılar <strong>aynı riskli portföyü</strong> (teğet portföy) tutar; risk tercihi yalnızca riskli ile risksiz arasındaki dağılımı belirler. Teğet noktanın solu <strong>ödünç veren</strong>, sağı <strong>ödünç alan</strong> portföylerdir.</li>
+</ul>
+<h2 id="4-fvfm-ve-arbitraj-fiyatlama">4. FVFM ve arbitraj fiyatlama</h2>
+<p><strong>Sharpe, Lintner, Mossin</strong> (1960'lar) Markowitz'in üzerine FVFM'yi kurdu.</p>
+<div class="box formul">
+<p><b>FVFM</b></p>
+<ul>
+<li><strong>Sermaye Pazarı Doğrusu (SPD):</strong> E(rp) = rf + σp × [(E(rm) − rf) / σm]. Risk ölçüsü <strong>toplam risk (σ)</strong>; yalnızca etkin portföyler üzerindedir</li>
+<li><strong>Beta: β = Cov(i, m) / σm² = ρ × σi / σm</strong></li>
+<li><strong>Menkul Kıymet Pazarı Doğrusu (MKPD):</strong> E(ri) = rf + β × [E(rm) − rf]. Risk ölçüsü <strong>beta</strong>; tüm varlıklar dengede üzerindedir</li>
+<li><strong>Alfa</strong> = beklenen getiri − FVFM getirisi. E(rm) %16, β 1,25, rf %8 → gerekli %18; beklenen %20 → <strong>α = +%2 (ucuz)</strong></li>
+<li>Portföy betası = ağırlıklı ortalama betalar</li>
+</ul>
+</div>
+<ul>
+<li>β &gt; 1 <strong>agresif</strong> (banka, otomotiv), 0–1 arası <strong>defansif</strong> (gıda, kamu hizmeti), β &lt; 0 piyasayla ters yönlü.</li>
+<li>MKPD'nin <strong>üstündeki</strong> varlık ucuzdur (pozitif alfa), <strong>altındaki</strong> pahalıdır.</li>
+<li>Beta, <strong>karakteristik doğrunun</strong> (hisse getirisinin piyasa getirisine regresyonu) eğimidir. <strong>R²</strong> sistematik riskin toplam riskteki payıdır.</li>
+</ul>
+<div class="box tuzak">
+<p><b>Sınav tuzağı</b></p>
+<p>SPD'de yatay eksen <strong>standart sapma</strong>, MKPD'de <strong>beta</strong>dır. "Çeşitlendirilebilir risk için prim ödenir mi?" sorusunun cevabı <strong>hayır</strong>; yalnızca sistematik risk fiyatlanır.</p>
+</div>
+<p><strong>Arbitraj Fiyatlama Teorisi (Ross, 1976):</strong> getiriler birden çok makro faktörle açıklanır; arbitraj olanağı olmadığında E(r) = rf + β1 × RP1 + β2 × RP2 + … Örnek: rf %6; primler %4, %2, −%6; betalar 1,2; 0,8; −0,5 → <strong>%15,4</strong>. AFT pazar portföyüne ihtiyaç duymaz, faktörleri söylemez.</p>
+<p><strong>İyi çeşitlendirilmiş portföylerde arbitraj:</strong> betası aynı (1,2) iki portföyden biri %12, diğeri %10 getiriyorsa düşük getirili <strong>satılır</strong>, yüksek getirili <strong>alınır</strong>; her 1 TL için 2 kuruş risksiz kazanç doğar. Bu işlem fiyatları dengeye getirene kadar sürer. Betası farklı portföylerde ise risk primleri <strong>betalarla orantılı</strong> olmalıdır.</p>
+<p><strong>Fama-French üç faktör:</strong> piyasa + <strong>SMB</strong> (küçük eksi büyük) + <strong>HML</strong> (yüksek eksi düşük PD/DD). <strong>Carhart (1997)</strong> dördüncü faktör olarak <strong>momentum (WML)</strong> ekledi.</p>
+<h2 id="5-temel-analiz-ve-degerleme">5. Temel analiz ve değerleme</h2>
+<h3>Ekonomi ve sektör</h3>
+<ul>
+<li>Analiz akışı <strong>yukarıdan aşağıya:</strong> ekonomi → sektör → şirket.</li>
+<li><strong>Öncü göstergeler</strong> GSYH'den önce değişir (haftalık çalışma saati, işsizlik başvuruları, borsa endeksi, yeni siparişler); <strong>eş anlı</strong> göstergeler birlikte; <strong>izleyen</strong> göstergeler sonra (işsizlik süresi, birim işgücü maliyeti, ticari kredi stoku).</li>
+<li><strong>Ekonomik döngü:</strong> genişleme → tepe → daralma (resesyon) → dip. Genişleme dönemleri daralmalardan <strong>uzun</strong> sürer; döngü asimetriktir. Döngüsel sektörler (otomotiv, dayanıklı tüketim, inşaat) daralmada en çok etkilenir; savunmacı sektörler (gıda, ilaç, kamu hizmetleri) daha az.</li>
+<li><strong>Sektörün yaşam evresi:</strong> başlangıç (hızlı büyüme, düşük kâr), büyüme, olgunluk (yavaş büyüme, yüksek nakit), gerileme.</li>
+<li><strong>Porter'ın beş gücü:</strong> yeni giriş tehdidi, tedarikçilerin pazarlık gücü, alıcıların pazarlık gücü, ikame ürünler, mevcut rakipler arasındaki rekabet. Devlet beşinci güç değildir.</li>
+<li>Tedarikçiler güçlüdür: sayıları azsa, ürünleri farklılaştırılmışsa, alıcının tedarikçi değiştirme maliyeti yüksekse. Alıcılar güçlüdür: az sayıda büyük alıcı varsa, ürün standartsa, geçiş maliyeti düşükse.</li>
+<li><strong>Giriş engelleri:</strong> ölçek ekonomileri, ağ etkisi, sermaye ihtiyacı, marka sadakati, dağıtım kanallarına erişim, devlet düzenlemeleri.</li>
+</ul>
+<h3>Değerleme yaklaşımları</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Yaklaşım</th>
+<th>Yöntemler</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Maliyet (varlık)</td>
+<td>Defter değeri, <strong>tasfiye değeri</strong>, net aktif değer</td>
+</tr>
+<tr>
+<td>Gelir</td>
+<td>Temettü iskonto modeli, <strong>FSNA ve ÖSNA</strong> ile indirgenmiş nakit akımı</td>
+</tr>
+<tr>
+<td>Piyasa</td>
+<td>F/K, PD/DD, FD/FAVÖK, FD/Satış, PEG</td>
+</tr>
+</tbody>
+</table></div>
+<div class="box formul">
+<p><b>Gelir yaklaşımı</b></p>
+<ul>
+<li><strong>Gordon:</strong> P0 = D1/(r − g). D0 = 4 TL, rf %10, risk primi %6, β 1,5, g %8 → r = %19, D1 = 4,32, <strong>P0 = 39,27 TL</strong></li>
+<li><strong>Sürdürülebilir büyüme: g = ÖSK × b</strong> (b = kâr tutma oranı)</li>
+<li><strong>BFBD (PVGO):</strong> P0 = HBK1/k + BFBD. P0 &gt; HBK1/k ise piyasa kârlı büyüme bekliyor</li>
+<li><strong>FSNA</strong> = FVÖK × (1 − vergi) + amortisman − yatırım harcaması − ΔNİS → <strong>AOSM</strong> ile iskonto</li>
+<li><strong>ÖSNA</strong> = FSNA − faiz × (1 − vergi) + net borçlanma → <strong>özsermaye maliyeti</strong> ile iskonto</li>
+<li><strong>AOSM</strong> = ÖS/(ÖS + B) × kÖS + B/(ÖS + B) × kB × (1 − vergi)</li>
+<li><strong>Uç değer</strong> = FSNA(n+1) / (AOSM − g)</li>
+<li>Özsermaye değeri = firma değeri − net borç</li>
+</ul>
+</div>
+<p><strong>Çarpanlar:</strong> F/K = fiyat / HBK; PD/DD 1'in altındaysa piyasa şirketi defter değerinin altında fiyatlıyor; <strong>PEG = (F/K) / beklenen büyüme (%)</strong>, 1'in altı büyümeye göre ucuz. <strong>FD/FAVÖK</strong> borç yapısından etkilenmez, borçlu şirketleri karşılaştırmakta F/K'dan iyidir.</p>
+<p><strong>Değer tuzağı:</strong> düşük PD/DD + düşük özsermaye kârlılığı + düşük büyüme. Ucuz görünen şirket ucuz kalmaya devam edebilir. Tersine yüksek F/K'ya rağmen PEG'i 1'in altında olan büyüme şirketi pahalı olmayabilir.</p>
+<p><strong>Tasfiye değeri</strong> faaliyet durursa varlıklar satılıp borçlar ödendikten sonra kalan tutardır; şirket değerinin tabanı sayılır. <strong>Defter değeri</strong> tarihi maliyete dayanır, enflasyonda gerçeği yansıtmaz.</p>
+<h2 id="6-teknik-analiz">6. Teknik analiz</h2>
+<ul>
+<li><strong>Elliot dalgaları:</strong> ana trend <strong>5 dalga</strong> (1, 3, 5 ana yön; 2, 4 düzeltme), düzeltme <strong>3 dalga (A-B-C)</strong>. Kurallar: 2. dalga 1. dalganın tamamını geri almaz; <strong>3. dalga en kısa dalga olamaz</strong>; 4. dalga 1. dalganın bölgesine girmez.</li>
+<li>Düzeltme formasyonları: <strong>zigzag 5-3-5</strong>, <strong>yassı 3-3-5</strong>, <strong>üçgen 3-3-3-3-3</strong>.</li>
+<li><strong>MACD</strong> = 12 günlük EMA − 26 günlük EMA; <strong>sinyal hattı</strong> MACD'nin 9 günlük EMA'sı. MACD sinyali yukarı keserse al.</li>
+<li><strong>Hareketli ortalamalar:</strong> basit, ağırlıklı ve üssel. Fiyat ortalamanın üstüne çıkarsa alım, altına inerse satım sinyali. Kısa vadeli ortalamanın uzun vadeliyi yukarı kesmesi yükseliş (altın kesişim) işaretidir. Düşüşte yönünü en önce çeviren <strong>ağırlıklı</strong> ortalamadır.</li>
+<li><strong>Destek ve direnç:</strong> destek düşüşün durduğu, direnç yükselişin durduğu seviyedir. Kırılan direnç desteğe, kırılan destek dirence dönüşür.</li>
+<li><strong>Trend:</strong> yükselen trend dipler birleştirilerek, alçalan trend tepeler birleştirilerek çizilir. En az iki nokta gerekir, üç nokta trendi teyit eder.</li>
+<li><strong>RSI</strong> = 100 − 100/(1 + U/D), genellikle <strong>14 gün</strong>; <strong>70 üstü aşırı alım (tepe)</strong>, <strong>30 altı aşırı satım (dip)</strong>.</li>
+<li>Formasyonlar: <strong>omuz-baş-omuz</strong> (dönüş, boyun çizgisi kırılınca), ikili tepe/dip, üçgen, bayrak ve flama (devam).</li>
+<li>Boşluklar: <strong>ortak</strong>, <strong>kopuş</strong> (yeni trend başlangıcı), <strong>kaçış/ölçüm</strong> (trend ortası), <strong>tükeniş</strong> (trend sonu).</li>
+</ul>
+<h2 id="7-tahvil-ve-bono-degerlemesi">7. Tahvil ve bono değerlemesi</h2>
+<div class="box formul">
+<p><b>Tahvil</b></p>
+<ul>
+<li><strong>Fiyat</strong> = Σ kupon/(1 + i)^t + nominal/(1 + i)^n</li>
+<li><strong>Cari verim</strong> = yıllık kupon / fiyat</li>
+<li>Piyasa faizi <strong>kupondan yüksekse</strong> tahvil <strong>iskontolu</strong> (nominalin altında), düşükse <strong>primli</strong> satılır</li>
+<li><strong>Macaulay süresi</strong> = nakit akışı zamanlarının bugünkü değer ağırlıklı ortalaması; kuponsuz tahvilde <strong>vadeye eşit</strong>; sonsuz tahvilde (1 + r)/r</li>
+<li><strong>Düzeltilmiş süre</strong> = Macaulay / (1 + r); <strong>ΔP/P ≈ −Dmod × Δi</strong></li>
+<li><strong>DV01 (BPV)</strong> = Dmod × P × 0,0001</li>
+<li>Konveksite düzeltmesi: + ½ × konveksite × (Δi)²</li>
+</ul>
+</div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Özellik</th>
+<th>Süre (faiz riski)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Vade uzadıkça</td>
+<td>Artar</td>
+</tr>
+<tr>
+<td>Kupon arttıkça</td>
+<td><strong>Azalır</strong></td>
+</tr>
+<tr>
+<td>Piyasa faizi arttıkça</td>
+<td>Azalır</td>
+</tr>
+<tr>
+<td>Kuponsuz tahvil</td>
+<td>En yüksek (vadeye eşit)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Spot faiz</strong> kuponsuz tahvillerden türetilir; <strong>vadeli faiz:</strong> (1 + zB)^B / (1 + zA)^A = (1 + F)^(B−A). Spot faiz vadeli faizlerin geometrik ortalamasıdır.</li>
+<li><strong>Bootstrapping:</strong> kuponlu tahvil fiyatlarından sırayla spot faiz çıkarma.</li>
+<li><strong>Kirli fiyat = temiz fiyat + birikmiş faiz.</strong> Tahviller temiz fiyatla kote edilir. Gün sayımı: devlet tahvili <strong>Gerçek/Gerçek</strong>, kurumsal tahvil <strong>30/360</strong>, hazine bonosu <strong>Gerçek/360</strong>.</li>
+<li><strong>Değişken faizli tahvil:</strong> kupon = referans faiz + kotasyon marjı; faiz riski düşüktür. <strong>TÜFE'ye endeksli tahvil</strong> reel getiri sağlar.</li>
+<li><strong>Getiri eğrisi:</strong> normalde <strong>pozitif eğimli</strong> (uzun vade daha yüksek faiz); durgunluk beklentisinde <strong>ters (negatif)</strong> eğim. <strong>Getiri makası</strong> iki tahvilin verim farkıdır; belirsizlikte genişler, risk iştahı artınca daralır.</li>
+<li><strong>Sonsuz tahvilin süresi</strong> (1 + r)/r: %10'da <strong>11 yıl</strong>.</li>
+<li><strong>Süre açığı</strong> (aktif-pasif yönetimi): varlık süresi yükümlülükten uzunsa faiz artışı zarar yazdırır.</li>
+</ul>
+<div class="box formul">
+<p><b>Örnek: tahvil fiyatı</b></p>
+<p>Nominal 1.000 TL, yıllık %11 kupon, 7 yıl, piyasa faizi %10 → fiyat ≈ <strong>1.048,68 TL</strong> (primli, çünkü kupon piyasa faizinden yüksek). Cari verim = 110 / 1.048,68 = <strong>%10,49</strong>.</p>
+</div>
+<ul>
+<li><strong>Bono:</strong> vadesi bir yıldan kısa, kupon ödemez, iskontolu satılır: P = nominal / (1 + r × n/365).</li>
+</ul>
+<div class="box tuzak">
+<p><b>Sınav tuzağı</b></p>
+<p>Kuponlu tahvilde süre her zaman vadeden <strong>kısadır</strong>. Yüksek kuponlu tahvil faiz değişimine <strong>daha az</strong> duyarlıdır. Konveksite pozitif olduğu için süreyle tahmin edilen fiyat, gerçek fiyatın <strong>altında</strong> kalır.</p>
+</div>
+<h2 id="8-portfoy-performans-olcumu">8. Portföy performans ölçümü</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ölçüt</th>
+<th>Formül</th>
+<th>Risk ölçüsü / not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sharpe</strong></td>
+<td>(rp − rf) / σp</td>
+<td>Toplam risk; tek fonlu yatırımcı için</td>
+</tr>
+<tr>
+<td><strong>Treynor</strong></td>
+<td>(rp − rf) / βp</td>
+<td>Sistematik risk; iyi çeşitlendirilmiş portföy</td>
+</tr>
+<tr>
+<td><strong>Jensen alfası</strong></td>
+<td>rp − [rf + βp(rm − rf)]</td>
+<td>Seçim yeteneği</td>
+</tr>
+<tr>
+<td><strong>M²</strong></td>
+<td>Sharpe × σm + rf</td>
+<td>Sonuç yüzde getiri; piyasa riskine normalize</td>
+</tr>
+<tr>
+<td><strong>Sortino</strong></td>
+<td>(rp − hedef) / aşağı yönlü sapma</td>
+<td>Yalnız aşağı yönlü risk</td>
+</tr>
+<tr>
+<td><strong>Bilgi oranı</strong></td>
+<td>Aktif getiri / izleme hatası</td>
+<td>Benchmarka göre performans</td>
+</tr>
+<tr>
+<td><strong>Değerlendirme oranı (Treynor-Black)</strong></td>
+<td>α / σ(ε)</td>
+<td>Birim spesifik risk başına alfa</td>
+</tr>
+</tbody>
+</table></div>
+<div class="box formul">
+<p><b>Örnek: Sharpe mi Treynor mi</b></p>
+<p>Fon A: getiri %18, σ %20, β 1,2. Fon B: getiri %15, σ %12, β 0,8. rf %6.
+Sharpe A = 12/20 = <strong>0,60</strong>, B = 9/12 = <strong>0,75</strong> → toplam riske göre B iyi.
+Treynor A = 12/1,2 = <strong>10</strong>, B = 9/0,8 = <strong>11,25</strong> → sistematik riske göre de B iyi.
+Jensen (rm %14): A = 18 − (6 + 1,2 × 8) = <strong>+%2,4</strong>; B = 15 − (6 + 0,8 × 8) = <strong>+%2,6</strong>.</p>
+</div>
+<ul>
+<li><strong>Brinson (BHB) analizi</strong> aktif getiriyi <strong>varlık dağılımı</strong>, <strong>menkul kıymet seçimi</strong> ve etkileşim etkisine ayırır.</li>
+<li>Endeksi geçmek tek başına başarı değildir; betası 1'den büyük fon yükselen piyasada zaten endeksi geçer. Doğru ölçü alfadır.</li>
+</ul>
+<h2 id="9-sik-cikan-kisa-hesaplar">9. Sık çıkan kısa hesaplar</h2>
+<p>Aşağıdaki kalıplar sınavda farklı rakamlarla tekrar tekrar gelir. Çözüm yolunu bir kez kurmak yeterlidir.</p>
+<ol>
+<li><strong>Basit mi bileşik mi:</strong> 10.000 TL, %8, 2 yıl → basit <strong>11.600 TL</strong>, bileşik <strong>11.664 TL</strong>. Fark faizin faizidir (64 TL).</li>
+<li><strong>Efektif faiz karşılaştırması:</strong> yıllık %24 aylık bileşik → (1,02)^12 − 1 = <strong>%26,82</strong>; aynı oran üç aylık bileşikte (1,06)^4 − 1 = <strong>%26,25</strong>. Bileşik sıklığı arttıkça efektif faiz artar.</li>
+<li><strong>Sürekli bileşikle gelecek değer:</strong> 10.000 TL, %15, 3 yıl → 10.000 × e^0,45 = <strong>15.683 TL</strong>.</li>
+<li><strong>Reel getiri:</strong> nominal %30, enflasyon %20 → 1,30/1,20 − 1 = <strong>%8,33</strong> (yaklaşık çıkarma %10 verir, sınavda kesin formül istenir).</li>
+<li><strong>Yıllıklandırma:</strong> 90 günlük bono %3,25 (360 gün) → (1,0325)^4 − 1 = <strong>%13,65</strong>. 18 aylık %21 → (1,21)^(12/18) − 1 = <strong>%13,55</strong>.</li>
+<li><strong>Portföy getirisi:</strong> %60 A (%10), %40 B (%15) → <strong>%12</strong>. Portföy betası aynı mantıkla: 0,6 × 0,8 + 0,4 × 1,3 = <strong>1,0</strong>.</li>
+<li><strong>Gerekli getiri ve karar:</strong> rf %10, piyasa primi %6, β 1,5 → <strong>%19</strong>. Hissenin beklenen getirisi (P1 + D1 − P0)/P0 bundan yüksekse hisse ucuzdur.</li>
+<li><strong>Senaryolardan beta:</strong> piyasa %5'ten %15'e çıkınca hisse %2'den %20'ye çıkıyorsa β = 18/10 = <strong>1,8</strong>.</li>
+<li><strong>Süre ile fiyat değişimi:</strong> düzeltilmiş süre 6, faiz 50 baz puan artarsa fiyat ≈ −6 × 0,005 = <strong>−%3</strong>.</li>
+<li><strong>Sürdürülebilir büyüme:</strong> ÖSK %25, dağıtım oranı %60 → g = 0,25 × 0,40 = <strong>%10</strong>.</li>
+<li><strong>Kaldıraçlı portföy riski:</strong> σ %20 olan portföye özkaynağın %30'u kadar borçla girilirse risk 1,3 × 20 = <strong>%26</strong> olur.</li>
+<li><strong>Fayda ile seçim:</strong> A = 4 iken getiri/risk çiftleri %16/%30 ve %21/%35 → U = 0,16 − 2 × 0,09 = −0,02 ve 0,21 − 2 × 0,1225 = −0,035 → <strong>birincisi</strong> seçilir.</li>
+</ol>
+<h2 id="10-son-gun-tablosu">10. Son gün tablosu</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Formül veya kural</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EYO</td>
+<td>(1 + r/m)^m − 1; sürekli: e^r − 1</td>
+</tr>
+<tr>
+<td>Anüite BD</td>
+<td>A × [1 − (1 + r)^−n]/r; dönem başı × (1 + r)</td>
+</tr>
+<tr>
+<td>Perpetüite</td>
+<td>A/r; büyüyen A1/(r − g)</td>
+</tr>
+<tr>
+<td>Geometrik ortalama</td>
+<td>[(1 + R1)…(1 + Rn)]^(1/n) − 1</td>
+</tr>
+<tr>
+<td>Reel getiri</td>
+<td>(1 + nominal)/(1 + enflasyon) − 1</td>
+</tr>
+<tr>
+<td>Fayda</td>
+<td>U = E(r) − ½Aσ²</td>
+</tr>
+<tr>
+<td>İki varlık varyansı</td>
+<td>w1²σ1² + w2²σ2² + 2w1w2ρσ1σ2</td>
+</tr>
+<tr>
+<td>Beta</td>
+<td>Cov/σm²</td>
+</tr>
+<tr>
+<td>FVFM</td>
+<td>rf + β(rm − rf)</td>
+</tr>
+<tr>
+<td>Gordon</td>
+<td>D1/(r − g), r &gt; g</td>
+</tr>
+<tr>
+<td>Sürdürülebilir büyüme</td>
+<td>ÖSK × tutma oranı</td>
+</tr>
+<tr>
+<td>AOSM</td>
+<td>Ağırlıklı kÖS + kB(1 − t)</td>
+</tr>
+<tr>
+<td>Düzeltilmiş süre</td>
+<td>Macaulay/(1 + r); ΔP/P ≈ −Dmod × Δi</td>
+</tr>
+<tr>
+<td>Sharpe / Treynor</td>
+<td>÷ σ / ÷ β</td>
+</tr>
+<tr>
+<td>RSI</td>
+<td>14 gün; 70 tepe, 30 dip</td>
+</tr>
+<tr>
+<td>MACD</td>
+<td>EMA12 − EMA26; sinyal EMA9</td>
+</tr>
+<tr>
+<td>Elliot</td>
+<td>5 itki + 3 düzeltme; 3. dalga en kısa olamaz</td>
+</tr>
+</tbody>
+</table></div>
+      <p class="son">Bu not, sitedeki Temel Finans Matematiği ve Değerleme Yöntemleri sınav defterinin özetidir; ayrıntı ve sorular için deftere dönün. Mevzuattaki tutar ve oranlar değişebilir, sınavdan önce güncel düzenlemeyi kontrol edin.</p>
+    </article>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <p>Bu sitedeki içerikler yatırım tavsiyesi değildir. Yatırım danışmanlığı hizmeti, aracı kurumlar, portföy yönetim şirketleri ve mevduat kabul etmeyen bankalar ile müşteri arasında imzalanacak yatırım danışmanlığı sözleşmesi çerçevesinde sunulmaktadır.</p>
+      <nav class="social" aria-label="Sosyal medya"><a href="https://www.linkedin.com/in/ibrahim-ethem-afacan-563142a1/" rel="me noopener" target="_blank">LinkedIn</a><a href="https://x.com/ibrahim___ethem" rel="me noopener" target="_blank">X</a><a href="https://www.instagram.com/ibrahimethemafacan" rel="me noopener" target="_blank">Instagram</a></nav>
+      <p>© 2026 İbrahim Ethem Afacan</p>
+    </div>
+  </footer>
+<script data-goatcounter="https://ibrahimethemafacan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
