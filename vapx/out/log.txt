@@ -1,1 +1,2 @@
-DEGISTI 2026-12-03 6495789
+GUNCEL 2026-11
+ay ayni: True ytd 28.94 28.94 tcmb ayni: True
