@@ -167,6 +167,19 @@
       .tabs{transition:transform .18s ease,opacity .18s ease}
       .tabs.zoomda{transform:translateY(120%);opacity:0;pointer-events:none}
     }
+    #fn-bars{gap:0}
+    #fn-bars .ft{padding:.85rem 0;border-top:1px solid var(--rule)}
+    #fn-bars .ft:first-child{border-top:none;padding-top:.3rem}
+    #fn-bars .fb{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-bottom:.4rem}
+    #fn-bars .fb span{font-weight:700;font-size:.95rem;color:var(--ink)}
+    #fn-bars .fb b{font-weight:700;font-size:.9rem;color:var(--ink);white-space:nowrap}
+    #fn-bars .t{height:.55rem;border-radius:.3rem}
+    #fn-bars .fd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:.5rem;margin-top:.55rem;align-items:end}
+    #fn-bars .d span{display:block;font-size:.68rem;color:var(--muted)}
+    #fn-bars .d b{display:block;font-size:.95rem;font-weight:700;color:var(--ink);white-space:nowrap}
+    #fn-bars .d b.pos{color:var(--up)}#fn-bars .d b.neg{color:var(--down)}
+    #fn-bars .d.k{text-align:right}#fn-bars .sp{display:block;margin-top:.1rem}
+    #fn-bars .fn{font-size:.72rem;color:var(--muted);margin-top:.3rem}
 .grp[hidden]{display:none}
     .chart{position:relative;margin:1.25rem 0;background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:1rem 1rem .5rem}
     .chart figcaption{font-family:var(--sans);font-weight:700;font-size:.95rem;color:var(--ink)}
@@ -758,9 +771,12 @@
         document.getElementById('fn-kpi').innerHTML=k('Fon yatırımcısı',nf(g.fon),'bakiyeli · '+gt)+k('Toplam büyüklük',f(g.fon_pd/1000,2)+' trilyon TL','piyasa değeri · '+gt)+k('Fon sayısı',nf(adet),ayAd(A[n-1])+' sonu')+k('Aylık değişim',yz((son/onc-1)*100),ayAd(A[n-1])+', büyüklük');
         var im=0;for(var i=1;i<n;i++)if(top(i)>top(im))im=i;
         document.getElementById('fn-ay-not').textContent=ayAd(A[n-1])+' sonu: '+pd(son)+'. Son 12 ayın zirvesi '+ayAd(A[im])+' ('+pd(top(im))+'); 12 ay önceye göre '+yz((son/ilk-1)*100)+'.';
-        var T=F.tur.map(function(t){return {ad:AD[t.ad]||t.ad,v:t.t[n-1],o:t.t[n-2],b:t.t[0],n:t.n[n-1]};}).filter(function(t){return t.v>0;}).sort(function(a,b){return b.v-a.v;}),mx=T[0].v;
-        document.getElementById('fn-bars').innerHTML=T.map(function(t,i){return '<div class="r"><span>'+t.ad+'</span><div class="t"><i style="width:'+Math.max(.6,t.v/mx*100).toFixed(1)+'%;background:'+(i===0?LACI:MAVI)+'"></i></div><div class="v"><b>'+pd(t.v)+'</b> · payı %'+f(t.v/son*100,1)+' · '+nf(t.n)+' fon · aylık '+(t.o?yz((t.v/t.o-1)*100):'–')+(t.b?' · 12 aylık '+yz((t.v/t.b-1)*100):'')+'</div></div>';}).join('');
-        document.getElementById('fn-tur-not').textContent=ayAd(A[n-1])+' sonu itibarıyla. En büyük grup '+T[0].ad.toLowerCase()+' fonlar: toplamın %'+f(T[0].v/son*100,1)+'\'i.';
+        var T=F.tur.map(function(t){return {ad:AD[t.ad]||t.ad,v:t.t[n-1],o:t.t[n-2],b:t.t[0],n:t.n[n-1],s:t.t};}).filter(function(t){return t.v>0;}).sort(function(a,b){return b.v-a.v;}),mx=T[0].v;
+        function dg(et,x){if(x==null)return '<div class="d"><span>'+et+'</span><b>–</b></div>';var c=x<-.05?'neg':x>.05?'pos':'';return '<div class="d"><span>'+et+'</span><b class="'+c+'">'+(c==='neg'?'▼ ':c==='pos'?'▲ ':'')+'%'+f(Math.abs(x),1)+'</b></div>';}
+        function kiv(a){var lo=Math.min.apply(null,a),hi=Math.max.apply(null,a),r=hi-lo||1,w=64,h=22;return '<svg class="sp" viewBox="0 0 '+w+' '+h+'" width="'+w+'" height="'+h+'" aria-hidden="true"><polyline fill="none" stroke="'+(a[a.length-1]>=a[0]?'var(--up)':'var(--down)')+'" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" points="'+a.map(function(v,i){return (2+i*(w-4)/(a.length-1)).toFixed(1)+','+(h-3-(v-lo)/r*(h-6)).toFixed(1);}).join(' ')+'"/></svg>';}
+        document.getElementById('fn-bars').innerHTML=T.map(function(t,i){return '<div class="ft"><div class="fb"><span>'+t.ad+'</span><b>'+pd(t.v)+'</b></div><div class="t"><i style="width:'+Math.max(.6,t.v/mx*100).toFixed(1)+'%;background:'+(i===0?LACI:MAVI)+'"></i></div><div class="fd">'+dg('Aylık',t.o?(t.v/t.o-1)*100:null)+dg('12 aylık',t.b?(t.v/t.b-1)*100:null)+'<div class="d"><span>Payı</span><b>%'+f(t.v/son*100,1)+'</b></div><div class="d k"><span>12 ay</span>'+kiv(t.s)+'</div></div><div class="fn">'+nf(t.n)+' fon</div></div>';}).join('');
+        var S=T.filter(function(t){return t.o&&t.v>son*.005;}).map(function(t){return {ad:t.ad,x:(t.v/t.o-1)*100};}).sort(function(a,b){return b.x-a.x;});
+        document.getElementById('fn-tur-not').textContent=ayAd(A[n-1])+' sonu itibarıyla. En büyük grup '+T[0].ad.toLowerCase()+' fonlar: toplamın %'+f(T[0].v/son*100,1)+'\'i.'+(S.length>1?' Ayın en çok büyüyeni '+S[0].ad.toLowerCase()+' ('+yz(S[0].x)+'), en çok küçüleni '+S[S.length-1].ad.toLowerCase()+' ('+yz(S[S.length-1].x)+').':'');
         document.getElementById('fn-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.replace(/-/g,'.')+'.':'';
         draw();
       }).catch(function(){document.getElementById('fn-kpi').innerHTML='<div><span>Fon verisi şu anda yüklenemedi.</span></div>';});
