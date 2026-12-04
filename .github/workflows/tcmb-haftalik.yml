@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: "50 11 * * 4"   # Perşembe 14:50 TR (TCMB 14:30'da açıklar)
     - cron: "40 12 * * 4"   # Perşembe 15:40 TR, veri geç gelirse ikinci deneme
+    - cron: "20 7 3-6 * *"    # ayın 3-6'sı 10:20 TR: TÜİK enflasyon açıklaması sonrası
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,11 +24,15 @@ jobs:
         env:
           EVDS_KEY: ${{ secrets.EVDS_KEY }}
         run: python3 scripts/tcmb_haftalik_json.py | tee sonuc2.txt
+      - name: Enflasyon ve beklentiler
+        env:
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python3 scripts/enflasyon_json.py || true
       - name: Yayınla
         run: |
           git config user.name "tcmb-bot"
           git config user.email "noreply@ibrahimethemafacan.com"
-          git add araclar/makro.html veriler/tcmb-haftalik.json
+          git add araclar/makro.html veriler/tcmb-haftalik.json veriler/enflasyon.json
           git diff --cached --quiet && exit 0
           git commit -m "Makro: TCMB haftalık veriler (otomatik) — $(head -1 sonuc.txt) / $(head -1 sonuc2.txt)"
           git pull --rebase origin main

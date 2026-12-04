@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Makro Göstergeler — İbrahim Ethem Afacan</title>
-  <meta name="description" content="TCMB verileriyle Türkiye ekonomisi: yabancı yatırımcıların hisse ve tahvil alımları, politika faizi, para arzı, kredi büyümesi, TCMB rezervleri, piyasa beklentileri, güven endeksleri, cari denge ve dünya piyasaları.">
+  <meta name="description" content="Piyasaları en çok etkileyen göstergeler tek sayfada: TCMB&#39;nin haftalık verileri (yabancı akımı, döviz mevduatı, rezervler), yatırımcı sayıları, dünya piyasaları, enflasyon ve beklentiler, kart harcamaları.">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="İbrahim Ethem Afacan">
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="Makro Göstergeler">
-  <meta property="og:description" content="TCMB verileriyle Türkiye ekonomisi: yabancı yatırımcıların hisse ve tahvil alımları, politika faizi, para arzı, kredi büyümesi, TCMB rezervleri, piyasa beklentileri, güven endeksleri, cari denge ve dünya piyasaları.">
+  <meta property="og:description" content="Piyasaları en çok etkileyen göstergeler tek sayfada: TCMB&#39;nin haftalık verileri (yabancı akımı, döviz mevduatı, rezervler), yatırımcı sayıları, dünya piyasaları, enflasyon ve beklentiler, kart harcamaları.">
   <meta property="og:url" content="https://ibrahimethemafacan.com/araclar/makro.html">
   <meta property="og:image" content="https://ibrahimethemafacan.com/img/og-makro.png?v=2">
   <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ibrahim___ethem">
   <meta name="twitter:title" content="Makro Göstergeler">
-  <meta name="twitter:description" content="TCMB verileriyle Türkiye ekonomisi: yabancı yatırımcıların hisse ve tahvil alımları, politika faizi, para arzı, kredi büyümesi, TCMB rezervleri, piyasa beklentileri, güven endeksleri, cari denge ve dünya piyasaları.">
+  <meta name="twitter:description" content="Piyasaları en çok etkileyen göstergeler tek sayfada: TCMB&#39;nin haftalık verileri (yabancı akımı, döviz mevduatı, rezervler), yatırımcı sayıları, dünya piyasaları, enflasyon ve beklentiler, kart harcamaları.">
   <meta name="twitter:image" content="https://ibrahimethemafacan.com/img/og-makro.png?v=2">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/img/favicon-32.png">
@@ -76,7 +76,52 @@
     #haftalik .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
     :root[data-theme="dark"] #hf-kpi.kpi div,:root[data-theme="dark"] #haftalik .chart{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.35)}
     @media (max-width:640px){#hf-kpi.kpi b{font-size:1.2rem}#hf-kpi.kpi div{padding:.85rem .9rem}#haftalik .chart{padding:1rem 1rem .6rem}}
-    .grp[hidden]{display:none}
+    /* yatırımcı sayısı sekmesi */
+    #yatirimci .hf-top{background:none;border:none;padding:0}
+    #yatirimci .hf-top .hf-et{margin:0 0 .7rem}
+    #yt-kpi.kpi{gap:.8rem}
+    #yt-kpi.kpi div{background:var(--panel);border:none;border-radius:1.1rem;padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(14,28,54,.05),0 10px 28px rgba(14,28,54,.07)}
+    #yt-kpi.kpi div>span:first-child{font-size:.8rem;color:var(--muted)}
+    #yt-kpi.kpi b{font-size:1.45rem;font-weight:600;letter-spacing:-.01em;margin:.15rem 0}
+    #yatirimci .chart{border:none;border-radius:1.25rem;padding:1.25rem 1.25rem .75rem;margin:1.1rem 0;box-shadow:0 1px 2px rgba(14,28,54,.05),0 14px 36px rgba(14,28,54,.08)}
+    #yatirimci .chart figcaption{font-weight:600;font-size:1rem}
+    #yatirimci .chart .lg i{border-radius:50%;width:9px;height:9px}
+    #yatirimci .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
+    :root[data-theme="dark"] #yt-kpi.kpi div,:root[data-theme="dark"] #yatirimci .chart{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.35)}
+    @media (max-width:640px){#yt-kpi.kpi b{font-size:1.2rem}#yt-kpi.kpi div{padding:.85rem .9rem}#yatirimci .chart{padding:1rem 1rem .6rem}}
+        #yatirimci .chart .hf-n{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:.2rem 0 .5rem}
+    #yt-kpi.kpi{grid-template-columns:repeat(4,1fr)}
+    #yt-kpi.kpi div>span:last-child{font-size:.76rem;color:var(--muted)}
+    #yt-kpi.kpi b{color:var(--ink)}
+    .yt-bars{display:grid;gap:.85rem;margin:.6rem 0 .5rem;font-family:var(--sans)}
+    .yt-bars .r{display:grid;grid-template-columns:8.5rem 1fr;gap:.2rem .8rem;align-items:center;font-size:.9rem}
+    .yt-bars .r>span{color:var(--ink);font-weight:600}
+    .yt-bars .t{position:relative;height:1.5rem;background:var(--hf-son);border-radius:.5rem;overflow:hidden;display:flex}
+    .yt-bars .t i{display:block;height:100%}
+    .yt-bars .v{grid-column:2;font-size:.8rem;color:var(--muted)}
+    .yt-bars .v b{color:var(--ink);font-weight:700}
+    @media (max-width:640px){#yt-kpi.kpi{grid-template-columns:repeat(2,1fr);gap:.8rem .6rem}.yt-bars .r{grid-template-columns:1fr}.yt-bars .v{grid-column:1}}
+/* enflasyon sekmesi */
+    #enflasyon .hf-top{background:none;border:none;padding:0}
+    #enflasyon .hf-top .hf-et{margin:0 0 .7rem}
+    #en-kpi.kpi{gap:.8rem}
+    #en-kpi.kpi div{background:var(--panel);border:none;border-radius:1.1rem;padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(14,28,54,.05),0 10px 28px rgba(14,28,54,.07)}
+    #en-kpi.kpi div>span:first-child{font-size:.8rem;color:var(--muted)}
+    #en-kpi.kpi b{font-size:1.45rem;font-weight:600;letter-spacing:-.01em;margin:.15rem 0}
+    #enflasyon .chart{border:none;border-radius:1.25rem;padding:1.25rem 1.25rem .75rem;margin:1.1rem 0;box-shadow:0 1px 2px rgba(14,28,54,.05),0 14px 36px rgba(14,28,54,.08)}
+    #enflasyon .chart figcaption{font-weight:600;font-size:1rem}
+    #enflasyon .chart .lg i{border-radius:50%;width:9px;height:9px}
+    #enflasyon .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
+    :root[data-theme="dark"] #en-kpi.kpi div,:root[data-theme="dark"] #enflasyon .chart{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.35)}
+    @media (max-width:640px){#en-kpi.kpi b{font-size:1.2rem}#en-kpi.kpi div{padding:.85rem .9rem}#enflasyon .chart{padding:1rem 1rem .6rem}}
+            #enflasyon .chart .hf-n{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:.2rem 0 .5rem}
+    #enflasyon .chart .tip strong{font-weight:700}
+    #en-kpi.kpi{grid-template-columns:repeat(4,1fr)}
+    #en-kpi.kpi div>span:last-child{font-size:.76rem;color:var(--muted)}
+    #en-kpi.kpi b{color:var(--ink)}
+    #en-tcmb .twrap{margin:.5rem 0}
+    @media (max-width:640px){#en-kpi.kpi{grid-template-columns:repeat(2,1fr);gap:.8rem .6rem}}
+.grp[hidden]{display:none}
     .chart{position:relative;margin:1.25rem 0;background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:1rem 1rem .5rem}
     .chart figcaption{font-family:var(--sans);font-weight:700;font-size:.95rem;color:var(--ink)}
     .chart .lg{display:flex;flex-wrap:wrap;gap:.35rem 1rem;font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:.35rem 0 .25rem}
@@ -147,7 +192,7 @@
   <script src="/pwa.js" defer></script>
 <!-- seo:start -->
   <link rel="canonical" href="https://ibrahimethemafacan.com/araclar/makro.html">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ibrahimethemafacan.com/#website","url":"https://ibrahimethemafacan.com/","name":"İbrahim Ethem Afacan","inLanguage":"tr","publisher":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"Person","@id":"https://ibrahimethemafacan.com/#person","name":"İbrahim Ethem Afacan","url":"https://ibrahimethemafacan.com/hakkinda.html","jobTitle":"Portföy Yöneticisi","sameAs":["https://www.linkedin.com/in/ibrahim-ethem-afacan-563142a1/","https://x.com/ibrahim___ethem","https://www.instagram.com/ibrahimethemafacan"]},{"@type":"WebPage","@id":"https://ibrahimethemafacan.com/araclar/makro.html","url":"https://ibrahimethemafacan.com/araclar/makro.html","name":"Makro Göstergeler","description":"TCMB verileriyle Türkiye ekonomisi: yabancı yatırımcıların hisse ve tahvil alımları, politika faizi, para arzı, kredi büyümesi, TCMB rezervleri, piyasa beklentileri, güven endeksleri, cari denge ve dünya piyasaları.","inLanguage":"tr","isPartOf":{"@id":"https://ibrahimethemafacan.com/#website"},"author":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://ibrahimethemafacan.com/"},{"@type":"ListItem","position":2,"name":"Araçlar","item":"https://ibrahimethemafacan.com/araclar/"},{"@type":"ListItem","position":3,"name":"Makro Göstergeler","item":"https://ibrahimethemafacan.com/araclar/makro.html"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ibrahimethemafacan.com/#website","url":"https://ibrahimethemafacan.com/","name":"İbrahim Ethem Afacan","inLanguage":"tr","publisher":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"Person","@id":"https://ibrahimethemafacan.com/#person","name":"İbrahim Ethem Afacan","url":"https://ibrahimethemafacan.com/hakkinda.html","jobTitle":"Portföy Yöneticisi","sameAs":["https://www.linkedin.com/in/ibrahim-ethem-afacan-563142a1/","https://x.com/ibrahim___ethem","https://www.instagram.com/ibrahimethemafacan"]},{"@type":"WebPage","@id":"https://ibrahimethemafacan.com/araclar/makro.html","url":"https://ibrahimethemafacan.com/araclar/makro.html","name":"Makro Göstergeler","description":"Piyasaları en çok etkileyen göstergeler tek sayfada: TCMB&#39;nin haftalık verileri (yabancı akımı, döviz mevduatı, rezervler), yatırımcı sayıları, dünya piyasaları, enflasyon ve beklentiler, kart harcamaları.","inLanguage":"tr","isPartOf":{"@id":"https://ibrahimethemafacan.com/#website"},"author":{"@id":"https://ibrahimethemafacan.com/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana Sayfa","item":"https://ibrahimethemafacan.com/"},{"@type":"ListItem","position":2,"name":"Araçlar","item":"https://ibrahimethemafacan.com/araclar/"},{"@type":"ListItem","position":3,"name":"Makro Göstergeler","item":"https://ibrahimethemafacan.com/araclar/makro.html"}]}]}</script>
 <!-- seo:end -->
 </head>
 <body>
@@ -169,14 +214,12 @@
   <main class="wrap narrow">
     <article class="prose wide">
       <h1>Makro göstergeler</h1>
-      <p>Türkiye ekonomisinin piyasaları en çok etkileyen göstergeleri, TCMB verileriyle tek sayfada: yabancı yatırımcıların hisse ve tahvil alımları, faiz, para ve kredi, merkez bankası rezervleri, piyasa beklentileri, güven endeksleri ve cari denge; ayrıca dünya borsaları, emtialar, ABD tahvil faizi ve altın ETF akımları. Veriler 3 Aralık 2026 itibarıyla yayımlanmış son değerlerdir.</p>
+      <p>Piyasaları en çok etkileyen göstergeler tek sayfada: TCMB'nin haftalık verileri, MKK kayıtlarına göre yatırımcı sayıları, dünya piyasaları, gerçekleşen enflasyon ile enflasyon beklentileri ve kart harcamaları. Veriler 4 Aralık 2026 itibarıyla yayımlanmış son değerlerdir.</p>
     </article>
 
-    <p class="calc-note" style="border-left:3px solid var(--accent);padding:.6rem .9rem;background:var(--panel);border-radius:.4rem">Bu sayfadaki veriler (Dünya piyasaları bölümü hariç) TCMB EVDS'den, yapay zekâ destekli bir araçla (EVDS MCP) derlenmiştir. TCMB yalnızca veri sağlayıcısıdır; tablolar, hesaplamalar ve yorumlar TCMB'ye ait değildir ve yapay zekâ ile hazırlanmıştır. Yanlış seri seçimi gibi hatalar olabilir; verileri kullanmadan önce <a href="https://evds3.tcmb.gov.tr/" rel="noopener" target="_blank">EVDS</a> üzerinden teyit etmeniz kullanıcının sorumluluğundadır.</p>
+    <p class="calc-note" style="border-left:3px solid var(--accent);padding:.6rem .9rem;background:var(--panel);border-radius:.4rem">Bu sayfadaki TCMB ve TÜİK verileri TCMB EVDS'den, yapay zekâ destekli bir araçla (EVDS MCP) derlenmiştir. TCMB yalnızca veri sağlayıcısıdır; tablolar, hesaplamalar ve yorumlar TCMB'ye ait değildir ve yapay zekâ ile hazırlanmıştır. Yanlış seri seçimi gibi hatalar olabilir; verileri kullanmadan önce <a href="https://evds3.tcmb.gov.tr/" rel="noopener" target="_blank">EVDS</a> üzerinden teyit etmeniz kullanıcının sorumluluğundadır.</p>
 
-    <div class="kpi" id="kpi"></div>
-
-    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Haftalık TCMB</button><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg>Dünya piyasaları</button><button type="button" role="tab" data-t="yabanci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Yabancı yatırımcılar</button><button type="button" role="tab" data-t="para" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 15.5l7-7"/><circle cx="9" cy="9" r="1.3"/><circle cx="15" cy="15" r="1.3"/></svg>Faiz, para ve kredi</button><button type="button" role="tab" data-t="beklenti" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9z"/><path d="M8 16l3-3 2 2 3-4"/></svg>Beklentiler</button><button type="button" role="tab" data-t="guven" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17a8.5 8.5 0 0 1 17 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.4"/></svg>Güven</button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Kart harcamaları</button><button type="button" role="tab" data-t="dis" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M8 20h8M5 7h14"/><path d="M5 7l-2.5 6h5zM19 7l-2.5 6h5z"/></svg>Cari denge</button></nav>
+    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Haftalık TCMB</button><button type="button" role="tab" data-t="yatirimci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.900 1.900 6.500 5.500M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.800c2 .700 3.200 2.400 3.500 5.200"/></svg>Yatırımcı sayıları</button><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg>Dünya piyasaları</button><button type="button" role="tab" data-t="enflasyon" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/><path d="M3 21h18"/></svg>Enflasyon</button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg>Kart harcamaları</button></nav>
 
     <section class="grp" id="haftalik">
       <div class="gh-row"><h2 class="gh">Haftalık TCMB verileri</h2></div>
@@ -190,68 +233,32 @@
       <p class="calc-note">*Parite etkisinden arındırılmış; gerçek ve tüzel kişilerin toplamı. **Türkiye'deki bankaların yurt dışı şubeleri hariç. Grafiklerde sağdaki gölgeli sütun son açıklanan haftadır. Kaynak: TCMB EVDS.<span id="hf-guncel"></span></p>
     </section>
 
-    <section class="grp" id="yabanci">
-      <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="26" r="16" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="2.5"/><ellipse cx="22" cy="26" rx="7" ry="16" stroke="#0E3A8C" stroke-width="1.8"/><line x1="6" y1="26" x2="38" y2="26" stroke="#0E3A8C" stroke-width="1.8"/>
-<rect x="40" y="44" width="6" height="14" rx="1.5" fill="#A9C6FF"/><rect x="49" y="36" width="6" height="22" rx="1.5" fill="#1A5FFF"/><rect x="58" y="40" width="5" height="18" rx="1.5" fill="#40C0FF"/>
-<path d="M30 44 Q32 54 40 52" stroke="#1A5FFF" stroke-width="2.5"/><polyline points="36,48 40,52 36,56" stroke="#1A5FFF" stroke-width="2.5"/></svg><h2 class="gh">Yabancı yatırımcılar</h2></div>
+    <section class="grp" id="yatirimci">
+      <div class="gh-row"><h2 class="gh">Yatırımcı sayıları</h2></div>
       <article class="prose wide">
-        <p>Yurt dışında yerleşik yatırımcıların Türkiye'deki hisse senedi ve devlet tahvili (DİBS) alım-satımları. TCMB her perşembe bir önceki haftanın verisini yayımlar. Artı değer net alımı, eksi değer net satışı gösterir; rakamlar milyon dolardır ve fiyat ile kur değişimlerinden arındırılmıştır. “Yabancı borsaya geri döndü mü?” sorusunun en doğrudan cevabı burada.</p>
+        <p>Merkezi Kayıt Kuruluşu'nun (MKK) kayıtlarına göre Türkiye'de hesabında bakiye bulunan yatırımcıların sayısı: pay senedi, yatırım fonu ve kripto varlık. Veriler her gün kendiliğinden güncellenir.</p>
       </article>
-      <figure class="chart" id="c-wk"><figcaption>Son 12 hafta, milyon dolar</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-yf"><figcaption>Yıllara göre, milyon dolar</figcaption><div class="lg"></div><div class="plot"></div></figure>
-      <details class="tbl"><summary>Tablo olarak göster</summary>
-      <article class="prose wide"><h3>Son 12 hafta</h3></article>
-      <p class="unit">Milyon dolar</p>
-      <div class="twrap"><table class="kt" id="t-wk"><thead><tr><th>Hafta</th><th>Hisse senedi</th><th>Devlet tahvili</th><th>Toplam*</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
-      <p class="calc-note">* Toplam; hisse ve devlet tahviline ek olarak Hazine'nin yurt dışında ihraç ettiği eurobondları ve özel sektör borçlanma araçlarını da kapsar.</p>
-      <article class="prose wide"><h3>Yıllara göre</h3></article>
-      <p class="unit">Milyon dolar</p>
-      <div class="twrap"><table class="kt" id="t-yf"><thead><tr><th>Yıl</th><th>Hisse senedi</th><th>Devlet tahvili</th><th>Toplam*</th></tr></thead><tbody></tbody></table></div>
-      </details>
-      <p class="calc-note" id="stok-not"></p>
+      <div class="hf-top"><p class="hf-et">Günlük özet · <span id="yt-gun"></span></p><div class="kpi" id="yt-kpi"></div></div>
+      <figure class="chart" id="yt-ay"><figcaption>Pay senedi yatırımcı sayısı, ay sonu, milyon kişi</figcaption><p class="hf-n" id="yt-ay-not"></p><div class="plot"></div></figure>
+      <figure class="chart" id="yt-deg"><figcaption>Aylık değişim, bin kişi</figcaption><p class="hf-n" id="yt-deg-not"></p><div class="plot"></div></figure>
+      <figure class="chart" id="yt-kars"><figcaption>Hangi varlıkta kaç yatırımcı var?</figcaption><p class="hf-n" id="yt-kars-not"></p><div class="yt-bars" id="yt-bars"></div></figure>
+      <figure class="chart" id="yt-yy"><figcaption>Yerli ve yabancı: sayı az, pay büyük</figcaption><p class="hf-n" id="yt-yy-not"></p><div class="yt-bars" id="yt-yyb"></div></figure>
+      <p class="calc-note">Bakiyeli yatırımcı: hesabında ilgili varlıktan bakiye bulunan tekil yatırımcı. Bir kişi birden fazla varlıkta sayılabildiği için varlıkların toplamı, toplam yatırımcı sayısından büyüktür. Yerli/yabancı dağılımındaki portföy değeri, Borsa İstanbul'da işlem görebilir (halka açık) payları kapsar. Kaynak: MKK Veri Analiz Platformu (vap.org.tr).<span id="yt-guncel"></span></p>
     </section>
 
-    <section class="grp" id="para">
-      <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="22" cy="50" rx="14" ry="5" fill="#A9C6FF" stroke="#0E3A8C" stroke-width="2"/><path d="M8 50 V44" stroke="#0E3A8C" stroke-width="2"/><path d="M36 50 V44" stroke="#0E3A8C" stroke-width="2"/><ellipse cx="22" cy="44" rx="14" ry="5" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="2"/><path d="M8 44 V38 M36 44 V38" stroke="#0E3A8C" stroke-width="2"/><ellipse cx="22" cy="38" rx="14" ry="5" fill="#fff" stroke="#0E3A8C" stroke-width="2"/>
-<circle cx="46" cy="20" r="14" fill="#1A5FFF"/><line x1="40" y1="27" x2="52" y2="13" stroke="#fff" stroke-width="2.5"/><circle cx="41" cy="15" r="2.5" stroke="#fff" stroke-width="2"/><circle cx="51" cy="25" r="2.5" stroke="#fff" stroke-width="2"/></svg><h2 class="gh">Faiz, para ve kredi</h2></div>
+                    <section class="grp" id="enflasyon">
+      <div class="gh-row"><h2 class="gh">Enflasyon</h2></div>
       <article class="prose wide">
-        <p>Politika faizi yıl sonu düzeyindedir. Para arzı (M3) ve banka kredileri, bir önceki yıl sonuna göre değişimi gösterir; kredilere döviz krediler de dahildir, bu yüzden kurdaki artış da büyümeye yansır. TCMB rezervi, altın ve döviz dahil brüt rezervdir. Reel politika faizi, politika faizinin aynı yılın yıl sonu enflasyonundan (TÜFE) arındırılmış hâlidir: (1 + faiz) / (1 + enflasyon) − 1. Eksi değer, faizin enflasyonun altında kaldığını gösterir.</p>
+        <p>TÜİK'in açıkladığı tüketici enflasyonu (TÜFE) ile TCMB anketlerindeki 12 ay sonrası enflasyon beklentileri: hanehalkı, reel sektör ve piyasa katılımcıları. Altta TCMB'nin kendi tahmini ve ara hedefleri yer alır.</p>
       </article>
-      <figure class="chart" id="c-para"><figcaption>Yıl sonu politika faizi ile para arzı ve kredi büyümesi, %</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-reel"><figcaption>Reel politika faizi, yıl sonu, %</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-res"><figcaption>TCMB brüt rezervi, yıl sonu, milyar dolar</figcaption><div class="lg"></div><div class="plot"></div></figure>
-      <figure class="chart" id="c-nres"><figcaption id="nres-cap"></figcaption><div class="kpi" id="kpi-nres" style="margin:.6rem 0 .2rem"></div>
-        <p class="calc-note" style="margin:.5rem 0 0">Net rezerv, brüt rezervden TCMB'nin döviz yükümlülüklerinin (bankaların zorunlu karşılıkları ve döviz mevduatları gibi) düşülmesiyle bulunur. Swap hariç net rezerv, bundan bir de TCMB'nin bankalarla yaptığı döviz swaplarını çıkarır; Merkez Bankası'nın gerçekten kendisine ait, serbestçe kullanabileceği rezervi en yakın bu rakam gösterir. Haftalık net rezerv verileri TCMB'nin analitik bilançosundan hesaplanan piyasa tahminleridir.</p></figure>
-      <details class="tbl"><summary>Tablo olarak göster</summary>
-      <div class="twrap"><table class="kt" id="t-para"><thead><tr><th>Yıl</th><th>Politika faizi</th><th>Yıllık enflasyon</th><th>Reel faiz</th><th>Para arzı (M3)</th><th>Banka kredileri</th><th>TCMB brüt rezervi (milyar $)</th></tr></thead><tbody></tbody></table></div>
-      </details>
-      <p class="calc-note" id="para-not"></p>
-    </section>
-
-    <section class="grp" id="beklenti">
-      <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="34" height="46" rx="5" fill="#fff" stroke="#0E3A8C" stroke-width="2.5"/><rect x="17" y="6" width="16" height="8" rx="2" fill="#A9C6FF" stroke="#0E3A8C" stroke-width="2"/>
-<line x1="15" y1="24" x2="35" y2="24" stroke="#A9C6FF" stroke-width="2.5"/><line x1="15" y1="32" x2="30" y2="32" stroke="#A9C6FF" stroke-width="2.5"/><line x1="15" y1="40" x2="33" y2="40" stroke="#A9C6FF" stroke-width="2.5"/>
-<polyline points="30,52 40,44 48,46 58,30" stroke="#1A5FFF" stroke-width="2.5" stroke-dasharray="4 4"/><circle cx="58" cy="30" r="4" fill="#40C0FF" stroke="#0E3A8C" stroke-width="2"/></svg><h2 class="gh">Piyasa beklentileri</h2></div>
-      <article class="prose wide">
-        <p>TCMB'nin her ay ekonomistler ve piyasa profesyonellerine yaptığı Piyasa Katılımcıları Anketi. Enflasyon, politika faizi ve dolar kuru için yıl sonu ve 12 ay sonrası beklentiler; en yeni anket en üstte.</p>
-      </article>
-      <figure class="chart" id="c-pka"><figcaption>Enflasyon ve politika faizi beklentileri, %</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-usd"><figcaption>Dolar/TL beklentisi</figcaption><div class="lg"></div><div class="plot"></div></figure>
-      <details class="tbl"><summary>Tablo olarak göster</summary>
-      <div class="twrap"><table class="kt" id="t-pka"><thead><tr><th rowspan="2">Anket</th><th colspan="2" style="text-align:right">Enflasyon</th><th colspan="2" style="text-align:right">Politika faizi</th><th colspan="2" style="text-align:right">Dolar/TL</th></tr><tr><th>Yıl sonu</th><th>12 ay sonra</th><th>Yıl sonu</th><th>12 ay sonra</th><th>Yıl sonu</th><th>12 ay sonra</th></tr></thead><tbody></tbody></table></div>
-      </details>
-      <p class="calc-note" id="pka-not"></p>
-    </section>
-
-    <section class="grp" id="guven">
-      <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M8 46 A24 24 0 0 1 56 46" stroke="#E6F0FE" stroke-width="9"/><path d="M8 46 A24 24 0 0 1 20 25" stroke="#E3A29A" stroke-width="9"/><path d="M44 25 A24 24 0 0 1 56 46" stroke="#1A5FFF" stroke-width="9"/><path d="M20 25 A24 24 0 0 1 44 25" stroke="#A9C6FF" stroke-width="9"/>
-<line x1="32" y1="46" x2="44" y2="30" stroke="#0E3A8C" stroke-width="3"/><circle cx="32" cy="46" r="5" fill="#0E3A8C"/><line x1="8" y1="56" x2="56" y2="56" stroke="#A9C6FF" stroke-width="2"/></svg><h2 class="gh">Güven endeksleri</h2></div>
-      <article class="prose wide">
-        <p>Tüketici güven endeksi hanelerin, reel kesim güven endeksi imalat sanayi firmalarının ekonomiye bakışını ölçer. Her iki endekste de 100'ün üstü iyimserliği, altı kötümserliği gösterir. Reel kesim güveni mevsimsellikten arındırılmıştır.</p>
-      </article>
-      <figure class="chart" id="c-gm"><figcaption>Son 13 ay</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-gy"><figcaption>Yıllık ortalamalar</figcaption><div class="lg"></div><div class="plot"></div></figure>
-      <details class="tbl"><summary>Tablo olarak göster</summary>
-      <article class="prose wide"><h3>Son 13 ay</h3></article>
-      <div class="twrap"><table class="kt" id="t-gm"><thead><tr><th>Ay</th><th>Tüketici güveni</th><th>Reel kesim güveni</th></tr></thead><tbody></tbody></table></div>
-      <article class="prose wide"><h3>Yıllık ortalamalar</h3></article>
-      <div class="twrap"><table class="kt" id="t-gy"><thead><tr><th>Yıl</th><th>Tüketici güveni</th><th>Reel kesim güveni</th></tr></thead><tbody></tbody></table></div>
-      </details>
+      <div class="hf-top"><p class="hf-et">Son açıklanan ay · <span id="en-donem"></span></p><div class="kpi" id="en-kpi"></div></div>
+      <figure class="chart" id="en-yil"><figcaption>Gerçekleşen yıllık enflasyon (TÜFE), %</figcaption><p class="hf-n" id="en-yil-not"></p><div class="plot"></div></figure>
+      <figure class="chart" id="en-ay"><figcaption>Aylık enflasyon, %</figcaption><p class="hf-n" id="en-ay-not"></p><div class="plot"></div></figure>
+      <figure class="chart" id="en-bek"><figcaption>12 ay sonrası enflasyon beklentileri, %</figcaption><p class="hf-n" id="en-bek-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <figure class="chart" id="en-tcmb"><figcaption>TCMB'nin ara hedefleri ve tahminleri</figcaption>
+        <div class="twrap"><table class="kt"><thead><tr><th>Dönem</th><th>Ara hedef</th><th>TCMB tahmini</th></tr></thead><tbody></tbody></table></div>
+        <p class="hf-n" id="en-tcmb-not"></p></figure>
+      <p class="calc-note">Yıllık enflasyon, TÜFE'nin bir önceki yılın aynı ayına göre; aylık enflasyon bir önceki aya göre değişimidir (2025=100 bazlı endeks). Beklentiler TCMB'nin Sektörel Enflasyon Beklentileri verisidir: Piyasa Katılımcıları Anketi, İktisadi Yönelim Anketi (reel sektör) ve Hanehalkı Beklenti Anketi. Kaynak: TÜİK, TCMB EVDS.<span id="en-guncel"></span></p>
     </section>
 
     <section class="grp" id="kart">
@@ -266,25 +273,7 @@
       </details>
     </section>
 
-    <section class="grp" id="dis">
-      <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><line x1="32" y1="10" x2="32" y2="54" stroke="#0E3A8C" stroke-width="2.5"/><line x1="22" y1="56" x2="42" y2="56" stroke="#0E3A8C" stroke-width="3"/><line x1="10" y1="18" x2="54" y2="14" stroke="#0E3A8C" stroke-width="2.5"/><circle cx="32" cy="16" r="3" fill="#0E3A8C"/>
-<path d="M4 36 L10 18 L16 36 Z" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="1.8"/><path d="M3 36 Q10 42 17 36" fill="#40C0FF" stroke="#0E3A8C" stroke-width="1.8"/>
-<path d="M48 32 L54 14 L60 32 Z" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="1.8"/><path d="M47 32 Q54 38 61 32" fill="#1A5FFF" stroke="#0E3A8C" stroke-width="1.8"/></svg><h2 class="gh">Cari denge</h2></div>
-      <article class="prose wide">
-        <p>Cari işlemler dengesi; mal ve hizmet ticareti, faiz ve kâr payı ödemeleri ile işçi gelirleri dahil Türkiye'nin dünyayla olan döviz akımlarının net sonucudur. Eksi değer cari açığı, artı değer cari fazlayı gösterir; rakamlar milyar dolardır. Turizm gelirleri nedeniyle yaz aylarında genellikle fazla verilir.</p>
-      </article>
-      <figure class="chart" id="c-cm"><figcaption>Son 12 ay, milyar dolar</figcaption><div class="lg"></div><div class="plot"></div></figure><figure class="chart" id="c-cy"><figcaption>Yıllara göre, milyar dolar (2026: Ocak–Eylül)</figcaption><div class="lg"></div><div class="plot"></div></figure>
-      <details class="tbl"><summary>Tablo olarak göster</summary>
-      <article class="prose wide"><h3>Yıllara göre</h3></article>
-      <p class="unit">Milyar dolar</p>
-      <div class="twrap"><table class="kt" id="t-cy"><thead><tr><th>Yıl</th><th>Cari denge</th></tr></thead><tbody></tbody></table></div>
-      <article class="prose wide"><h3>Son 12 ay</h3></article>
-      <p class="unit">Milyar dolar</p>
-      <div class="twrap"><table class="kt" id="t-cm"><thead><tr><th>Ay</th><th>Cari denge</th></tr></thead><tbody></tbody><tfoot></tfoot></table></div>
-      </details>
-    </section>
-
-    <section class="grp" id="dunya">
+        <section class="grp" id="dunya">
       <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="30" r="20" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="2.5"/><ellipse cx="26" cy="30" rx="9" ry="20" stroke="#0E3A8C" stroke-width="1.8"/><line x1="6" y1="30" x2="46" y2="30" stroke="#0E3A8C" stroke-width="1.8"/><path d="M9 20 H43 M9 40 H43" stroke="#A9C6FF" stroke-width="1.8"/>
 <polyline points="30,54 40,44 47,48 60,30" stroke="#1A5FFF" stroke-width="3"/><polyline points="53,30 60,30 60,37" stroke="#1A5FFF" stroke-width="3"/><circle cx="14" cy="56" r="5" fill="#E8B43A" stroke="#0E3A8C" stroke-width="1.8"/></svg><h2 class="gh">Dünya piyasaları</h2></div>
       <article class="prose wide">
@@ -337,35 +326,6 @@
     function fill(id,html){document.querySelector('#'+id+' tbody').innerHTML=html;}
     function sum(a,k){return a.reduce(function(s,r){return s+r[k];},0);}
 
-    fill('t-wk',D.wk.map(function(r){return '<tr><td>'+tarih(r.d)+'</td><td>'+sg(r.h)+'</td><td>'+sg(r.b)+'</td><td>'+sg(r.t)+'</td></tr>';}).join(''));
-    document.querySelector('#t-wk tfoot').innerHTML='<tr><td><b>12 hafta toplamı</b></td><td><b>'+sg(sum(D.wk,'h'))+'</b></td><td><b>'+sg(sum(D.wk,'b'))+'</b></td><td><b>'+sg(sum(D.wk,'t'))+'</b></td></tr>';
-    fill('t-yf',D.yf.map(function(r){return '<tr><td>'+r.y+'</td><td>'+sg(r.h)+'</td><td>'+sg(r.b)+'</td><td>'+sg(r.t)+'</td></tr>';}).join(''));
-    document.getElementById('stok-not').innerHTML='2026 satırı 27 Kasım\'a kadardır. 27 Kasım itibarıyla yabancıların elindeki hisse senetlerinin piyasa değeri '+n1.format(D.stok.h/1000)+' milyar dolar, devlet tahvillerinin değeri '+n1.format(D.stok.b/1000)+' milyar dolar.';
-
-    fill('t-para',D.para.map(function(r){return '<tr><td>'+r.y+'</td><td>'+pct(r.pf)+'</td><td>'+pct(r.tf)+'</td><td>'+pc(r.rf)+'</td><td>'+pc(r.m3)+'</td><td>'+pc(r.kr)+'</td><td>'+n1.format(r.res)+'</td></tr>';}).join(''));
-    document.getElementById('para-not').innerHTML='2026 satırı, yıl tamamlanmadığı için son 12 aylık değişimi gösterir: para arzı 27 Kasım\'a kadar '+pc(D.m3yoy)+', banka kredileri Eylül sonuna kadar '+pc(D.kryoy)+' büyüdü. Politika faizi 22 Ekim kararından sonraki düzeydir; 2026 reel faizi Kasım itibarıyla yıllık %'+n1.format(D.para[D.para.length-1].tf)+' enflasyona göre hesaplanmıştır. 27 Kasım\'da brüt rezervin '+n1.format(D.res.g/1000)+' milyar doları altın, '+n1.format(D.res.d/1000)+' milyar doları dövizdir.';
-
-    fill('t-pka',D.pka.slice().reverse().map(function(r){return '<tr><td>'+ay(r.m)+'</td><td>'+pct(r.ye)+'</td><td>'+pct(r.t12)+'</td><td>'+pct(r.pfye)+'</td><td>'+pct(r.pf12)+'</td><td>'+n2.format(r.usdye)+'</td><td>'+n2.format(r.usd12)+'</td></tr>';}).join(''));
-    var pl=D.pka[D.pka.length-1];
-    document.getElementById('pka-not').innerHTML='Kasım 2026 anketinde katılımcılar 2027 sonu için %'+n1.format(pl.ny)+' enflasyon bekliyor. Ocak\'taki ankette 2026 sonu enflasyon beklentisi %'+n1.format(D.pka.filter(function(x){return x.m==='2026-1';})[0].ye)+' idi; Kasım\'da %'+n1.format(pl.ye)+' düzeyine yükseldi. Ocak 2026 öncesi anketlerde “yıl sonu” 2025 sonunu ifade eder.';
-
-    fill('t-gm',D.guven.m.slice().reverse().map(function(r){return '<tr><td>'+ay(r.m)+'</td><td>'+n1.format(r.t)+'</td><td>'+n1.format(r.r)+'</td></tr>';}).join(''));
-    fill('t-gy',D.guven.y.map(function(r){return '<tr><td>'+r.y+'</td><td>'+n1.format(r.t)+'</td><td>'+n1.format(r.r)+'</td></tr>';}).join(''));
-
-    fill('t-cy',D.cari.y.map(function(r){return '<tr><td>'+r.y+'</td><td>'+sg(r.v,n1)+'</td></tr>';}).join(''));
-    fill('t-cm',D.cari.m.slice().reverse().map(function(r){return '<tr><td>'+ay(r.m)+'</td><td>'+sg(r.v,n2)+'</td></tr>';}).join(''));
-    document.querySelector('#t-cm tfoot').innerHTML='<tr><td><b>12 aylık toplam</b></td><td><b>'+sg(D.cari.r12,n1)+'</b></td></tr>';
-    document.querySelector('#t-cy tbody tr:last-child td').innerHTML='2026* <span style="color:var(--muted);font-size:.8em">(Ocak–Eylül)</span>';
-
-    var yf26=D.yf[D.yf.length-1], gl=D.guven.m[D.guven.m.length-1];
-    document.getElementById('kpi').innerHTML=[
-      ['Politika faizi, 22 Ekim 2026\'da %37\'den indirildi','%36'],
-      ['TCMB brüt rezervi, milyar $, 27 Kasım',n1.format(D.res.t/1000)],
-      ['Yabancıların net hisse alımı, milyar $, 2026 başından beri',sg(yf26.h/1000,n1)],
-      ['Yıl sonu enflasyon beklentisi, Kasım anketi',pct(pl.ye)],
-      ['Tüketici güveni, Kasım 2026',n1.format(gl.t)],
-      ['Cari denge, milyar $, son 12 ay',sg(D.cari.r12,n1)]
-    ].map(function(x){return '<div><b>'+x[1]+'</b><span>'+x[0]+'</span></div>';}).join('');
     /* ---- grafikler ---- */
     var C1='#1A5FFF',C2='#E8862A',C3='#14A38B',UP='#12805C',DN='#A33A2E';
     var SVGNS='http://www.w3.org/2000/svg';
@@ -413,23 +373,6 @@
     var AYK=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
     function ayk(m){var p=m.split('-');return AYK[+p[1]-1]+' '+p[0].slice(2);}
     function tk(d){var p=d.split('-');return (+p[0])+' '+AYK[+p[1]-1];}
-    var wk=D.wk.slice().reverse();
-    chart('c-wk',{type:'bar',labels:wk.map(function(r){return r.d;}),short:tk,tipLabel:function(d){return tarih(d)+' haftası';},fmt:fM,lw:50,series:[{name:'Hisse senedi',color:C1,values:wk.map(function(r){return r.h;})},{name:'Devlet tahvili',color:C2,values:wk.map(function(r){return r.b;})}]});
-    chart('c-yf',{type:'bar',labels:D.yf.map(function(r){return r.y;}),fmt:fM,lw:36,series:[{name:'Hisse senedi',color:C1,values:D.yf.map(function(r){return r.h;})},{name:'Devlet tahvili',color:C2,values:D.yf.map(function(r){return r.b;})},{name:'Toplam',color:C3,values:D.yf.map(function(r){return r.t;})}]});
-    chart('c-para',{type:'line',labels:D.para.map(function(r){return r.y;}),fmt:fP,fmtAxis:fPa,min:0,series:[{name:'Politika faizi',color:C1,values:D.para.map(function(r){return r.pf;})},{name:'Para arzı (M3) büyümesi',color:C2,values:D.para.map(function(r){return r.m3;})},{name:'Kredi büyümesi',color:C3,values:D.para.map(function(r){return r.kr;})}]});
-    chart('c-reel',{type:'bar',sign:true,labels:D.para.map(function(r){return r.y;}),fmt:function(v){return (v<0?'−':v>0?'+':'')+'%'+n1.format(Math.abs(v));},fmtAxis:fPa,series:[{name:'Reel politika faizi',color:UP,values:D.para.map(function(r){return r.rf;})}]});
-    chart('c-res',{type:'bar',vals:true,fmtVal:function(v){return n0.format(v);},labels:D.para.map(function(r){return r.y;}),fmt:function(v){return n1.format(v)+' milyar $';},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},series:[{name:'Brüt rezerv',color:C1,values:D.para.map(function(r){return r.res;})}]});
-    (function(){var r=D.nres;if(!r)return;document.getElementById('nres-cap').textContent='Rezervlerin yapısı, '+r.d+' haftası, milyar dolar'+(r.nd&&r.nd!==r.d?' (net ve swap hariç net rezerv: '+r.nd+' haftası)':'');
-      var sg=function(v){return (v<0?'−':'+')+n1.format(Math.abs(v));};
-      document.getElementById('kpi-nres').innerHTML=[['Brüt rezerv',r.b],['Net rezerv',r.n],['Swap hariç net rezerv',r.s]].map(function(x){var d=x[1][0]-x[1][1];
-        return '<div><b>'+n1.format(x[1][0])+'</b><span>'+x[0]+' · haftalık <span class="'+(d<0?'neg':'pos')+'">'+sg(d)+'</span> (önceki '+n1.format(x[1][1])+')</span></div>';}).join('');})();
-    chart('c-pka',{type:'line',labels:D.pka.map(function(r){return r.m;}),short:ayk,tipLabel:ay,fmt:fP,fmtAxis:fPa,lw:46,series:[{name:'Yıl sonu enflasyon',color:C1,values:D.pka.map(function(r){return r.ye;})},{name:'12 ay sonrası enflasyon',color:C2,values:D.pka.map(function(r){return r.t12;})},{name:'Yıl sonu politika faizi',color:C3,values:D.pka.map(function(r){return r.pfye;})}]});
-    chart('c-usd',{type:'line',labels:D.pka.map(function(r){return r.m;}),short:ayk,tipLabel:ay,fmt:function(v){return n2.format(v)+' TL';},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},lw:46,series:[{name:'Yıl sonu',color:C1,values:D.pka.map(function(r){return r.usdye;})},{name:'12 ay sonra',color:C2,values:D.pka.map(function(r){return r.usd12;})}]});
-    chart('c-gm',{type:'line',labels:D.guven.m.map(function(r){return r.m;}),short:ayk,tipLabel:ay,fmt:function(v){return n1.format(v);},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},ref:100,lw:46,series:[{name:'Tüketici güveni',color:C1,values:D.guven.m.map(function(r){return r.t;})},{name:'Reel kesim güveni',color:C2,values:D.guven.m.map(function(r){return r.r;})}]});
-    chart('c-gy',{type:'line',labels:D.guven.y.map(function(r){return r.y;}),fmt:function(v){return n1.format(v);},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},ref:100,series:[{name:'Tüketici güveni',color:C1,values:D.guven.y.map(function(r){return r.t;})},{name:'Reel kesim güveni',color:C2,values:D.guven.y.map(function(r){return r.r;})}]});
-    chart('c-cm',{type:'bar',sign:true,labels:D.cari.m.map(function(r){return r.m;}),short:ayk,tipLabel:ay,fmt:function(v){return fB(v)+' milyar $';},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},lw:46,series:[{name:'Cari denge',color:UP,values:D.cari.m.map(function(r){return r.v;})}]});
-    chart('c-cy',{type:'bar',sign:true,labels:D.cari.y.map(function(r){return r.y;}),fmt:function(v){return fB(v)+' milyar $';},fmtAxis:function(v){return (v<0?'−':'')+n0.format(Math.abs(v));},series:[{name:'Cari denge',color:UP,values:D.cari.y.map(function(r){return r.v;})}]});
-
     /* ---- dünya piyasaları ---- */
     var DN_=[["S&P 500|ABD","b",-0.6,5.7,7298.16],["Dow Jones|ABD","b",0.7,6.4,51156.87],["Nasdaq-100|ABD","b",-0.4,6.7,26948.1],["DAX|Almanya","b",1.6,-2.5,25917.05],["FTSE 100|İngiltere","b",2.2,6.8,10976.26],["CAC 40|Fransa","b",1.9,-5.6,8347.4],["Nikkei 225|Japonya","b",-0.9,16.3,59944.73],["KOSPI|Güney Kore","b",0.9,36.3,5241.55],["Şanghay|Çin","b",-1.6,-4.4,3618.69],["BIST 100|Türkiye","b",-1.4,-18.3,10922.46],["Altın|ons","e",3.6,-12.7,3766.76],["Gümüş|ons","e",4.6,-35.1,46.11],["Brent petrol|varil","e",-1.2,49.0,90.74],["Dolar endeksi|DXY","d",0.4,6.7,104.89]];
     var KAT={b:['Borsa',C1],e:['Emtia',C2],d:['Döviz',C3]};
@@ -585,11 +528,147 @@
       }).catch(function(){document.getElementById('hf-kpi').innerHTML='<div><span>Haftalık veri şu anda yüklenemedi.</span></div>';});
       var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
     })();
+    /* ---- yatırımcı sayısı (MKK VAP) ---- */
+    (function(){
+      var AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],AYU=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+      var NS='http://www.w3.org/2000/svg',J=null,MAVI='#1A5FFF',SARI='#F2A20C',LACI='#0E3A8C';
+      function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
+      function nf(v){return Math.round(v).toLocaleString('tr-TR');}
+      function f(v,d,sg){var s=Math.abs(v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});return (v<0?'−':(sg?'+':''))+s;}
+      function pd(v){return v>=1000?f(v/1000,2)+' trilyon TL':f(v,1)+' milyar TL';}
+      function ayAd(a,uz){var p=a.split('-');return (uz?AYU:AY)[+p[1]-1]+(uz||+p[1]===1||+p[1]===12?' '+p[0]:'');}
+      function plot(id,vals,ys,opt){
+        var box=document.querySelector('#'+id+' .plot');box.innerHTML='';
+        var w=box.clientWidth||680,mob=w<520,h=mob?220:260,m={t:24,r:mob?10:14,b:26,l:mob?34:40},n=vals.length;
+        var svg=el('svg',{viewBox:'0 0 '+w+' '+h,height:h,role:'img','aria-label':opt.label});box.appendChild(svg);
+        var x0=m.l,x1=w-m.r,bw=(x1-x0)/n,X=function(i){return x0+bw*(i+.5);},Y=function(v){return m.t+(ys[ys.length-1]-v)/(ys[ys.length-1]-ys[0])*(h-m.t-m.b);};
+        ys.forEach(function(v){svg.appendChild(el('line',{x1:x0,x2:x1,y1:Y(v),y2:Y(v),stroke:v===0&&opt.zero?'var(--muted)':'var(--rule)','stroke-width':1,'stroke-dasharray':v===0&&opt.zero?'':'2 4'}));svg.appendChild(el('text',{x:x0-6,y:Y(v)+4,'text-anchor':'end'},opt.fy(v)));});
+        J.ay.slice(opt.off).forEach(function(r,i){if(!mob||i%2===(n-1)%2)svg.appendChild(el('text',{x:X(i),y:h-8,'text-anchor':'middle'},AY[+r.a.split('-')[1]-1]));});
+        return {svg:svg,X:X,Y:Y,bw:bw,h:h,m:m,mob:mob};
+      }
+      function nice(mn,mx,n){var r=mx-mn||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),e=r/n/st;st*=e>=5?10:e>=2?5:e>=1?2:1;var a=Math.floor(mn/st)*st,b=Math.ceil(mx/st)*st,t=[];for(var v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t;}
+      function draw(){
+        if(!J||document.getElementById('yatirimci').hidden)return;
+        var A=J.ay,n=A.length,V=A.map(function(r){return r.y/1e6;});
+        var p=plot('yt-ay',V,nice(Math.min.apply(null,V)-.05,Math.max.apply(null,V)+.05,4),{off:0,label:'Pay senedi yatırımcı sayısı, ay sonu',fy:function(v){return f(v,1);}});
+        var pts=V.map(function(v,i){return p.X(i)+','+p.Y(v);}).join(' ');
+        p.svg.appendChild(el('polygon',{points:p.X(0)+','+(p.h-p.m.b)+' '+pts+' '+p.X(n-1)+','+(p.h-p.m.b),fill:'var(--hf-alan)'}));
+        p.svg.appendChild(el('polyline',{points:pts,fill:'none',stroke:MAVI,'stroke-width':2.4,'stroke-linejoin':'round','stroke-linecap':'round'}));
+        var im=V.indexOf(Math.max.apply(null,V)),iz=V.indexOf(Math.min.apply(null,V));
+        V.forEach(function(v,i){var key=i===im||i===iz||i===n-1||i===0;p.svg.appendChild(el('circle',{cx:p.X(i),cy:p.Y(v),r:key?4.2:2.6,fill:i===n-1?LACI:MAVI,stroke:'var(--panel)','stroke-width':1.2}));
+          if(key)p.svg.appendChild(el('text',{x:p.X(i),y:p.Y(v)+(i===iz?17:-9),'text-anchor':i===0?'start':i===n-1?'end':'middle',style:'font-weight:700;fill:var(--ink)'},f(v,2)));});
+        var D=[];for(var i=1;i<n;i++)D.push((A[i].y-A[i-1].y)/1000);
+        var q=plot('yt-deg',D,nice(Math.min.apply(null,D.concat([0])),Math.max.apply(null,D.concat([0])),5),{off:1,zero:true,label:'Pay senedi yatırımcı sayısında aylık değişim',fy:function(v){return String(v).replace('-','−');}});
+        var bw=Math.max(6,q.bw*.62);
+        D.forEach(function(v,i){var y0=q.Y(Math.max(v,0)),y1=q.Y(Math.min(v,0));q.svg.appendChild(el('rect',{x:q.X(i)-bw/2,y:y0,width:bw,height:Math.max(1,y1-y0),fill:v<0?SARI:MAVI,rx:3}));
+          if(!q.mob||Math.abs(v)>=100)q.svg.appendChild(el('text',{x:q.X(i),y:v<0?y1+13:y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'},f(v,0,1)));});
+      }
+      window.YTdraw=draw;
+      fetch('/veriler/vap-yatirimci.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+        J=d;var G=d.gun,g=G[G.length-1],dp=g.d.split('-'),A=d.ay,n=A.length,L=A[n-1],U=d.uyruk;
+        document.getElementById('yt-gun').textContent=(+dp[2])+' '+AYU[+dp[1]-1]+' '+dp[0];
+        function k(t,v,alt){return '<div><span>'+t+'</span><b>'+v+'</b><span>'+alt+'</span></div>';}
+        document.getElementById('yt-kpi').innerHTML=k('Pay senedi',nf(g.pay),pd(g.pay_pd))+k('Yatırım fonu',nf(g.fon),pd(g.fon_pd))+k('Kripto varlık',nf(g.kripto),pd(g.kripto_pd))+k('Toplam (tekil)',nf(g.top),'tüm varlıklar');
+        var im=0;A.forEach(function(r,i){if(r.y>A[im].y)im=i;});
+        var yb=null;A.forEach(function(r){if(r.a.slice(5)==='12'&&r.a!==L.a)yb=r;});
+        document.getElementById('yt-ay-not').textContent=ayAd(L.a,1)+' sonu: '+nf(L.y)+' kişi. Son 12 ayın zirvesi '+ayAd(A[im].a,1)+' ('+nf(A[im].y)+'); o tarihten bu yana '+f(L.y-A[im].y,0,1)+(yb?' · '+yb.a.slice(0,4)+' sonuna göre '+f(L.y-yb.y,0,1):'')+'.';
+        var seri=0;for(var i=n-1;i>0&&A[i].y<A[i-1].y;i--)seri++;var art=0;for(i=n-1;i>0&&A[i].y>A[i-1].y;i--)art++;
+        document.getElementById('yt-deg-not').textContent=ayAd(L.a,1)+' ayında '+f((L.y-A[n-2].y)/1000,1,1)+' bin kişi'+(seri>1?' · üst üste '+seri+' aydır azalıyor':art>1?' · üst üste '+art+' aydır artıyor':'')+'.';
+        var mx=Math.max(g.pay,g.fon,g.kripto,g.yap,g.osba,g.dibs);
+        function bar(ad,v,c,alt){return '<div class="r"><span>'+ad+'</span><div class="t"><i style="width:'+(v/mx*100).toFixed(1)+'%;background:'+c+'"></i></div><div class="v"><b>'+nf(v)+'</b> yatırımcı · '+alt+'</div></div>';}
+        document.getElementById('yt-bars').innerHTML=bar('Pay senedi',g.pay,MAVI,pd(g.pay_pd))+bar('Yatırım fonu',g.fon,LACI,pd(g.fon_pd))+bar('Kripto varlık',g.kripto,SARI,pd(g.kripto_pd))+bar('Yapılandırılmış ürün',g.yap,'#B8C2D6',pd(g.yap_pd))+bar('Özel sektör borçlanma',g.osba,'#B8C2D6',pd(g.osba_pd))+bar('Devlet tahvili (DİBS)',g.dibs,'#B8C2D6',pd(g.dibs_pd));
+        document.getElementById('yt-kars-not').textContent=document.getElementById('yt-gun').textContent+' itibarıyla bakiyeli yatırımcı sayısı ve piyasa değeri.';
+        var ys=U['Yabancı'].y/U.Toplam.y*100,yp=U['Yabancı'].pd/U.Toplam.pd*100;
+        function ikili(ad,a,b,alt){return '<div class="r"><span>'+ad+'</span><div class="t"><i style="width:'+(100-a).toFixed(1)+'%;background:'+MAVI+'"></i><i style="width:'+Math.max(a,.6).toFixed(1)+'%;background:'+SARI+'"></i></div><div class="v">'+alt+'</div></div>';}
+        document.getElementById('yt-yyb').innerHTML=ikili('Yatırımcı sayısı',ys,0,'Yerli <b>'+nf(U.Yerli.y)+'</b> · Yabancı <b>'+nf(U['Yabancı'].y)+'</b> (%'+f(ys,1)+')')+ikili('Portföy değeri',yp,0,'Yerli <b>'+pd(U.Yerli.pd)+'</b> · Yabancı <b>'+pd(U['Yabancı'].pd)+'</b> (%'+f(yp,1)+')');
+        document.getElementById('yt-yy-not').textContent=ayAd(L.a,1)+' sonu: yabancılar yatırımcıların %'+f(ys,1)+'\'i, halka açık payların değerinin %'+f(yp,1)+'\'i. Mavi yerli, sarı yabancı.';
+        document.getElementById('yt-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.replace(/-/g,'.')+'.':'';
+        draw();
+      }).catch(function(){document.getElementById('yt-kpi').innerHTML='<div><span>Yatırımcı verisi şu anda yüklenemedi.</span></div>';});
+      var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
+    })();
+
+    /* ---- enflasyon (TÜFE + beklentiler) ---- */
+    (function(){
+      var AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],AYU=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+      var NS='http://www.w3.org/2000/svg',J=null,C={y:'#0E3A8C',hh:'#F2A20C',rs:'#1A5FFF',pk:'#14A38B'};
+      function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
+      function f(v,d,sg){var s=Math.abs(v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});return (v<0?'−':(sg?'+':''))+s;}
+      function p1(v){return '%'+f(v,1);}
+      function ayAd(a,uz){var p=a.split('-');return (uz?AYU:AY)[+p[1]-1]+' '+p[0];}
+      function nice(mn,mx,n){var r=mx-mn||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),e=r/n/st;st*=e>=5?10:e>=2?5:e>=1?2:1;var a=Math.floor(mn/st)*st,b=Math.ceil(mx/st)*st,t=[];for(var v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t;}
+      function plot(id,A,ys,opt){
+        var fig=document.getElementById(id),box=fig.querySelector('.plot');box.innerHTML='';
+        var w=box.clientWidth||680,mob=w<520,h=mob?230:280,m={t:20,r:opt.r?(mob?opt.rm:opt.r):12,b:26,l:mob?32:38},n=A.length;
+        var svg=el('svg',{viewBox:'0 0 '+w+' '+h,height:h,role:'img','aria-label':opt.label});box.appendChild(svg);
+        var x0=m.l,x1=w-m.r,bw=(x1-x0)/n,X=function(i){return x0+bw*(i+.5);},Y=function(v){return m.t+(ys[ys.length-1]-v)/(ys[ys.length-1]-ys[0])*(h-m.t-m.b);};
+        ys.forEach(function(v){svg.appendChild(el('line',{x1:x0,x2:x1,y1:Y(v),y2:Y(v),stroke:v===0?'var(--muted)':'var(--rule)','stroke-width':1,'stroke-dasharray':v===0?'':'2 4'}));svg.appendChild(el('text',{x:x0-6,y:Y(v)+4,'text-anchor':'end'},String(v).replace('.',',')));});
+        var st=n>14?(mob?4:3):(mob?2:1);A.forEach(function(r,i){if((n-1-i)%st)return;var mo=+r.a.split('-')[1];svg.appendChild(el('text',{x:X(i),y:h-8,'text-anchor':'middle'},AY[mo-1]+(mo===1||i<st?' '+r.a.slice(2,4):'')));});
+        var tip=fig.querySelector('.tip');if(!tip){tip=document.createElement('div');tip.className='tip';fig.appendChild(tip);}
+        var ov=el('rect',{x:x0,y:m.t,width:x1-x0,height:h-m.t-m.b,fill:'transparent'}),cur=el('line',{y1:m.t,y2:h-m.b,stroke:'var(--muted)','stroke-width':1,'stroke-dasharray':'3 3',visibility:'hidden'});svg.appendChild(cur);
+        function mv(ev){var bb=svg.getBoundingClientRect(),px=((ev.touches?ev.touches[0].clientX:ev.clientX)-bb.left)*w/bb.width,i=Math.max(0,Math.min(n-1,Math.floor((px-x0)/bw)));
+          cur.setAttribute('x1',X(i));cur.setAttribute('x2',X(i));cur.setAttribute('visibility','visible');tip.innerHTML='<b>'+ayAd(A[i].a,1)+'</b>'+opt.tip(A[i]);tip.style.display='block';
+          var tw=tip.offsetWidth,lx=X(i)*bb.width/w+box.offsetLeft;tip.style.left=Math.max(4,Math.min(lx+12,box.offsetLeft+bb.width-tw-4))+'px';tip.style.top=(box.offsetTop+8)+'px';}
+        function out(){tip.style.display='none';cur.setAttribute('visibility','hidden');}
+        ov.addEventListener('mousemove',mv);ov.addEventListener('mouseleave',out);ov.addEventListener('touchstart',mv,{passive:true});ov.addEventListener('touchmove',mv,{passive:true});
+        return {svg:svg,X:X,Y:Y,bw:bw,h:h,m:m,n:n,ov:ov,mob:mob,x1:x1};
+      }
+      function row(c,t,v){return '<div><i style="background:'+c+'"></i>'+t+' <strong style="margin-left:auto;padding-left:.8rem">'+v+'</strong></div>';}
+      function line(p,A,k,c,wd){var pts=[];A.forEach(function(r,i){if(r[k]!=null)pts.push(p.X(i)+','+p.Y(r[k]));});p.svg.appendChild(el('polyline',{points:pts.join(' '),fill:'none',stroke:c,'stroke-width':wd||2.2,'stroke-linejoin':'round','stroke-linecap':'round'}));
+        var L=A[A.length-1];if(L[k]!=null)p.svg.appendChild(el('circle',{cx:p.X(A.length-1),cy:p.Y(L[k]),r:4,fill:c,stroke:'var(--panel)','stroke-width':1.5}));}
+      function etiket(p,items){items.sort(function(a,b){return a.y-b.y;});for(var i=1;i<items.length;i++)if(items[i].y-items[i-1].y<26)items[i].y=items[i-1].y+26;
+        items.forEach(function(t){p.svg.appendChild(el('text',{x:p.x1+8,y:t.y-1,style:'font-weight:700;fill:var(--ink)'},t.ad));p.svg.appendChild(el('text',{x:p.x1+8,y:t.y+11,style:'font-weight:700;fill:'+t.c},t.v));});}
+      function draw(){
+        if(!J||document.getElementById('enflasyon').hidden)return;
+        var A=J.ay,n=A.length,L=A[n-1],T=J.tcmb,y0=T&&T.yillar[0];
+        /* 1) gerçekleşen yıllık */
+        var V=A.map(function(r){return r.y;}),lo=Math.min.apply(null,V.concat(y0?[y0.hedef]:[])),hi=Math.max.apply(null,V);
+        var p=plot('en-yil',A,nice(lo-2,hi+1,5),{r:104,rm:86,label:'Yıllık tüketici enflasyonu',tip:function(r){return row(C.y,'Yıllık',p1(r.y))+row('var(--muted)','Aylık',p1(r.m));}});
+        var it=[{y:p.Y(L.y),ad:'Yıllık TÜFE',v:p1(L.y),c:C.y}];
+        if(y0){[[y0.tahmin,'TCMB tahmini'],[y0.hedef,'Ara hedef']].forEach(function(a){p.svg.appendChild(el('line',{x1:p.X(0)-p.bw/2,x2:p.x1,y1:p.Y(a[0]),y2:p.Y(a[0]),stroke:'var(--muted)','stroke-width':1.2,'stroke-dasharray':'5 4'}));it.push({y:p.Y(a[0]),ad:a[1],v:p1(a[0]),c:'var(--muted)'});});}
+        line(p,A,'y',C.y,2.6);etiket(p,it);p.svg.appendChild(p.ov);
+        /* 2) aylık */
+        var B=A.slice(-13),M=B.map(function(r){return r.m;});
+        p=plot('en-ay',B,nice(Math.min(0,Math.min.apply(null,M)),Math.max.apply(null,M)+.3,4),{label:'Aylık tüketici enflasyonu',tip:function(r){return row(C.rs,'Aylık',p1(r.m))+row(C.y,'Yıllık',p1(r.y));}});
+        var bw=Math.max(6,p.bw*.62);B.forEach(function(r,i){var ya=p.Y(Math.max(r.m,0)),yb=p.Y(Math.min(r.m,0));p.svg.appendChild(el('rect',{x:p.X(i)-bw/2,y:ya,width:bw,height:Math.max(1,yb-ya),fill:i===B.length-1?C.y:C.rs,rx:3}));
+          if(!p.mob||i%2===(B.length-1)%2)p.svg.appendChild(el('text',{x:p.X(i),y:ya-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'},f(r.m,1)));});
+        p.svg.appendChild(p.ov);
+        /* 3) beklentiler */
+        var all=[];A.forEach(function(r){['y','hh','rs','pk'].forEach(function(k){if(r[k]!=null)all.push(r[k]);});});
+        p=plot('en-bek',A,nice(Math.min.apply(null,all)-2,Math.max.apply(null,all)+2,5),{r:112,rm:92,label:'12 ay sonrası enflasyon beklentileri ve gerçekleşen enflasyon',tip:function(r){return row(C.hh,'Hanehalkı',r.hh!=null?p1(r.hh):'–')+row(C.rs,'Reel sektör',r.rs!=null?p1(r.rs):'–')+row(C.pk,'Piyasa',r.pk!=null?p1(r.pk):'–')+row(C.y,'Gerçekleşen',p1(r.y));}});
+        [['hh',C.hh],['rs',C.rs],['pk',C.pk]].forEach(function(s){line(p,A,s[0],s[1]);});
+        var pts=A.map(function(r,i){return p.X(i)+','+p.Y(r.y);}).join(' ');p.svg.appendChild(el('polyline',{points:pts,fill:'none',stroke:C.y,'stroke-width':2,'stroke-dasharray':'2 5','stroke-linecap':'round'}));
+        function son(k){for(var i=n-1;i>=0;i--)if(A[i][k]!=null)return A[i][k];}
+        etiket(p,[{y:p.Y(son('hh')),ad:'Hanehalkı',v:p1(son('hh')),c:C.hh},{y:p.Y(son('rs')),ad:'Reel sektör',v:p1(son('rs')),c:C.rs},{y:p.Y(L.y),ad:'Gerçekleşen',v:p1(L.y),c:C.y},{y:p.Y(son('pk')),ad:'Piyasa',v:p1(son('pk')),c:C.pk}]);
+        p.svg.appendChild(p.ov);
+      }
+      window.ENdraw=draw;
+      fetch('/veriler/enflasyon.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+        J=d;var A=d.ay,n=A.length,L=A[n-1],P=A[n-2],T=d.tcmb,G=A[n-13];
+        function son(k){for(var i=n-1;i>=0;i--)if(A[i][k]!=null)return A[i];}
+        var hh=son('hh'),pk=son('pk'),rs=son('rs');
+        document.getElementById('en-donem').textContent=ayAd(L.a,1);
+        function k(t,v,alt){return '<div><span>'+t+'</span><b>'+v+'</b><span>'+alt+'</span></div>';}
+        document.getElementById('en-kpi').innerHTML=k('Yıllık enflasyon',p1(L.y),'önceki ay '+p1(P.y))+k('Aylık enflasyon',p1(L.m),'önceki ay '+p1(P.m))+k('Hanehalkı beklentisi',p1(hh.hh),'12 ay sonrası · '+ayAd(hh.a))+k('Piyasa beklentisi',p1(pk.pk),'12 ay sonrası · '+ayAd(pk.a));
+        document.getElementById('en-yil-not').textContent=ayAd(L.a,1)+'\'da yıllık enflasyon '+p1(L.y)+(G?'; bir yıl önce '+p1(G.y)+' idi':'')+(d.ytd!=null?'. Yıl başından bu yana fiyatlar '+p1(d.ytd)+' arttı':'')+'.';
+        var o3=(A[n-1].m+A[n-2].m+A[n-3].m)/3;document.getElementById('en-ay-not').textContent='Son üç ayın ortalaması '+p1(o3)+'. Koyu sütun son açıklanan aydır.';
+        document.getElementById('en-bek-not').textContent=ayAd(hh.a,1)+' anketlerinde 12 ay sonrası için hanehalkı '+p1(hh.hh)+', reel sektör '+p1(rs.rs)+', piyasa katılımcıları '+p1(pk.pk)+' enflasyon bekliyor. Noktalı çizgi gerçekleşen yıllık enflasyondur.';
+        document.querySelector('#en-bek .lg').innerHTML=[['Hanehalkı',C.hh],['Reel sektör',C.rs],['Piyasa katılımcıları',C.pk],['Gerçekleşen (yıllık)',C.y]].map(function(l){return '<span><i class="ln" style="background:'+l[1]+'"></i>'+l[0]+'</span>';}).join('');
+        if(T){document.querySelector('#en-tcmb tbody').innerHTML=T.yillar.map(function(r){return '<tr><td>'+r.y+' sonu</td><td>'+p1(r.hedef)+'</td><td>'+p1(r.tahmin)+'</td></tr>';}).join('')+'<tr><td>Orta vade</td><td>'+p1(T.orta)+'</td><td>–</td></tr>';
+          document.getElementById('en-tcmb-not').textContent='Kaynak: TCMB '+T.rapor+' ('+T.tarih+'). Ara hedef, TCMB\'nin o yıl sonu için taahhüt ettiği düzey; tahmin ise mevcut koşullarda beklediği düzeydir.';}
+        document.getElementById('en-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.replace(/-/g,'.')+'.':'';
+        draw();
+      }).catch(function(){document.getElementById('en-kpi').innerHTML='<div><span>Enflasyon verisi şu anda yüklenemedi.</span></div>';});
+      var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
+    })();
+
     /* ---- sekmeler ---- */
     var TB=document.querySelectorAll('.tabs button');
     function sel(t,push){TB.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t);});document.querySelectorAll('section.grp').forEach(function(s){s.hidden=s.id!==t;});
       CH.forEach(function(c){if(document.getElementById(t).contains(document.getElementById(c[0])))draw(c[0],c[1]);});
       if(t==='haftalik'&&window.HFdraw)HFdraw();
+      if(t==='yatirimci'&&window.YTdraw)YTdraw();
+      if(t==='enflasyon'&&window.ENdraw)ENdraw();
       if(push)history.replaceState(null,'','#'+t);}
     TB.forEach(function(b){b.addEventListener('click',function(){sel(b.dataset.t,true);var tb=document.querySelector('.tabs');if(tb.getBoundingClientRect().top<0||window.scrollY>tb.offsetTop)window.scrollTo({top:tb.offsetTop,behavior:'smooth'});});});
     var h=location.hash.slice(1);sel(document.getElementById(h)&&document.getElementById(h).classList.contains('grp')?h:'haftalik',false);
