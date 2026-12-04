@@ -164,6 +164,8 @@
       .tabs .tl{display:none}.tabs .ts{display:inline}
       nav.tabs button[aria-selected="true"]{background:var(--hf-son);color:var(--accent)}
       body{padding-bottom:4.6rem}
+      .tabs{transition:transform .18s ease,opacity .18s ease}
+      .tabs.zoomda{transform:translateY(120%);opacity:0;pointer-events:none}
     }
 .grp[hidden]{display:none}
     .chart{position:relative;margin:1.25rem 0;background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:1rem 1rem .5rem}
@@ -776,6 +778,8 @@
       if(push)history.replaceState(null,'','#'+t);}
     function git(t){sel(t,true);var sc=document.getElementById(t),alt=getComputedStyle(document.querySelector('.tabs')).position==='fixed',y=sc.getBoundingClientRect().top+window.scrollY-(alt?12:64);if(Math.abs(window.scrollY-y)>40)window.scrollTo({top:y,behavior:'smooth'});}
     TB.forEach(function(b){b.addEventListener('click',function(){git(b.dataset.t);});});
+    /* yakınlaştırınca sabit alt menü ekranı kaplamasın: zoom sırasında gizle */
+    if(window.visualViewport){var vv=window.visualViewport,zk=function(){document.querySelector('.tabs').classList.toggle('zoomda',vv.scale>1.08);};vv.addEventListener('resize',zk);vv.addEventListener('scroll',zk);zk();}
     /* ---- öne çıkan göstergeler ---- */
     (function(){
       function f(v,d){return Math.abs(v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});}
