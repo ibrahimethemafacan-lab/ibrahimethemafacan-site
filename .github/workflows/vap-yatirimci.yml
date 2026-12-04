@@ -1,0 +1,18 @@
+name: VAP yatırımcı sayısı
+on:
+  schedule:
+    - cron: '37 6 * * *'    # her gün 09.37 TR
+    - cron: '7 16 * * *'    # her gün 19.07 TR
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/vap_yatirimci.py
+      - run: |
+          git config user.name "vap-bot"; git config user.email "actions@users.noreply.github.com"
+          git add veriler/vap-yatirimci.json
+          git diff --cached --quiet || (git commit -q -m "VAP yatırımcı sayısı güncellendi" && git pull -q --rebase origin main && git push -q)
