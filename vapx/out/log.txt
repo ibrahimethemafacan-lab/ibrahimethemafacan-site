@@ -1,26 +1,23 @@
-login 204 True
-def 200
-inst 201 
-CHAPTER K36 Aylık İstatistiki Veriler
-  PAGE WDC614231A2814E75B5A782723A0392BA Yatırımcı
-     VIZ W1E88A21624AA4F2890FFE7B053767256 Visualization 1 grid
-        rows [[('Yatırımcı Uyruğu', 3)]] cols [('Metrics', ['Cari Dönem Portföy Değeri (MTL)', 'Geçen Dönem Portföy Değeri (MTL)', 'Cari Dönem Yatırımcı  Sayısı', 'Geçen Dönem Yatırımcı Sayısı'])] paging {'total': 3, 'current': 3, 'offset': 0, 'limit': 2000}
-     VIZ W4BE2F1A2AECE4DFAA16583589E1C735E Visualization 1 copy grid
-        rows [[('Kimlik Tipi', 4)]] cols [('Metrics', ['Cari Dönem Portföy Değeri (MTL)', 'Geçen Dönem Portföy Değeri (MTL)', 'Cari Dönem Yatırımcı  Sayısı', 'Geçen Dönem Yatırımcı Sayısı'])] paging {'total': 4, 'current': 4, 'offset': 0, 'limit': 2000}
-     VIZ W2997A0259D8440E18E3400639780AAB6 Visualization 2 combo_chart
-        rows [[]] cols [('Ay', [None, None, None, None, None, None, None, None]), ('Metrics', ['Yatırımcı  Sayısı', 'Portföy Değeri (MTL)'])] paging {'total': 1, 'current': 1, 'offset': 0, 'limit': 2000}
-##### Yatırımcı|Visualization 1|W1E88A21624AA4F2890FFE7B053767256
-ROWS [[['Yerli'], ['Yabancı'], ['Toplam']]]
-COLS [['Cari Dönem Portföy Değeri (MTL)', 'Geçen Dönem Portföy Değeri (MTL)', 'Cari Dönem Yatırımcı  Sayısı', 'Geçen Dönem Yatırımcı Sayısı']]
-CT False HDR {'rows': [[0], [1], [2]], 'columns': [[0, 1, 2, 3]]}
-RAW [[3890773.7410499286, 3846180.5058481833, 6463145.0, 6508457.0], [2443411.730711791, 2383166.520319183, 32966.0, 32978.0], [6334185.471761718, 6229347.026167365, 6496111.0, 6541435.0]]
-##### Yatırımcı|Visualization 1 copy|W4BE2F1A2AECE4DFAA16583589E1C735E
-ROWS [[['Gerçek'], ['Tüzel'], ['Diğer'], ['Toplam']]]
-COLS [['Cari Dönem Portföy Değeri (MTL)', 'Geçen Dönem Portföy Değeri (MTL)', 'Cari Dönem Yatırımcı  Sayısı', 'Geçen Dönem Yatırımcı Sayısı']]
-CT False HDR {'rows': [[0], [1], [2], [3]], 'columns': [[0, 1, 2, 3]]}
-RAW [[1905556.880276055, 1859473.1888040833, 6481329.0, 6526586.0], [2630111.8236466255, 2575493.465889793, 11702.0, 11744.0], [1798516.7678390392, 1794380.3714734898, 3080.0, 3105.0], [6334185.471761718, 6229347.026167365, 6496111.0, 6541435.0]]
-##### Yatırımcı|Visualization 2|W2997A0259D8440E18E3400639780AAB6
-ROWS []
-COLS [[['2025-12'], ['2026-01'], ['2026-02'], ['2026-03'], ['2026-04'], ['2026-05'], ['2026-06'], ['2026-07'], ['2026-08'], ['2026-09'], ['2026-10'], ['2026-11']], ['Yatırımcı  Sayısı', 'Portföy Değeri (MTL)']]
-CT True HDR {'rows': [], 'columns': [[0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 10, 10, 11, 11], [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1]]}
-RAW [[6503149.0, 7470750.658454989, 6556028.0, 8716454.99131475, 6768541.0, 8779586.761877732, 6418407.0, 8344718.779527491, 6401807.0, 9217978.447222156, 6636367.0, 8929609.848090265, 6750901.0, 9295310.069968427, 6897652.0, 9219709.565114997, 6798073.0, 9515887.183251474, 6693054.0, 7343087.79890062, 6541435.0, 6229347.026167365, 6496111.0, 6334185.471761718]]
+Traceback (most recent call last):
+  File "/home/runner/work/ibrahimethemafacan-site/ibrahimethemafacan-site/scripts/vap_yatirimci.py", line 95, in <module>
+    main()
+    ~~~~^^
+  File "/home/runner/work/ibrahimethemafacan-site/ibrahimethemafacan-site/scripts/vap_yatirimci.py", line 83, in main
+    J = dict(pano() if '--html' not in sys.argv else {k: eski.get(k) for k in ('ay', 'uyruk', 'kimlik')})
+             ~~~~^^
+  File "/home/runner/work/ibrahimethemafacan-site/ibrahimethemafacan-site/scripts/vap_yatirimci.py", line 51, in pano
+    hd, _ = call('POST', '/auth/login', {'loginMode': 1, 'username': 'public', 'password': ''})
+            ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ibrahimethemafacan-site/ibrahimethemafacan-site/scripts/vap_yatirimci.py", line 50, in call
+    return dict(x.headers), (json.loads(t) if t.strip()[:1] in '{[' else t)
+                             ~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+cp: cannot stat 'veriler/vap-yatirimci.json': No such file or directory
