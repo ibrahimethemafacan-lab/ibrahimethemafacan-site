@@ -57,6 +57,58 @@
     .kpi div{background:var(--panel);border:1px solid var(--rule);border-radius:.7rem;padding:.8rem .95rem;display:grid;gap:.25rem;align-content:start}
     .kpi b{display:block;font-family:var(--sans);font-size:1.4rem;line-height:1.1;color:var(--navy);font-variant-numeric:tabular-nums}
     .kpi div>span{font-family:var(--sans);font-size:.76rem;line-height:1.4;color:var(--muted)}
+      .tabs{position:sticky;top:0;z-index:5;display:flex;gap:.5rem;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;padding:.6rem 0;margin:0 0 1rem;background:var(--paper);font-family:var(--sans);scrollbar-width:none}
+    .tabs::-webkit-scrollbar{display:none}
+    .tabs button{display:inline-flex;align-items:center;gap:.4rem;flex:none;font:inherit;font-size:.85rem;font-weight:700;color:var(--accent);border:1.5px solid var(--accent);border-radius:999px;padding:.4rem .95rem;background:var(--panel);cursor:pointer}
+    .tabs .ti{width:16px;height:16px;flex:none}
+    @media (min-width:700px){.tabs{flex-wrap:wrap}}
+    .tabs button[aria-selected="true"]{background:var(--accent);color:var(--on-accent)}
+    /* yeni arayüz: sade başlık, özet kutuları, telefonda alt menü */
+    .mk-ust{margin:1.1rem 0 1rem;font-family:var(--sans)}
+    .mk-ust h1{font-family:var(--sans);font-size:1.6rem;font-weight:700;letter-spacing:-.02em;line-height:1.2;margin:0;color:var(--ink)}
+    .mk-sub{font-size:.82rem;color:var(--muted);margin:.2rem 0 0}
+    .mk-oz{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;margin:0 0 1.1rem;font-family:var(--sans);min-height:5rem}
+    .mk-oz button{display:block;text-align:left;font:inherit;cursor:pointer;border:none;background:var(--panel);border-radius:1rem;padding:.8rem .9rem;box-shadow:0 1px 2px rgba(14,28,54,.05),0 8px 22px rgba(14,28,54,.07);color:inherit}
+    .mk-oz button:hover{box-shadow:0 1px 2px rgba(14,28,54,.08),0 10px 26px rgba(14,28,54,.12)}
+    .mk-oz span{display:block;font-size:.74rem;color:var(--muted)}
+    .mk-oz b{display:block;font-size:1.25rem;font-weight:700;color:var(--ink);letter-spacing:-.01em;margin:.1rem 0}
+    .mk-oz b.neg{color:var(--down)}.mk-oz b.pos{color:var(--up)}
+    .mk-oz em{font-style:normal;font-size:.74rem;font-weight:600;color:var(--accent)}
+    :root[data-theme="dark"] .mk-oz button{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 10px 26px rgba(0,0,0,.35)}
+    .tabs .ts{display:none}
+    section.grp .gh-art{display:none}
+    section.grp .gh-row+article.prose{display:none}
+    section.grp .gh{font-family:var(--sans);font-size:1.15rem;font-weight:700;letter-spacing:-.01em;margin:.2rem 0 .7rem;color:var(--ink)}
+    .mk-yasal{font-family:var(--sans);font-size:.72rem;line-height:1.55;color:var(--muted);margin:2rem 0 1rem}
+    @media (max-width:640px){
+      .mk-oz{grid-template-columns:repeat(2,1fr);gap:.6rem}
+      .tabs{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:20;margin:0;padding:.35rem .3rem calc(.35rem + env(safe-area-inset-bottom));gap:0;background:var(--panel);border-top:1px solid var(--rule);justify-content:space-around;overflow:visible;box-shadow:0 -6px 20px rgba(14,28,54,.08)}
+      .tabs button{flex:1;min-width:0;flex-direction:column;gap:.15rem;border:none;background:none;color:var(--muted);font-size:.64rem;font-weight:600;padding:.35rem 0;border-radius:.6rem}
+      .tabs .ti{width:20px;height:20px}
+      .tabs .tl{display:none}.tabs .ts{display:inline}
+      nav.tabs button[aria-selected="true"]{background:var(--hf-son);color:var(--accent)}
+      body{padding-bottom:4.6rem}
+      .tabs{transition:transform .18s ease,opacity .18s ease}
+      .tabs.zoomda{transform:translateY(120%);opacity:0;pointer-events:none}
+    }
+    #fn-bars{gap:0}
+    #fn-bars .ft{padding:.85rem 0;border-top:1px solid var(--rule)}
+    #fn-bars .ft:first-child{border-top:none;padding-top:.3rem}
+    #fn-bars .fb{display:flex;justify-content:space-between;align-items:baseline;gap:.6rem;margin-bottom:.4rem}
+    #fn-bars .fb span{font-weight:700;font-size:.95rem;color:var(--ink)}
+    #fn-bars .fb b{font-weight:700;font-size:.9rem;color:var(--ink);white-space:nowrap}
+    #fn-bars .t{height:.55rem;border-radius:.3rem}
+    #fn-bars .fd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:.5rem;margin-top:.55rem;align-items:end}
+    #fn-bars .d span{display:block;font-size:.68rem;color:var(--muted)}
+    #fn-bars .d b{display:block;font-size:.95rem;font-weight:700;color:var(--ink);white-space:nowrap}
+    #fn-bars .d b.pos{color:var(--up)}#fn-bars .d b.neg{color:var(--down)}
+    #fn-bars .d.k{text-align:right}#fn-bars .sp{display:block;margin-top:.1rem}
+    #fn-bars .fn{font-size:.72rem;color:var(--muted);margin-top:.3rem}
+    .mk-oz b span{display:inline;font-size:inherit}.mk-oz b span.pos{color:var(--up,#12805C)}.mk-oz b span.neg{color:var(--down,#A33A2E)}
+    .grp[hidden]{display:none}
+    .grp{margin-top:.6rem;padding-top:1.2rem;border-top:1px solid var(--rule)}
+    .mk-geri{font-family:var(--sans);font-size:.8rem;margin:0 0 .3rem}.mk-geri a{color:var(--accent);text-decoration:none}
+    :root{--hf-son:rgba(26,95,255,.08)}:root[data-theme="dark"]{--hf-son:rgba(120,165,255,.13)}
   </style>
   <link rel="manifest" href="/manifest.webmanifest">
   <script defer src="/sayac.js?v=2"></script>
@@ -88,17 +140,15 @@
   </header>
 
   <main class="wrap narrow">
-    <article class="prose wide">
-      <p class="calc-note"><a href="/araclar/getiriler.html">← Yatırım araçlarının getirileri</a></p>
+    <header class="mk-ust">
+      <p class="mk-geri"><a href="/araclar/getiriler.html">← Yatırım araçlarının getirileri</a></p>
       <h1>Konut fiyatları ve kiraları</h1>
-      <p>Türkiye'de konut fiyatları ve kiralar, TCMB verileriyle. Fiyat endeksleri Ekim 2026, metrekare fiyatları ve kiralar 2026'nın üçüncü çeyreği itibarıyla.</p>
-    </article>
+      <p class="mk-sub">Fiyat endeksleri Ekim 2026, metrekare fiyatları ve kiralar 2026'nın üçüncü çeyreği itibarıyla · TCMB verileri</p>
+    </header>
 
-    <p class="calc-note" style="border-left:3px solid var(--accent);padding:.6rem .9rem;background:var(--panel);border-radius:.4rem">Bu sayfadaki veriler TCMB EVDS'den, yapay zekâ destekli bir araçla (EVDS MCP) derlenmiştir. TCMB yalnızca veri sağlayıcısıdır; tablolar, hesaplamalar ve yorumlar TCMB'ye ait değildir ve yapay zekâ ile hazırlanmıştır. Yanlış seri seçimi gibi hatalar olabilir; verileri kullanmadan önce <a href="https://evds3.tcmb.gov.tr/" rel="noopener" target="_blank">EVDS</a> üzerinden teyit etmeniz kullanıcının sorumluluğundadır.</p>
+    <div class="mk-oz" id="kpi" aria-label="Öne çıkan göstergeler"></div>
 
-    <div class="kpi" id="kpi"></div>
-
-    <nav class="jump" aria-label="Bölümler"><a href="#fiyatlar">Fiyatlar</a><a href="#satislar">Satışlar ve kredi</a><a href="#arz">Yeni konut arzı</a><a href="#iller">İller</a></nav>
+    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="fiyatlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg><span class="tl">Fiyatlar</span><span class="ts">Fiyatlar</span></button><button type="button" role="tab" data-t="satislar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="2.500"/><circle cx="16" cy="16" r="2.500"/><path d="M18 6L6 18"/></svg><span class="tl">Satışlar ve kredi</span><span class="ts">Satışlar</span></button><button type="button" role="tab" data-t="arz" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V7l6-3v17"/><path d="M10 9l10 3v9"/><path d="M2 21h20"/></svg><span class="tl">Yeni konut arzı</span><span class="ts">Arz</span></button><button type="button" role="tab" data-t="iller" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6-5.500-6-10a6 6 0 0 1 12 0c0 4.500-6 10-6 10z"/><circle cx="12" cy="11" r="2.200"/></svg><span class="tl">İller</span><span class="ts">İller</span></button></nav>
 
     <section class="grp" id="fiyatlar">
       <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M6 30 L26 13 L46 30" stroke="#0E3A8C" stroke-width="2.5"/><rect x="11" y="28" width="30" height="28" rx="2" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="2.5"/><rect x="21" y="40" width="10" height="16" rx="1.5" fill="#A9C6FF"/>
@@ -172,6 +222,7 @@
       <h2>Notlar</h2>
       <p>Kaynak: TCMB EVDS (Konut Fiyat Endeksi, Yeni Konutlar ve Yeni Olmayan Konutlar Fiyat Endeksleri, Ticari Gayrimenkul Fiyat Endeksi, Konut Birim Fiyatları, Değerlemesi Yapılan Konutların Birim Kiraları, Kredi Faiz Oranları, Seçilmiş Kredi Büyüklükleri) ile TÜİK'in konut ve işyeri satış ve inşaat istatistikleri. Satış rakamlarında 2026 satırı Ocak–Ekim, inşaat izinlerinde Ocak–Eylül, işyeri fiyat endeksinde Ocak–Eylül dönemini kapsar. Kira dahil getiride 2026 satırı Ekim'e kadarki fiyat değişimini ve ilk üç çeyreğin kirasını içerir. Konut kredisi faizi, bankaların yeni açtığı TL konut kredilerinin ağırlıklı ortalama faizinin yıllık ortalamasıdır. Brüt kira getirisi vergi, aidat ve boş kalma süresi gibi masrafları içermez. İl tablosunda nüfusu büyük 20 il yer almaktadır.</p>
     </article>
+    <p class="mk-yasal">Bu sayfadaki veriler TCMB EVDS'den, yapay zekâ destekli bir araçla (EVDS MCP) derlenmiştir. TCMB yalnızca veri sağlayıcısıdır; tablolar, hesaplamalar ve yorumlar TCMB'ye ait değildir ve yapay zekâ ile hazırlanmıştır. Yanlış seri seçimi gibi hatalar olabilir; verileri kullanmadan önce <a href="https://evds3.tcmb.gov.tr/" rel="noopener" target="_blank">EVDS</a> üzerinden teyit etmeniz kullanıcının sorumluluğundadır.</p>
   </main>
 
   <footer class="site-foot">
@@ -210,7 +261,15 @@
     document.querySelector('#t-sat tbody').innerHTML=D.sat.map(function(r){return '<tr><td>'+r.y+'</td><td>'+n0.format(r.t)+'</td><td>'+n0.format(r.ip)+'</td><td>%'+n1.format(r.ipp)+'</td><td>%'+n1.format(r.kf)+'</td><td>'+n0.format(r.il)+'</td><td>'+n0.format(r.ik)+'</td><td>%'+n1.format(r.ikp)+'</td><td>%'+n1.format(r.ist)+'</td></tr>';}).join('');
     document.querySelector('#t-yk tbody').innerHTML=D.yk.map(function(r){return '<tr><td>'+r.y+'</td><td>'+pc(r.n)+'</td><td>'+pc(r.o)+'</td></tr>';}).join('');
     var tr=D.kfe[0], ist=D.il[1], tri=D.il[0];
-    document.getElementById('kpi').innerHTML=[['Türkiye konut fiyatları, yıllık',pc(tr.y)],['Türkiye ortalama m² fiyatı',n0.format(tri.f)+' TL'],['İstanbul ortalama m² fiyatı',n0.format(ist.f)+' TL'],['Türkiye brüt kira getirisi','%'+n1.format(tri.g)],['Konut kredisi faizi, Ekim 2026','%41,6'],['Konut kredisi stoku, yıllık '+'+%'+n1.format(D.kredi.y),n0.format(D.kredi.v/1000*1000)+' milyar TL']].map(function(x){return '<div><b>'+x[1]+'</b><span>'+x[0]+'</span></div>';}).join('');
+    document.getElementById('kpi').innerHTML=[['Türkiye konut fiyatları, yıllık',pc(tr.y),'fiyatlar','Fiyatlar'],['Türkiye ortalama m² fiyatı',n0.format(tri.f)+' TL','iller','İller'],['İstanbul ortalama m² fiyatı',n0.format(ist.f)+' TL','iller','İller'],['Türkiye brüt kira getirisi','%'+n1.format(tri.g),'iller','İller'],['Konut kredisi faizi, Ekim 2026','%41,6','satislar','Satışlar ve kredi'],['Konut kredisi stoku, yıllık '+'+%'+n1.format(D.kredi.y),n0.format(D.kredi.v/1000*1000)+' milyar TL','satislar','Satışlar ve kredi']].map(function(x){return '<button type="button" data-git="'+x[2]+'"><span>'+x[0]+'</span><b>'+x[1]+'</b><em>'+x[3]+' →</em></button>';}).join('');
+    /* ---- sekmeler ---- */
+    var TB=document.querySelectorAll('.tabs button');
+    function sel(t,push){TB.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t);});document.querySelectorAll('section.grp').forEach(function(x){x.hidden=x.id!==t;});if(push)history.replaceState(null,'','#'+t);}
+    function git(t){sel(t,true);var sc=document.getElementById(t),alt=getComputedStyle(document.querySelector('.tabs')).position==='fixed',y=sc.getBoundingClientRect().top+window.scrollY-(alt?12:64);if(Math.abs(window.scrollY-y)>40)window.scrollTo({top:y,behavior:'smooth'});}
+    TB.forEach(function(b){b.addEventListener('click',function(){git(b.dataset.t);});});
+    document.querySelectorAll('#kpi button').forEach(function(b){b.addEventListener('click',function(){git(b.dataset.git);});});
+    if(window.visualViewport){var vv=window.visualViewport,zk=function(){document.querySelector('.tabs').classList.toggle('zoomda',vv.scale>1.08);};vv.addEventListener('resize',zk);vv.addEventListener('scroll',zk);zk();}
+    var h0=location.hash.slice(1),e0=h0&&document.getElementById(h0),s0=e0&&e0.closest('section.grp');sel(s0?s0.id:'fiyatlar',false);if(e0&&s0&&e0!==s0)e0.scrollIntoView();
   </script>
 <script data-goatcounter="https://ibrahimethemafacan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
