@@ -1,461 +1,474 @@
-===== p_ana.html 163458
-iframe: []
-settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'mkk_fvp_chart_metrics', 'drp', 'webform', 'ajax', 'user']
-  ajaxTrustedUrl 109 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/veri-analiz-platformu?ajax_form=1": true}
-  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
-  mkk_fvp_chart_metrics 988 {"70": {"value": "61,50", "trend": "up", "prefix": "%"}, "71": {"value": "38,50", "trend": "up", "prefix": "%"}, "74": {"value": "26,525", "trend": "up", "prefix": "%"}, "121": {"value": "76,828", "trend": "up", "prefix": "%"}, "122": {"value": "23,172", "trend": "up", "prefix": "%"}, "367": {"value": "10,693", "trend": "up", "prefix": "%"}, "370": {"value": "63,942", "trend": "up", "prefix": "%"}, "373": {"value": "7,696", "trend": "up", "prefix": "%"}, "376": {"value": "3,875", "trend": "up", "prefix": "%"}, "721": {"value": "12,798", "trend": "up", "prefix": "%"}, "722": {"value": "11,205", "trend": "up", "prefix": "%"}, "20001": {"value": "49,810", "trend": "up", "prefix": "%"}, "20002": {"value": "19,130", "trend": "up", "prefix": "%"}, "20003": {"value": "11,650", "trend": "up", "prefix": "%"}, "20004": {"value": "8,450", "trend": "up", "prefix": "%"}, "20005": {"value": "7,710", "trend": "up", "prefix": "%"}, "20006": {"value": "3,250", "trend": "up", "prefix": "%"}}
-  drp 6358 {"drpJS": {"block_view": {"#block_content": {}, "#view_mode": "full", "#cache": {"tags": ["block_content_view", "block_content:22"], "contexts": ["user.permissions"], "max-age": -1}, "#weight": 0, "field_popup_body": {"#theme": "field", "#title": "Body", "#label_display": "above", "#view_mode": "full", "#language": "tr", "#field_name": "field_popup_body", "#field_type": "text_long", "#field_translatable": true, "#entity_type": "block_content", "#bundle": "popup", "#object": {}, "#items": {}, "#formatter": "text_default", "#is_multiple": false, "#third_party_settings": [], "0": {"#type": "processed_text", "#text": "<p><a href=\"https://www.vap.org.tr/fiili-dolasim-raporu\"><img alt=\"fiili-dolasim-raporu-pop-up-duyuru_guncel_tr_1.jpg\" data-entity-type=\"file\" data-entity-uuid=\"c990ed17-8610-452f-b699-b62c43047d6d\" src=\"/sites/default/files/inline-images/fiili-dolasim-raporu-pop-up-duyuru_guncel_tr_1.jpg\" /></a></p>\r\n", "#format": "basic_html", "#langcode": "tr"}, "#cache": {"contexts": [], "tags": [], "max-age": -1}, "#weight": 0}, "field_popup_delay_time": {"#theme": "field", "#title": "Delay Time (s)", "#label_display": "above", "#view_mode": "full", "#language": "tr", "#field_name": "field_popup_delay_time", "#field_type": "integer", "#field_translatable": true, "#entity_type": "block_content", "#bundle": "popup", "#object": {}, "#items": {}, "#formatter": "number_unformatted", "#is_multiple": false, "#third_party_settings": [], "0": {"#markup": "1"}, "#cache": {"co
-  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
-  ajax 358 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/veri-analiz-platformu?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
-script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/21","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1kOuSgyAMhV-IwiM5UaJGuW0CbfXpF6md3Vm7PwgnX8IckgFSHmYwPQiqIcaVUMx5L8J6sOETlrw']
---- metin:
+===== Yatirimci 200 4837
+<html>
+<head>
+    <meta charset="utf-8" />
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+    <div id="dossierContainer" style="device-width, initial-scale=1.0 width: 100%; height: 100%;"></div>
+</body>
+<script src="https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js"></script>
+<script>
+
+    const baseRestURL = "https://mobil.vap.org.tr/MicroStrategyLibrary";
+    const username = "public";
+	const projectID = "0DDECAD844A1A9163420D5A4A08847F1";
+    const dossierID = "6828FCA44A59C19B812F5A9D39C5556B";
+
+    const interval = 10000;  //Time in millisseconds between pages.
+    const CORS = true;
+
+    const postData = {};
+    postData.username = username;
+	
+    //postData.loginMode = 1;
+
+    var dossierUrl = baseRestURL + '/app/' + projectID + '/' + dossierID;
+	
+
+    const pages = [];
+    let currentPage = 0;
+    const gtnp = function (dossier) {
+        window.setTimeout(() => {
+            currentPage++;
+            if (currentPage >= pages.length) currentPage = 0;
+            console.log(`Navigating to page ${currentPage}`);
+            dossier.navigateToPage(pages[currentPage]).then(() => { gtnp(dossier) });
+        }, interval);
+    }
+    /* Populate div with Dossier: */
+    microstrategy.dossier.create({
+	/* This is the document's <div> container where the Dossier should be placed. */
+	placeholder: document.getElementById("dossierContainer"),
+	url: dossierUrl,
+    dossierFeature: { readonly: true },
+	disableNotification: true, /* The following parameters define the appearance of the Dossier.E.g. is the navigation or collaboration bar displayed, do right-click actions work, etc. */
+	enableResponsive: true,
+
+	/* And parameters for the user authentication. */
+	/* In case we didn't want the dossier to load automatically for everyone */
+	/* and wanted the user to log in we would skip that part. */
+	enableCustomAuthentication: true,
+	customAuthenticationType: microstrategy.dossier.CustomAuthenticationType.AUTH_TOKEN,
+	getLoginToken: login
+	
+    }).then(dossier => {
+        const content = dossier.getTableContent();
+		const chapter= chapter[1];
+        for (let chapter of content.chapters) {
+            for (let page of chapter.pages) {
+                pages.push(dossier.getPageByNodeKey(page.nodeKey));
+            }
+        }
+        console.log(pages);
+        dossier.navigateToPage(pages[0]).then(() => { gtnp(dossier); })
+    });
+
+    
+SCRIPTS ['https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js']
+INLINE 4459
 
 
-Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Yatırımcı İstatistikleri
-Uyruk Bazında Yatırımcı Sayıları
-Portföy Dilimi Bazında Yatırımcı Sayıları
-Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
-İllere Göre Yatırımcı Sayıları
-Yaş Grupları Bazında Yatırımcı Sayıları
-Kurumsal Yönetim Verileri
-Genel Kurul Bilgileri
-Yönetim Kurulu İstatistikleri
-BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
-Endeksler
-REKS - Risk Eğilim Endeksi
-MKK Kâr Endeksi
-MKK Ciro Endeksi
-MKK Temettü Ödeme Endeksi
-MKK Temettü Yayılım Endeksi
-Kurumsal Yönetim Olgunluk Endeksi
-FKB Ekonomik Görünüm Endeksi
-Finansal Oranlar
-Dönemsel Finansal Oranlar
-2016-2026 Ortalama Finansal Oranlar
-Akademik Çalışmalar
-2025
-2024
-2023
-2022
-2021
-2020
-2018
-2016
-2014
-Veri Analiz Platformu
- 03.12.2026
- TR 
-/ ₺
- EN 
-/ $
- MKK Piyasa verilerine ulaşmak için tıklayınız
- Piyasa
-Özeti 
- Pay
-Piyasası 
- Borçlanma Aracı Piyasası 
- Yatırım Fonu
-Piyasası 
- Katılım Esaslı
-Piyasalar 
- Gelişen
-Piyasalar 
- Kripto Varlık
-Piyasası 
- Yatırımcı
-İstatistikleri 
- MKK
-Endeksleri 
- Değişim oranları bir önceki günün kapanış verilerine göre hesaplanmıştır. 
- Değişim Oranları bir önceki günün kapanış verilerine göre hesaplanmıştır. 
- TOPLAM PİYASA DEĞERİ 
-Aşağıdaki kıymet sınıflarının toplam piyasa değeridir:
-Pay Senedi (Borsa İstanbul'da işlem gören şirketler için piyasa değeri, borsa kot dışı şirketler için nominal değer esas alınmaktadır.)
-Devlet İç Borçlanma Senedi
-Yatırım Fonu
-Borsa Yatırım Fonu
-Özel Sektör Borçlanma Aracı
-Yapılandırılmış Ürünler
-Kira Sertifikaları, İpoteğe Dayalı Menkul Kıymetler, Varlığa Dayalı Menkul Kıymetler ve Varlık Teminatlı Menkul Kıymetler, Gayrimenkul Sertifikaları
-Kripto Varlıklar (06.08.2026 itibarıyla, Toplam Piyasa Değerine Kripto Varlık Piyasa Değeri eklenmiştir.)
-Hesap bakiyesi ile gün sonu kapanış fiyatı çarpılarak hesaplanmaktadır.
-"> 
- ₺28,88 
- Trilyon 
- ( ₺28.877.853.656.750 ) 
- YATIRIMCI SAYISI 
-Aşağıdaki kıymet sınıflarındaki toplam tekil yatırımcı sayısıdır:
-Pay Senedi (Borsa İstanbul’da işlem gören şirketler ve kot dışı şirketlerin yatırımcı sayıları.)
-Devlet İç Borçlanma Senedi
-Yatırım Fonu
-Borsa Yatırım Fonu
-Özel Sektör Borçlanma Aracı
-Yapılandırılmış Ürünler
-Kira Sertifikaları, İpoteğe Dayalı Menkul Kıymetler, Varlığa Dayalı Menkul Kıymetler ve Varlık Teminatlı Menkul Kıymetler, Gayrimenkul Sertifikaları
-ELÜS
-Kripto Varlıklar (06.08.2026 itibarıyla Bakiyeli Yatırımcı sayısına Kripto Varlık Bakiyeli Yatırımcı sayısı eklenmiştir.)
-"> 
-Kayıtlı
- 39.315.529 
- %0,008 
-Bakiyeli
- 12.913.194 
- %0,018 
- HESAP SAYISI
-Kayıtlı
- 95.412.823 
- %0,008 
-Bakiyeli
- 15.633.917 
- %0,048 
- PAY SENEDİ 
- Piyasa Değeri
- ₺15,23 
- Trilyon 
- ( ₺15.231.416.186.858 ) 
- %1,450 
- Bakiyeli Yatırımcı Sayısı
- 6.495.789 
- %0,055 
- FON 
- Piyasa Değeri
- ₺9,38 
- Trilyon 
- ( ₺9.380.581.185.673 ) 
- %0,198 
- Bakiyeli Yatırımcı Sayısı
- 5.898.181 
- %0,027 
- DEVLET İÇ BORÇLANMA SENEDİ
- Piyasa Değeri
- ₺3,11 
- Trilyon 
- ( ₺3.108.806.812.693 ) 
- %0,015 
- Bakiyeli Yatırımcı Sayısı
- 45.837 
- %0,458 
- ÖZEL SEKTÖR BORÇLANMA ARACI 
- Piyasa Değeri
- ₺948,53 
- Milyar 
- ( ₺948.527.783.785 ) 
- %0,606 
- Bakiyeli Yatırımcı Sayısı
- 238.372 
- %0,118 
- YAPILANDIRILMIŞ ÜRÜNLER
- Piyasa Değeri
- ₺76,99 
- Milyar 
- ( ₺76.994.162.093 ) 
- %1,665 
- Bakiyeli Yatırımcı Sayısı
- 374.553 
- %0,425 
- KRİPTO VARLIK
- Piyasa Değeri
- ₺131,53 
- Milyar 
- ( ₺131.527.525.648 ) 
- %4,145 
- Bakiyeli Yatırımcı Sayısı
- 3.798.743 
- %0,055 
- TARIM ÜRÜNLERİ PİYASASI
- Kapasite
- 15.507.440 Ton 
- %0,000 
- Bakiyeli Yatırımcı Sayısı
- 4.194 
- %0,945 
- KİTLE FONLAMASI SİSTEMİ 
- Fonlama Tutarı: 
-Başarılı olarak
-===== p_fon-turleri-bazinda-degisim.html 47239
-iframe: ['https://mobil.vap.org.tr/workspace/Fon.html']
-settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
-  ajaxTrustedUrl 115 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/fon-turleri-bazinda-degisim?ajax_form=1": true}
-  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
-  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
-  ajax 364 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/fon-turleri-bazinda-degisim?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
-script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/7","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3Tz']
---- metin:
+    const baseRestURL = "https://mobil.vap.org.tr/MicroStrategyLibrary";
+    const username = "public";
+	const projectID = "0DDECAD844A1A9163420D5A4A08847F1";
+    const dossierID = "6828FCA44A59C19B812F5A9D39C5556B";
 
-Fon Türleri Bazında Değişim | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerl
+    const interval = 10000;  //Time in millisseconds between pages.
+    const CORS = true;
 
-Fon Türleri Bazında Değişim | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Yatırımcı İstatistikleri
-Uyruk Bazında Yatırımcı Sayıları
-Portföy Dilimi Bazında Yatırımcı Sayıları
-Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
-İllere Göre Yatırımcı Sayıları
-Yaş Grupları Bazında Yatırımcı Sayıları
-Kurumsal Yönetim Verileri
-Genel Kurul Bilgileri
-Yönetim Kurulu İstatistikleri
-BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
-Endeksler
-REKS - Risk Eğilim Endeksi
-MKK Kâr Endeksi
-MKK Ciro Endeksi
-MKK Temettü Ödeme Endeksi
-MKK Temettü Yayılım Endeksi
-Kurumsal Yönetim Olgunluk Endeksi
-FKB Ekonomik Görünüm Endeksi
-Finansal Oranlar
-Dönemsel Finansal Oranlar
-2016-2026 Ortalama Finansal Oranlar
-Akademik Çalışmalar
-2025
-2024
-2023
-2022
-2021
-2020
-2018
-2016
-2014
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
-vaptalep@mkk.com.tr
-Fon Türleri Bazında Değişim
- Tam Ekran 
-Your browser does not support iframes, but you can visit 
-​
-AÇIKLAMALAR:
-​Fon bazında T ve T-1 günleri arasında piyasadaki bakiye miktarı farkı hesaplanmaktadır.
-​Bu veri Fon Tipi ve Ay bazında gruplanarak raporlanmaktadır.
-Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
-Get new CAPTCHA!
-Dipnot
-Site Haritası
-Gizlilik Politikası
-Telif Hakkı ve Çekince İhbarı
-Bilgi Notu
-İletişim
-Copyright Merkezi Kayıt İstanbul © 2026 . Bütün hakları saklıdır.
+    const postData = {};
+    postData.username = username;
+	
+    //postData.loginMode = 1;
 
-===== p_uyruk-bazinda-yatirimci-sayilari.html 49628
-iframe: ['https://mobil.vap.org.tr/workspace/Yatirimci.html']
-settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
-  ajaxTrustedUrl 120 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/uyruk-bazinda-yatirimci-sayilari?ajax_form=1": true}
-  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
-  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
-  ajax 369 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/uyruk-bazinda-yatirimci-sayilari?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
-script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/16","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3T']
---- metin:
+    var dossierUrl = baseRestURL + '/app/' + projectID + '/' + dossierID;
+	
 
-Uyruk Bazında Yatırımcı Sayıları | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
+    const pages = [];
+    let currentPage = 0;
+    const gtnp = function (dossier) {
+        window.setTimeout(() => {
+            currentPage++;
+            if (currentPage >= pages.length) currentPage = 0;
+            console.log(`Navigating to page ${currentPage}`);
+            dossier.navigateToPage(pages[currentPage]).then(() => { gtnp(dossier) });
+        }, interval);
+    }
+    /* Populate div with Dossier: */
+    microstrategy.dossier.create({
+	/* This is the document's <div> container where the Dossier should be placed. */
+	placeholder: document.getElementById("dossierContainer"),
+	url: dossierUrl,
+    dossierFeature: { readonly: true },
+	disableNotification: true, /* The following parameters define the appearance of the Dossier.E.g. is the navigation or collaboration bar displayed, do right-click actions work, etc. */
+	enableResponsive: true,
 
-Uyruk Bazında Yatırımcı Sayıları | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Yatırımcı İstatistikleri
-Uyruk Bazında Yatırımcı Sayıları
-Portföy Dilimi Bazında Yatırımcı Sayıları
-Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
-İllere Göre Yatırımcı Sayıları
-Yaş Grupları Bazında Yatırımcı Sayıları
-Kurumsal Yönetim Verileri
-Genel Kurul Bilgileri
-Yönetim Kurulu İstatistikleri
-BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
-Endeksler
-REKS - Risk Eğilim Endeksi
-MKK Kâr Endeksi
-MKK Ciro Endeksi
-MKK Temettü Ödeme Endeksi
-MKK Temettü Yayılım Endeksi
-Kurumsal Yönetim Olgunluk Endeksi
-FKB Ekonomik Görünüm Endeksi
-Finansal Oranlar
-Dönemsel Finansal Oranlar
-2016-2026 Ortalama Finansal Oranlar
-Akademik Çalışmalar
-2025
-2024
-2023
-2022
-2021
-2020
-2018
-2016
-2014
-Yatırımcı İstatistikleri
-Uyruk Bazında Yatırımcı Sayıları 
-Portföy Dilimi Bazında Yatırımcı Sayıları
-Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
-İllere Göre Yatırımcı Sayıları
-Yaş Grupları Bazında Yatırımcı Sayıları
-Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
-vaptalep@mkk.com.tr
-Uyruk Bazında Yatırımcı Sayıları
- Tam Ekran 
-Your browser does not support iframes, but you can visit 
-AÇIK​LAMALAR:
-Pay senetleri verilerinin hesaplanmasında borsada işlem görebilir paylar (halka açık yasaksız intifalı ek tanımlar) kullanılmaktadır. 
-Fon kırılımı "Fon" ve "Borsa Yatırım Fonu" kıymet sınıflarını içermektedir.
-Yatırımcı ile eşleşmiş hesaplar kullanılmaktadır.
-Kimlik tipi kırılımında gerçek ve tüzel haricindekiler “Diğer” kırılımında yer almaktadır. (Fon, Yatırım Ortaklığı ve Diğer)
-Portföy değerinin hesaplanmasında yatırımcıların mülkiyet bakiyesi kullanılmaktadır.
-Verilerde Borsa İstanbul kapanış fiyatı kullanılmaktadır.
-Borsa Yatırım Fonları, Fon’un içinde yer almaktadır.
-Devlet İç Borçlanma Araçları:
- Altına Dayalı Kira Sertifikası, Gelire Endeksli Bono, Dövizli Hazine İç Borçlanma Senedi, Hazine Kira Sertifikası, Hazine Bonosu, Devlet Tahvili, Altına Dayalı Tahvil, Dövizli Hazine Kira Sertifikası
-Özel Sektör Borçlanma Araçları: 
-Paya Dönüştürülebilir Tahvil, Sürdürülebilir Özel Sektör Tahvili, Sürdürülebilir Finansman Bonosu, Finansman Bonosu, Yapılandırılmış Borçlanma Araçları, Özel Sektör Finansman Bonosu, Özel Sektör Tahvili, Sürdürülebilir Sermaye Benzeri Borçlanma Aracı, Sermaye Benzeri Borçlanma Araçları, Yeşil Özel Sektör Tahvili
-Yapılandırılmış Ürünler:
- Turbo Satım Varantı, Endeks Sertifikası, Turbo Alım Varantı, Darphane Serifikası-Altın, İskontolu Sertifika, Alım Hakkı Veren YK Varantı, Satım Hakkı Veren YK Varantı, Turbo Uzun Sertifika (alım), Turbo Kısa Sertifika (satım)
-Diğer Menkul Kıymetler:
- Eser Sözleşmesine Dayalı Kira Sertifikası, Sürdürülebilir Yönetim Sözleşmesine Dayalı Kira Sertifikası, Yeşil Yönetim Sözleşmesine Dayalı Kira Sertifikası, Sahipliğe Dayalı Kira Sertifikası, Yönetim Sözleşmesine Dayalı Kira Sertifikası, Varlık Teminatlı Menkul Kıymet, Ortaklığa Dayalı Kira Sertifikası, Diğer Kira Sertifikaları, İpotek Teminatlı Menkul Kıymet, Alım Satıma Dayalı Kira Sertifikası, Gayrimenkul Sertifikaları, Varlığa Dayalı Menkul Kıymet 
-Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
-Get new CAPTCHA!
-Dipnot
-Site Haritası
-Gizlilik Politikası
-Telif Hakkı ve Çekince İhbarı
-Bilgi Notu
-İletişim
-C
-===== p_yerli-yabanci-pay-senedi-analizi.html 47590
-iframe: ['https://mobil.vap.org.tr/workspace/Yerliyabanci.html']
-settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
-  ajaxTrustedUrl 120 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/yerli-yabanci-pay-senedi-analizi?ajax_form=1": true}
-  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
-  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
-  ajax 369 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/yerli-yabanci-pay-senedi-analizi?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
-script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/5","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3Tz']
---- metin:
+	/* And parameters for the user authentication. */
+	/* In case we didn't want the dossier to load automatically for everyone */
+	/* and wanted the user to log in we would skip that part. */
+	enableCustomAuthentication: true,
+	customAuthenticationType: microstrategy.dossier.CustomAuthenticationType.AUTH_TOKEN,
+	getLoginToken: login
+	
+    }).then(dossier => {
+        const content = dossier.getTableContent();
+		const chapter= chapter[1];
+        for (let chapter of content.chapters) {
+            for (let page of chapter.pages) {
+                pages.push(dossier.getPageByNodeKey(page.nodeKey));
+            }
+        }
+        console.log(pages);
+        dossier.navigateToPage(pages[0]).then(() => { gtnp(dossier); })
+    });
 
-Yerli Yabancı (Pay Senedi) Analizi | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerle
+    function login() {
+	/* Prepare some parameters for login request */
+	var options = {
+		method: 'POST',
+		credentials: 'include', /* include cookie */
+		mode: 'cors', /* set as CORS mode for cross origin resource sharing */
+		headers: {'Content-Type': 'application/json'},
+		body: JSON.stringify({
+		/* loginMode: 8 */ /* Login as guest user. */
+		"loginMode": 1, /* standard login mode */
+		"username": "public",
+		"password": "",
+		"numberLocale": "es_ES"
+		})
+	};
 
-Yerli Yabancı (Pay Senedi) Analizi | Veri Analiz Platformu
- Ana içeriğe atla 
-Veriden Bilgiye, 
- Bilgiden Stratejiye…
-TR
-EN
-Ana gezinti menüsü
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Yatırımcı İstatistikleri
-Uyruk Bazında Yatırımcı Sayıları
-Portföy Dilimi Bazında Yatırımcı Sayıları
-Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
-İllere Göre Yatırımcı Sayıları
-Yaş Grupları Bazında Yatırımcı Sayıları
-Kurumsal Yönetim Verileri
-Genel Kurul Bilgileri
-Yönetim Kurulu İstatistikleri
-BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
-Endeksler
-REKS - Risk Eğilim Endeksi
-MKK Kâr Endeksi
-MKK Ciro Endeksi
-MKK Temettü Ödeme Endeksi
-MKK Temettü Yayılım Endeksi
-Kurumsal Yönetim Olgunluk Endeksi
-FKB Ekonomik Görünüm Endeksi
-Finansal Oranlar
-Dönemsel Finansal Oranlar
-2016-2026 Ortalama Finansal Oranlar
-Akademik Çalışmalar
-2025
-2024
-2023
-2022
-2021
-2020
-2018
-2016
-2014
-Saklama Verileri
-BİST Endeksleri Bazında Portföy Değerleri
-Yerli Yabancı (Pay Senedi) Analizi
-Fiili Dolaşım Raporu
-Fon Türleri Bazında Değişim
-Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
-vaptalep@mkk.com.tr
-Yerli Yabancı (Pay Senedi) Analizi
- Tam Ekran 
-Your browser does not support iframes, but you can visit 
-AÇIKLAMALAR:
-Uyruk bazında saklama verisi 10 iş günü gecikmeli yayınlanmaktadır.
-​​İlgili veriler sadece “Pay Senedi” kıymet sınıfını kapsamaktadır.
-Portföy değerinin hesaplanmasında yatırımcıların dağıtılmış saklama bakiyesi kullanılmaktadır.
-Portföy değeri hesaplamasında ilgili tarihteki günlük ağırlıklı ortalama fiyatlar dikkate alınmaktadır.
-Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
-Get new CAPTCHA!
-Dipnot
-Site Haritası
-Gizlilik Politikası
-Telif Hakkı ve Çekince İhbarı
-Bilgi Notu
-İletişim
-Copyright Merkezi Kayıt İstanbul © 2026 . Bütün hakları saklıdır.
+	/* The actual login takes place here */
+	return fetch(baseRestURL + '/api/auth/login', options).then(function (response) {
+		if (response.ok) {
+		return response.headers.get('x-mstr-authToken');
+		} else {
+		response.json().then(function(json) {
+			console.log(json);
+		});
+		}
+	}).catch(function (error) {
+		console.log(error);
+	});
+};
+	
+	function createChapterPageNav(dossier, div) {
 
+        var navData = dossier.getTableContent();
+
+
+
+        var pill = document.createElement("ul");
+        pill.className = "nav nav-pills nav-stacked";
+        var child = document.createElement("li");
+        child.className = "active";
+        var href = document.createElement("a");
+        href.href = "#";
+        href.innerHTML = "Navigasyon";
+        child.appendChild(href);
+        pill.appendChild(child);
+
+
+
+
+        for (var i = 0; i < navData.chapters.length; i++) {
+
+            var chapter = navData.chapters[i];
+
+
+            for (var j = 0; j < chapter.pages.length; j++) {
+                var page = chapter.pages[j];
+                var newChild = null;
+                var newHREF = null;
+
+                newChild = document.createElement("li");
+                newHREF = document.createElement("a");
+                newHREF.href = "#";
+                newHREF.innerHTML = chapter.name + ": " + page.name;
+                newHREF.id = page.nodeKey;
+                console.log(newHREF.id);
+                newHREF.onclick = function() {
+                    console.log("trying to navigate to: " + this.id)
+                    dossier.navigateToPage(dossier.getPageByNodeKey(this.id))
+                };
+                newChild.appendChild(newHREF);
+                pill.appendChild(newChild);
+
+
+            }
+        }
+
+        div.appendChild(pill);
+
+    }
+
+--JS https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js 200 226716
+    chemas[e]||t._refs[e]||t._fragments[e]}function _(e,r){for(var n in e){var a=e[n];a.meta||r&&!r.test(n)||(t._cache.del(a.jsonStr),delete e[n])}}function O(e,r,n,o){if("object"!=typeof e)throw new Error("schema should be object");var u=s(e),c=t._cache.get(u);if(c)return c;o=o||!1!==t._opts.addUsedSchema;var l=a.normalizeId(e.id);l&&o&&j(l);var f,h=!1!==t._opts.validateSchema&&!r
+    ){case"undefined":return _(t._schemas),_(t._refs),void t._cache.clear();case"string":var r=x(e);return r&&t._cache.del(r.jsonStr),delete t._schemas[e],void delete t._refs[e];case"object":var n=s(e);t._cache.del(n);var o=e.id;o&&(o=a.normalizeId(o),delete t._schemas[o],delete t._refs[o])}},this.addFormat=R,this.errorsText=k,this._addSchema=O,this._compile=A,e.loopRequired=e.loop
+    1],E&&(r+=" || "),r+=" ( "+c+(T=e.util.getProperty(w))+" === undefined && (missing"+n+" = "+e.util.toQuotedString(e.opts.jsonPointers?w:T)+") ) "}r+=")) {  ";var x="missing"+n,_="' + "+x+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(g,x,!0):g+" + "+x);var O=O||[];O.push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dat
+    nPointers?w:T)+") ) "}r+=")) {  ";var x="missing"+n,_="' + "+x+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(g,x,!0):g+" + "+x);var O=O||[];O.push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { property: '"+e.util.escapeQ
+    r T=e.util.getProperty(R);_=e.util.escapeQuotes(R);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(g,R,e.opts.jsonPointers)),r+=" if ("+c+T+" === undefined) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { property: '"+e.util.escapeQuotes(b)+"', m
+    ["+_+"]";h.schema=x,h.schemaPath=i+"["+_+"]",h.errSchemaPath=s+"/"+_,h.errorPath=e.util.getPathExpr(e.errorPath,_,e.opts.jsonPointers,!0),h.dataPathArr[m]=_;var k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",r+=" }  ",u&&(r+=" if ("+p+") { ",d+="}")}if("object"==typeof b&&e.util.schemaHasRules(b,e.RULES
+    {  for (var "+v+" = "+o.length+"; "+v+" < "+c+".length; "+v+"++) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers,!0);A=c+"["+v+"]";h.dataPathArr[m]=v;k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",u&&(r+=" if (!"+p+") break; "),r+=" } }  ",u&&(r+=" if ("+p+") { ",d+="}")}}else if(e.
+    aPath=s,r+="  for (var "+v+" = 0; "+v+" < "+c+".length; "+v+"++) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers,!0);A=c+"["+v+"]";h.dataPathArr[m]=v;k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",u&&(r+=" if (!"+p+") break; "),r+=" }  ",u&&(r+=" if ("+p+") { ",d+="}")}return u&&(r+
+    r z=e.errorPath,H="' + "+v+" + '";if(e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers)),S)if(_)r+=" delete "+c+"["+v+"]; ";else{r+=" "+p+" = false; ";var V=s;s=e.errSchemaPath+"/additionalProperties",(ge=ge||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'additionalProperties' , dataPath: (dataPath || '') + "+e.errorPath+" 
+    th+"/additionalProperties",h.errorPath=e.opts._errorDataPathProperty?e.errorPath:e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);var B=c+"["+v+"]";h.dataPathArr[m]=v;var G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",r+=" if (!"+p+") { errors = "+f+"; if (validate.errors !== null) { if (errors) va
+    th+"/additionalProperties",h.errorPath=e.opts._errorDataPathProperty?e.errorPath:e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; ")}e.errorPath=z}E&&(r+=" } "),r+=" }  ",u&&(r+=" if ("+p+") 
+    chema=X,h.schemaPath=i+ee,h.errSchemaPath=s+"/"+e.util.escapeFragment(J),h.errorPath=e.util.getPath(e.errorPath,J,e.opts.jsonPointers),h.dataPathArr[m]=e.util.toQuotedString(J);G=e.validate(h);if(h.baseId=k,e.util.varOccurences(G,y)<2){G=e.util.varReplace(G,y,B);var re=B}else{re=y;r+=" var "+y+" = "+B+"; "}if(te)r+=" "+G+" ";else{if(j&&j[J]){r+=" if ("+re+" === undefined) { "+p
+     ";z=e.errorPath,V=s;var ne=e.util.escapeQuotes(J);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(z,J,e.opts.jsonPointers)),s=e.errSchemaPath+"/required",(ge=ge||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+ne+"' } ",!1!==e.op
+     "+v+")) continue; "),r+=" if ("+e.usePattern(oe)+".test("+v+")) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; "),r+=" } ",u&&(r+=" else "+p+" = true; "),r+=" }  ",u&&(r+="
+    ),r+=" if ("+e.usePattern(ce)+".test("+v+")) { pgPropCount"+n+"++; ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; "),r+=" } ",u&&(r+=" else "+p+" = true; "),r+=" }  ",u&&(r+="
+    "' + "+(k="schema"+n+"["+(_="i"+n)+"]")+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(b,k,e.opts.jsonPointers)),r+=" var "+l+" = true; ",f&&(r+=" if (schema"+n+" === undefined) "+l+" = true; else if (!Array.isArray(schema"+n+")) "+l+" = false; else {"),r+=" for (var "+_+" = 0; "+_+" < "+h+".length; "+_+"++) { "+l+" = "+c+"["+h+"["+_+"]] !== undefined; if
+    1],_&&(r+=" || "),r+=" ( "+c+(D=e.util.getProperty(x))+" === undefined && (missing"+n+" = "+e.util.toQuotedString(e.opts.jsonPointers?x:D)+") ) "}r+=") {  ";var A;w="' + "+(k="missing"+n)+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(b,k,!0):b+" + "+k),(A=A||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: 
+    Pointers?x:D)+") ) "}r+=") {  ";var A;w="' + "+(k="missing"+n)+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(b,k,!0):b+" + "+k),(A=A||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!==e
+    "' + "+(k="schema"+n+"["+(_="i"+n)+"]")+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(b,k,e.opts.jsonPointers)),f&&(r+=" if ("+h+" && !Array.isArray("+h+")) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!
+    r D=e.util.getProperty(j);w=e.util.escapeQuotes(j);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(b,j,e.opts.jsonPointers)),r+=" if ("+c+D+" === undefined) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!==e.opts.mess
+    n}},function(e,t,r){"use strict";var n="https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json";function a(e){return{not:{items:{not:e}}}}e.exports={enable:function(e){var t={switch:r(296),constant:r(297),_formatLimit:r(298),patternRequired:r(299)};if(!1!==e._opts.meta){var o=r(300);e.addMetaSchema(o,n)}function i(r,n,a){var o={inline:a||t[r],stat
+    unction(e){e.exports=JSON.parse('{"id":"https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json#","$schema":"http://json-schema.org/draft-04/schema#","description":"Core schema meta-schema (v5 proposals)","definitions":{"schemaArray":{"type":"array","minItems":1,"items":{"$ref":"#"}},"positiveInteger":{"type":"integer","minimum":0},"positiveInteger
+    t.metaSchema;c&&(u&&(c={anyOf:[c,{$ref:"https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json#/definitions/$data"}]}),t.validateSchema=this.compile(c,!0))}function l(e,t,n){for(var o,i=0;i<r.length;i++){var s=r[i];if(s.type==t){o=s;break}}o||(o={type:t,rules:[]},r.push(o));var u={keyword:e,definition:n,custom:!0,code:a};o.rules.push(u),r.custom[e
+     body as text");return Promise.resolve(this._bodyText)},Rt&&(this.formData=function(){return this.text().then(qt)}),this.json=function(){return this.text().then(JSON.parse)},this}Lt.prototype.append=function(e,t){e=Dt(e),t=Ct(t);var r=this.map[e];this.map[e]=r?r+", "+t:t},Lt.prototype.delete=function(e){delete this.map[Dt(e)]},Lt.prototype.get=function(e){return e=Dt(e),this.ha
+    one=function(){return new Qt(this._bodyInit,{status:this.status,statusText:this.statusText,headers:new Lt(this.headers),url:this.url})},Qt.error=function(){var e=new Qt(null,{status:0,statusText:""});return e.type="error",e};var Bt=[301,302,303,307,308];Qt.redirect=function(e,t){if(-1===Bt.indexOf(t))throw new RangeError("Invalid status code");return new Qt(null,{status:t,heade
+    omise((function(r,n){var a=new Vt(e,t);if(a.signal&&a.signal.aborted)return n(new Gt("Aborted","AbortError"));var o=new XMLHttpRequest;function i(){o.abort()}o.onload=function(){var e,t,n={status:o.status,statusText:o.statusText,headers:(e=o.getAllResponseHeaders()||"",t=new Lt,e.replace(/\r?\n[\t ]+/g," ").split(/\r?\n/).forEach((function(e){var r=e.split(":"),n=r.shift().trim
+    dElements:ar(this.visualizationSelectedElements)};if(f&&f.visExport){var d=f.visExport,p=d.enabled,v=d.excel,y=d.pdf,g=d.csv;h=F()(h,{"feature.dossier.visExport":p,"feature.dossier.visExport.excel":v,"feature.dossier.visExport.pdf":y,"feature.dossier.visExport.csv":g})}a&&(h=F()(h,{"feature.filter":a.enabled,"feature.filter.edit":a.edit,"feature.filter.summary":a.summary})),i&&
+    re.dossier.visExport":p,"feature.dossier.visExport.excel":v,"feature.dossier.visExport.pdf":y,"feature.dossier.visExport.csv":g})}a&&(h=F()(h,{"feature.filter":a.enabled,"feature.filter.edit":a.edit,"feature.filter.summary":a.summary})),i&&(h=F()(h,{"ui.navigation":i.enabled,"ui.navigation.gotoLibrary":i.gotoLibrary,"ui.navigation.title":i.title,"ui.navigation.toc":i.toc,"ui.na
+    value:function(){var e=this.contextPath+this.getIdentityTokenUrl,t="dossierContextPath="+this.dossierContextPath;return fetch(e,{headers:{"Content-Type":"application/x-www-form-urlencoded; charset=UTF-8"},method:"POST",body:t}).then((function(t){var r=t.headers.get("X-MSTR-IdentityToken");if(!r)throw new Error("Cannot get identityToken for authentication from "+e);return r}))}}
+    n,a){var o=t;tr.call(o),rr.call(o,e,(function(){o.msgRouterId=ut.getNewMsgRouterID(),new ut({id:o.msgRouterId,did:o._id,url:o.url,iframe:o._iframe}).then((function(e){Ye.isNullOrUndefined(o._msgRouter)||o._msgRouter.destroy(),o._msgRouter=e,e.id===o.msgRouterId&&(r&&o.onMsgRouterReadyHandler&&o.onMsgRouterReadyHandler({MsgRouter:o._msgRouter}),n(e))}))}))}))}},{key:"createDossi
+===== Yerliyabanci 200 4837
+<html>
+<head>
+    <meta charset="utf-8" />
+</head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<body>
+    <div id="dossierContainer" style="device-width, initial-scale=1.0 width: 100%; height: 100%;"></div>
+</body>
+<script src="https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js"></script>
+<script>
+
+    const baseRestURL = "https://mobil.vap.org.tr/MicroStrategyLibrary";
+    const username = "public";
+	const projectID = "0DDECAD844A1A9163420D5A4A08847F1";
+    const dossierID = "FDFB02BF4EFB41B4FF35E3A03C808D29";
+
+    const interval = 10000;  //Time in millisseconds between pages.
+    const CORS = true;
+
+    const postData = {};
+    postData.username = username;
+	
+    //postData.loginMode = 1;
+
+    var dossierUrl = baseRestURL + '/app/' + projectID + '/' + dossierID;
+	
+
+    const pages = [];
+    let currentPage = 0;
+    const gtnp = function (dossier) {
+        window.setTimeout(() => {
+            currentPage++;
+            if (currentPage >= pages.length) currentPage = 0;
+            console.log(`Navigating to page ${currentPage}`);
+            dossier.navigateToPage(pages[currentPage]).then(() => { gtnp(dossier) });
+        }, interval);
+    }
+    /* Populate div with Dossier: */
+    microstrategy.dossier.create({
+	/* This is the document's <div> container where the Dossier should be placed. */
+	placeholder: document.getElementById("dossierContainer"),
+	url: dossierUrl,
+    dossierFeature: { readonly: true },
+	disableNotification: true, /* The following parameters define the appearance of the Dossier.E.g. is the navigation or collaboration bar displayed, do right-click actions work, etc. */
+	enableResponsive: true,
+
+	/* And parameters for the user authentication. */
+	/* In case we didn't want the dossier to load automatically for everyone */
+	/* and wanted the user to log in we would skip that part. */
+	enableCustomAuthentication: true,
+	customAuthenticationType: microstrategy.dossier.CustomAuthenticationType.AUTH_TOKEN,
+	getLoginToken: login
+	
+    }).then(dossier => {
+        const content = dossier.getTableContent();
+		const chapter= chapter[1];
+        for (let chapter of content.chapters) {
+            for (let page of chapter.pages) {
+                pages.push(dossier.getPageByNodeKey(page.nodeKey));
+            }
+        }
+        console.log(pages);
+        dossier.navigateToPage(pages[0]).then(() => { gtnp(dossier); })
+    });
+
+    
+SCRIPTS ['https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js']
+INLINE 4459
+
+
+    const baseRestURL = "https://mobil.vap.org.tr/MicroStrategyLibrary";
+    const username = "public";
+	const projectID = "0DDECAD844A1A9163420D5A4A08847F1";
+    const dossierID = "FDFB02BF4EFB41B4FF35E3A03C808D29";
+
+    const interval = 10000;  //Time in millisseconds between pages.
+    const CORS = true;
+
+    const postData = {};
+    postData.username = username;
+	
+    //postData.loginMode = 1;
+
+    var dossierUrl = baseRestURL + '/app/' + projectID + '/' + dossierID;
+	
+
+    const pages = [];
+    let currentPage = 0;
+    const gtnp = function (dossier) {
+        window.setTimeout(() => {
+            currentPage++;
+            if (currentPage >= pages.length) currentPage = 0;
+            console.log(`Navigating to page ${currentPage}`);
+            dossier.navigateToPage(pages[currentPage]).then(() => { gtnp(dossier) });
+        }, interval);
+    }
+    /* Populate div with Dossier: */
+    microstrategy.dossier.create({
+	/* This is the document's <div> container where the Dossier should be placed. */
+	placeholder: document.getElementById("dossierContainer"),
+	url: dossierUrl,
+    dossierFeature: { readonly: true },
+	disableNotification: true, /* The following parameters define the appearance of the Dossier.E.g. is the navigation or collaboration bar displayed, do right-click actions work, etc. */
+	enableResponsive: true,
+
+	/* And parameters for the user authentication. */
+	/* In case we didn't want the dossier to load automatically for everyone */
+	/* and wanted the user to log in we would skip that part. */
+	enableCustomAuthentication: true,
+	customAuthenticationType: microstrategy.dossier.CustomAuthenticationType.AUTH_TOKEN,
+	getLoginToken: login
+	
+    }).then(dossier => {
+        const content = dossier.getTableContent();
+		const chapter= chapter[1];
+        for (let chapter of content.chapters) {
+            for (let page of chapter.pages) {
+                pages.push(dossier.getPageByNodeKey(page.nodeKey));
+            }
+        }
+        console.log(pages);
+        dossier.navigateToPage(pages[0]).then(() => { gtnp(dossier); })
+    });
+
+    function login() {
+	/* Prepare some parameters for login request */
+	var options = {
+		method: 'POST',
+		credentials: 'include', /* include cookie */
+		mode: 'cors', /* set as CORS mode for cross origin resource sharing */
+		headers: {'Content-Type': 'application/json'},
+		body: JSON.stringify({
+		/* loginMode: 8 */ /* Login as guest user. */
+		"loginMode": 1, /* standard login mode */
+		"username": "public",
+		"password": "",
+		"numberLocale": "es_ES"
+		})
+	};
+
+	/* The actual login takes place here */
+	return fetch(baseRestURL + '/api/auth/login', options).then(function (response) {
+		if (response.ok) {
+		return response.headers.get('x-mstr-authToken');
+		} else {
+		response.json().then(function(json) {
+			console.log(json);
+		});
+		}
+	}).catch(function (error) {
+		console.log(error);
+	});
+};
+	
+	function createChapterPageNav(dossier, div) {
+
+        var navData = dossier.getTableContent();
+
+
+
+        var pill = document.createElement("ul");
+        pill.className = "nav nav-pills nav-stacked";
+        var child = document.createElement("li");
+        child.className = "active";
+        var href = document.createElement("a");
+        href.href = "#";
+        href.innerHTML = "Navigasyon";
+        child.appendChild(href);
+        pill.appendChild(child);
+
+
+
+
+        for (var i = 0; i < navData.chapters.length; i++) {
+
+            var chapter = navData.chapters[i];
+
+
+            for (var j = 0; j < chapter.pages.length; j++) {
+                var page = chapter.pages[j];
+                var newChild = null;
+                var newHREF = null;
+
+                newChild = document.createElement("li");
+                newHREF = document.createElement("a");
+                newHREF.href = "#";
+                newHREF.innerHTML = chapter.name + ": " + page.name;
+                newHREF.id = page.nodeKey;
+                console.log(newHREF.id);
+                newHREF.onclick = function() {
+                    console.log("trying to navigate to: " + this.id)
+                    dossier.navigateToPage(dossier.getPageByNodeKey(this.id))
+                };
+                newChild.appendChild(newHREF);
+                pill.appendChild(newChild);
+
+
+            }
+        }
+
+        div.appendChild(pill);
+
+    }
+
+--JS https://mobil.vap.org.tr/MicroStrategyLibrary/javascript/embeddinglib.js 200 226716
+    chemas[e]||t._refs[e]||t._fragments[e]}function _(e,r){for(var n in e){var a=e[n];a.meta||r&&!r.test(n)||(t._cache.del(a.jsonStr),delete e[n])}}function O(e,r,n,o){if("object"!=typeof e)throw new Error("schema should be object");var u=s(e),c=t._cache.get(u);if(c)return c;o=o||!1!==t._opts.addUsedSchema;var l=a.normalizeId(e.id);l&&o&&j(l);var f,h=!1!==t._opts.validateSchema&&!r
+    ){case"undefined":return _(t._schemas),_(t._refs),void t._cache.clear();case"string":var r=x(e);return r&&t._cache.del(r.jsonStr),delete t._schemas[e],void delete t._refs[e];case"object":var n=s(e);t._cache.del(n);var o=e.id;o&&(o=a.normalizeId(o),delete t._schemas[o],delete t._refs[o])}},this.addFormat=R,this.errorsText=k,this._addSchema=O,this._compile=A,e.loopRequired=e.loop
+    1],E&&(r+=" || "),r+=" ( "+c+(T=e.util.getProperty(w))+" === undefined && (missing"+n+" = "+e.util.toQuotedString(e.opts.jsonPointers?w:T)+") ) "}r+=")) {  ";var x="missing"+n,_="' + "+x+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(g,x,!0):g+" + "+x);var O=O||[];O.push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dat
+    nPointers?w:T)+") ) "}r+=")) {  ";var x="missing"+n,_="' + "+x+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(g,x,!0):g+" + "+x);var O=O||[];O.push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { property: '"+e.util.escapeQ
+    r T=e.util.getProperty(R);_=e.util.escapeQuotes(R);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(g,R,e.opts.jsonPointers)),r+=" if ("+c+T+" === undefined) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'dependencies' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { property: '"+e.util.escapeQuotes(b)+"', m
+    ["+_+"]";h.schema=x,h.schemaPath=i+"["+_+"]",h.errSchemaPath=s+"/"+_,h.errorPath=e.util.getPathExpr(e.errorPath,_,e.opts.jsonPointers,!0),h.dataPathArr[m]=_;var k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",r+=" }  ",u&&(r+=" if ("+p+") { ",d+="}")}if("object"==typeof b&&e.util.schemaHasRules(b,e.RULES
+    {  for (var "+v+" = "+o.length+"; "+v+" < "+c+".length; "+v+"++) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers,!0);A=c+"["+v+"]";h.dataPathArr[m]=v;k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",u&&(r+=" if (!"+p+") break; "),r+=" } }  ",u&&(r+=" if ("+p+") { ",d+="}")}}else if(e.
+    aPath=s,r+="  for (var "+v+" = 0; "+v+" < "+c+".length; "+v+"++) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers,!0);A=c+"["+v+"]";h.dataPathArr[m]=v;k=e.validate(h);h.baseId=g,e.util.varOccurences(k,y)<2?r+=" "+e.util.varReplace(k,y,A)+" ":r+=" var "+y+" = "+A+"; "+k+" ",u&&(r+=" if (!"+p+") break; "),r+=" }  ",u&&(r+=" if ("+p+") { ",d+="}")}return u&&(r+
+    r z=e.errorPath,H="' + "+v+" + '";if(e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers)),S)if(_)r+=" delete "+c+"["+v+"]; ";else{r+=" "+p+" = false; ";var V=s;s=e.errSchemaPath+"/additionalProperties",(ge=ge||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'additionalProperties' , dataPath: (dataPath || '') + "+e.errorPath+" 
+    th+"/additionalProperties",h.errorPath=e.opts._errorDataPathProperty?e.errorPath:e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);var B=c+"["+v+"]";h.dataPathArr[m]=v;var G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",r+=" if (!"+p+") { errors = "+f+"; if (validate.errors !== null) { if (errors) va
+    th+"/additionalProperties",h.errorPath=e.opts._errorDataPathProperty?e.errorPath:e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; ")}e.errorPath=z}E&&(r+=" } "),r+=" }  ",u&&(r+=" if ("+p+") 
+    chema=X,h.schemaPath=i+ee,h.errSchemaPath=s+"/"+e.util.escapeFragment(J),h.errorPath=e.util.getPath(e.errorPath,J,e.opts.jsonPointers),h.dataPathArr[m]=e.util.toQuotedString(J);G=e.validate(h);if(h.baseId=k,e.util.varOccurences(G,y)<2){G=e.util.varReplace(G,y,B);var re=B}else{re=y;r+=" var "+y+" = "+B+"; "}if(te)r+=" "+G+" ";else{if(j&&j[J]){r+=" if ("+re+" === undefined) { "+p
+     ";z=e.errorPath,V=s;var ne=e.util.escapeQuotes(J);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(z,J,e.opts.jsonPointers)),s=e.errSchemaPath+"/required",(ge=ge||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+ne+"' } ",!1!==e.op
+     "+v+")) continue; "),r+=" if ("+e.usePattern(oe)+".test("+v+")) { ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; "),r+=" } ",u&&(r+=" else "+p+" = true; "),r+=" }  ",u&&(r+="
+    ),r+=" if ("+e.usePattern(ce)+".test("+v+")) { pgPropCount"+n+"++; ",h.errorPath=e.util.getPathExpr(e.errorPath,v,e.opts.jsonPointers);B=c+"["+v+"]";h.dataPathArr[m]=v;G=e.validate(h);h.baseId=k,e.util.varOccurences(G,y)<2?r+=" "+e.util.varReplace(G,y,B)+" ":r+=" var "+y+" = "+B+"; "+G+" ",u&&(r+=" if (!"+p+") break; "),r+=" } ",u&&(r+=" else "+p+" = true; "),r+=" }  ",u&&(r+="
+    "' + "+(k="schema"+n+"["+(_="i"+n)+"]")+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(b,k,e.opts.jsonPointers)),r+=" var "+l+" = true; ",f&&(r+=" if (schema"+n+" === undefined) "+l+" = true; else if (!Array.isArray(schema"+n+")) "+l+" = false; else {"),r+=" for (var "+_+" = 0; "+_+" < "+h+".length; "+_+"++) { "+l+" = "+c+"["+h+"["+_+"]] !== undefined; if
+    1],_&&(r+=" || "),r+=" ( "+c+(D=e.util.getProperty(x))+" === undefined && (missing"+n+" = "+e.util.toQuotedString(e.opts.jsonPointers?x:D)+") ) "}r+=") {  ";var A;w="' + "+(k="missing"+n)+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(b,k,!0):b+" + "+k),(A=A||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: 
+    Pointers?x:D)+") ) "}r+=") {  ";var A;w="' + "+(k="missing"+n)+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.opts.jsonPointers?e.util.getPathExpr(b,k,!0):b+" + "+k),(A=A||[]).push(r),r="",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!==e
+    "' + "+(k="schema"+n+"["+(_="i"+n)+"]")+" + '";e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPathExpr(b,k,e.opts.jsonPointers)),f&&(r+=" if ("+h+" && !Array.isArray("+h+")) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!
+    r D=e.util.getProperty(j);w=e.util.escapeQuotes(j);e.opts._errorDataPathProperty&&(e.errorPath=e.util.getPath(b,j,e.opts.jsonPointers)),r+=" if ("+c+D+" === undefined) {  var err =   ",!1!==e.createErrors?(r+=" { keyword: 'required' , dataPath: (dataPath || '') + "+e.errorPath+" , schemaPath: "+e.util.toQuotedString(s)+" , params: { missingProperty: '"+w+"' } ",!1!==e.opts.mess
+    n}},function(e,t,r){"use strict";var n="https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json";function a(e){return{not:{items:{not:e}}}}e.exports={enable:function(e){var t={switch:r(296),constant:r(297),_formatLimit:r(298),patternRequired:r(299)};if(!1!==e._opts.meta){var o=r(300);e.addMetaSchema(o,n)}function i(r,n,a){var o={inline:a||t[r],stat
+    unction(e){e.exports=JSON.parse('{"id":"https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json#","$schema":"http://json-schema.org/draft-04/schema#","description":"Core schema meta-schema (v5 proposals)","definitions":{"schemaArray":{"type":"array","minItems":1,"items":{"$ref":"#"}},"positiveInteger":{"type":"integer","minimum":0},"positiveInteger
+    t.metaSchema;c&&(u&&(c={anyOf:[c,{$ref:"https://raw.githubusercontent.com/epoberezkin/ajv/master/lib/refs/json-schema-v5.json#/definitions/$data"}]}),t.validateSchema=this.compile(c,!0))}function l(e,t,n){for(var o,i=0;i<r.length;i++){var s=r[i];if(s.type==t){o=s;break}}o||(o={type:t,rules:[]},r.push(o));var u={keyword:e,definition:n,custom:!0,code:a};o.rules.push(u),r.custom[e
+     body as text");return Promise.resolve(this._bodyText)},Rt&&(this.formData=function(){return this.text().then(qt)}),this.json=function(){return this.text().then(JSON.parse)},this}Lt.prototype.append=function(e,t){e=Dt(e),t=Ct(t);var r=this.map[e];this.map[e]=r?r+", "+t:t},Lt.prototype.delete=function(e){delete this.map[Dt(e)]},Lt.prototype.get=function(e){return e=Dt(e),this.ha
+    one=function(){return new Qt(this._bodyInit,{status:this.status,statusText:this.statusText,headers:new Lt(this.headers),url:this.url})},Qt.error=function(){var e=new Qt(null,{status:0,statusText:""});return e.type="error",e};var Bt=[301,302,303,307,308];Qt.redirect=function(e,t){if(-1===Bt.indexOf(t))throw new RangeError("Invalid status code");return new Qt(null,{status:t,heade
+    omise((function(r,n){var a=new Vt(e,t);if(a.signal&&a.signal.aborted)return n(new Gt("Aborted","AbortError"));var o=new XMLHttpRequest;function i(){o.abort()}o.onload=function(){var e,t,n={status:o.status,statusText:o.statusText,headers:(e=o.getAllResponseHeaders()||"",t=new Lt,e.replace(/\r?\n[\t ]+/g," ").split(/\r?\n/).forEach((function(e){var r=e.split(":"),n=r.shift().trim
+    dElements:ar(this.visualizationSelectedElements)};if(f&&f.visExport){var d=f.visExport,p=d.enabled,v=d.excel,y=d.pdf,g=d.csv;h=F()(h,{"feature.dossier.visExport":p,"feature.dossier.visExport.excel":v,"feature.dossier.visExport.pdf":y,"feature.dossier.visExport.csv":g})}a&&(h=F()(h,{"feature.filter":a.enabled,"feature.filter.edit":a.edit,"feature.filter.summary":a.summary})),i&&
+    re.dossier.visExport":p,"feature.dossier.visExport.excel":v,"feature.dossier.visExport.pdf":y,"feature.dossier.visExport.csv":g})}a&&(h=F()(h,{"feature.filter":a.enabled,"feature.filter.edit":a.edit,"feature.filter.summary":a.summary})),i&&(h=F()(h,{"ui.navigation":i.enabled,"ui.navigation.gotoLibrary":i.gotoLibrary,"ui.navigation.title":i.title,"ui.navigation.toc":i.toc,"ui.na
+    value:function(){var e=this.contextPath+this.getIdentityTokenUrl,t="dossierContextPath="+this.dossierContextPath;return fetch(e,{headers:{"Content-Type":"application/x-www-form-urlencoded; charset=UTF-8"},method:"POST",body:t}).then((function(t){var r=t.headers.get("X-MSTR-IdentityToken");if(!r)throw new Error("Cannot get identityToken for authentication from "+e);return r}))}}
+    n,a){var o=t;tr.call(o),rr.call(o,e,(function(){o.msgRouterId=ut.getNewMsgRouterID(),new ut({id:o.msgRouterId,did:o._id,url:o.url,iframe:o._iframe}).then((function(e){Ye.isNullOrUndefined(o._msgRouter)||o._msgRouter.destroy(),o._msgRouter=e,e.id===o.msgRouterId&&(r&&o.onMsgRouterReadyHandler&&o.onMsgRouterReadyHandler({MsgRouter:o._msgRouter}),n(e))}))}))}))}},{key:"createDossi
