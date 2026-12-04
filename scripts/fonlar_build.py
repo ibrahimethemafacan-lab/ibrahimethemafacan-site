@@ -48,7 +48,7 @@ for old,new in [("Makro Göstergeler — İbrahim Ethem Afacan","Yatırım ve Em
                  ('content="Makro Göstergeler"','content="Yatırım ve Emeklilik Fonları"'),
                  ("araclar/makro.html","araclar/fonlar.html")]:
     assert old in head,old; head=head.replace(old,new)
-OG_V=7  # paylaşım görseli yenilendikçe artır
+OG_V=8  # paylaşım görseli yenilendikçe artır
 assert re.search(r'og-makro\.png\?v=\d+',head); head=re.sub(r'og-makro\.png\?v=\d+','og-fonlar.png?v=%d'%OG_V,head)
 head=re.sub(r'(name="description" content=")[^"]*"',r'\g<1>'+DESC+'"',head)
 head=re.sub(r'(property="og:description" content=")[^"]*"',r'\g<1>'+DESC+'"',head)
@@ -58,18 +58,19 @@ footer=lines(iMe+1,iSc-1)
 helpers=lines(iD+1,iF)
 chartlib=lines(iG,iT)
 resize=lines(iR,iR)
-tabs=lines(iTb,iE).replace("'dunya',false","'yf',false")
+tabs=lines(iTb,iE).replace("'dunya',false","'yf',false").replace("'haftalik',false","'yf',false")
+tabs='\n'.join(l for l in tabs.split('\n') if 'HFdraw' not in l)
 
 # --- veri ---
 M=[("2021-12",260.3,4278979,239.3),("2022-01",267.4,4316722,251.2),("2022-02",280.1,4342662,260.5),("2022-03",307.7,4403982,276.1),("2022-04",322.8,4482973,283.2),("2022-05",344.3,4448665,299.9),("2022-06",352.2,4441436,300.3),("2022-07",377.7,4475383,315.2),("2022-08",425.1,4560711,340.8),("2022-09",455.9,4620358,345.1),("2022-10",508.9,4768283,367.0),("2022-11",595.8,5010107,402.7),("2022-12",670.5,5245614,428.8),
 ("2023-01",716.6,5435906,436.3),("2023-02",756.1,5440605,437.0),("2023-03",813.0,5504767,455.0),("2023-04",846.8,5637480,465.1),("2023-05",808.3,5643224,472.0),("2023-06",967.0,5754521,561.7),("2023-07",1163.2,6027460,628.5),("2023-08",1268.3,6400282,649.4),("2023-09",1300.1,6689080,666.1),("2023-10",1377.6,6844167,683.6),("2023-11",1459.6,6984472,721.7),("2023-12",1498.6,7065517,743.2),
 ("2024-01",1745.7,7332959,798.9),("2024-02",2013.5,7859765,835.2),("2024-03",2241.9,8313422,898.0),("2024-04",2415.8,8714673,963.3),("2024-05",2534.6,9145688,991.9),("2024-06",2707.3,9318860,1026.4),("2024-07",2947.6,9704767,1056.5),("2024-08",3230.8,9809727,1078.1),("2024-09",3551.1,9917716,1136.7),("2024-10",3713.5,9955117,1147.5),("2024-11",3951.5,10008508,1185.7),("2024-12",4131.1,10059766,1222.2),
 ("2025-01",4600.1,10219101,1283.9),("2025-02",4757.4,10289023,1335.2),("2025-03",4492.4,10106423,1380.0),("2025-04",4745.0,10062684,1442.6),("2025-05",5125.3,9999211,1481.9),("2025-06",5462.7,10022320,1535.3),("2025-07",5934.5,10108059,1629.4),("2025-08",6314.8,10207423,1703.8),("2025-09",6712.5,10247777,1825.0),("2025-10",7054.9,10281001,1931.2),("2025-11",7331.6,10278945,1994.3),("2025-12",7570.8,10312675,2148.2),
-("2026-01",8182.8,10558718,2556.9),("2026-02",8245.8,10711676,2498.8),("2026-03",7799.2,10629167,2335.7),("2026-04",8407.4,10714673,2424.7),("2026-05",8403.5,10824194,2462.6),("2026-06",8958.4,10839489,2402.6),("2026-07",9351.2,10941505,2418.6),("2026-08",9949.5,11132752,2659.0),("2026-09",8183.6,10167753,2558.5),("2026-10",7875.1,10093955,2522.1),("2026-11",7638.9,10011171,2480.9),("2026-12",7516.5,9990385,2480.0)]
-FM=[334.0,32.8,-416.3,139.9,187.3,138.2,244.1,173.8,170.0,153.6,177.5,-39.8,158.5,-7.1,-484.6,265.0,-148.6,214.0,126.5,223.7,-1423.8,-288.0,-216.4,-128.3]
-FP=[12.7,13.7,16.4,12.3,7.9,11.6,13.7,15.7,31.2,24.3,31.8,37.4,25.8,23.6,19.0,15.5,11.9,11.2,8.9,14.3,16.2,3.9,8.7,-0.1]
+("2026-01",8182.8,10558718,2556.9),("2026-02",8245.8,10711676,2498.8),("2026-03",7799.2,10629167,2335.7),("2026-04",8407.4,10714673,2424.7),("2026-05",8403.5,10824194,2462.6),("2026-06",8958.4,10839489,2402.6),("2026-07",9351.2,10941505,2418.6),("2026-08",9949.5,11132752,2659.0),("2026-09",8183.6,10167753,2558.5),("2026-10",7875.1,10093955,2522.1),("2026-11",7638.9,10011171,2480.9),("2026-12",7583.3,9998955,2498.2)]
+FM=[334.0,32.8,-416.3,139.9,187.3,138.2,244.1,173.8,170.0,153.6,177.5,-39.8,158.5,-7.1,-484.6,265.0,-148.6,214.0,126.5,223.7,-1423.8,-288.0,-216.4,-70.6]
+FP=[12.7,13.7,16.4,12.3,7.9,11.6,13.7,15.7,31.2,24.3,31.8,37.4,25.8,23.6,19.0,15.5,11.9,11.2,8.9,14.3,16.2,3.9,8.7,7.9]
 FMm=[f"{2025+i//12}-{i%12+1}" for i in range(len(FM))]
-SEM=[("Serbest",1214,4973.0,864507,5047.6,-1314.1),("Para piyasası",82,1462.6,3810842,1466.5,-324.1),("Katılım",112,382.9,987011,331.4,-25.1),("Borçlanma araçları",85,210.0,1210672,174.1,-18.8),("Kıymetli madenler",28,164.4,591843,180.6,-9.8),("Hisse senedi",191,137.2,1240327,169.3,18.9),("Fon sepeti",94,91.9,606909,111.0,-13.7),("Değişken",175,84.2,497491,84.6,-22.3),("Karma",8,4.8,166409,4.6,-0.7),("Diğer",13,5.5,14374,1.3,0.5)]
+SEM=[("Serbest",1213,4975.9,859165,5047.6,-1309.0),("Para piyasası",82,1512.8,3827233,1466.5,-278.2),("Katılım",113,394.7,997842,331.4,-15.2),("Borçlanma araçları",85,210.4,1213409,174.1,-18.9),("Kıymetli madenler",29,165.0,588137,180.6,-10.3),("Hisse senedi",191,137.1,1234771,169.3,18.3),("Fon sepeti",94,93.7,604469,111.0,-14.3),("Değişken",175,83.4,493564,84.6,-23.6),("Karma",8,4.8,165991,4.6,-0.7),("Diğer",13,5.4,14374,1.3,0.5)]
 BD=[('0–50 bin',6500000,76),('50–100 bin',1200000,85),('100–250 bin',1200000,183),('250–500 bin',624000,222),('500 bin–1 mn',406000,287),('1–2,5 mn',290000,445),('2,5–5 mn',94000,322),('5–10 mn',35000,236),('10 mn+',13000,268)]
 D=dict(bd=[list(x) for x in BD],m=[[a,b,c,d] for a,b,c,d in M],fm=FM,fp=FP,fmm=FMm,sem=[list(x) for x in SEM])
 ytd_m=round(sum(FM[12:]),1); ytd_p=round(sum(FP[12:]),1)
@@ -81,7 +82,7 @@ ICON_BES=ART.format('<path d="M10 54 H54" stroke="#A9C6FF" stroke-width="2"/><re
 main=f'''  <main class="wrap narrow">
     <article class="prose wide">
       <h1>Yatırım ve emeklilik fonları</h1>
-      <p>Türkiye'de yatırım fonlarına ve bireysel emeklilik sistemine (BES) ne kadar para girdi, kaç kişi yatırım yapıyor, para hangi tür fonlarda? TEFAS'ta işlem gören fonların büyüklükleri, yatırımcı sayıları ve aylık para girişleri ile Emeklilik Gözetim Merkezi'nin (EGM) katılımcı verileri. Veriler 1 Aralık 2026 itibarıyladır.</p>
+      <p>Türkiye'de yatırım fonlarına ve bireysel emeklilik sistemine (BES) ne kadar para girdi, kaç kişi yatırım yapıyor, para hangi tür fonlarda? TEFAS'ta işlem gören fonların büyüklükleri, yatırımcı sayıları ve aylık para girişleri ile Emeklilik Gözetim Merkezi'nin (EGM) katılımcı verileri. Veriler 4 Aralık 2026 itibarıyladır.</p>
     </article>
 
     <div class="kpi" id="kpi"></div>
@@ -138,7 +139,7 @@ main=f'''  <main class="wrap narrow">
 
     <article class="prose">
       <h2>Notlar</h2>
-      <p>Kaynak: Yatırım ve emeklilik fonlarının günlük büyüklük, yatırımcı sayısı ve para akımı verileri TEFAS'tan, Fintables üzerinden alınmıştır; BES katılımcı ve fon tutarları Emeklilik Gözetim Merkezi'nin (egm.org.tr) özet verileridir. Ay sonu değeri, ayın son işlem günündeki değerdir; Aralık 2026 için 1 Aralık değeri ve 1 Aralık akımı kullanılmıştır. 2024 Temmuz sonunda emeklilik fonu verisinde eksik gün olduğu için o ay 29 Temmuz değeri kullanılmıştır. Aylık net akım, günlük net akımların toplamıdır. Tablolar ve hesaplamalar yapay zekâ destekli araçlarla hazırlanmıştır; yatırım kararı vermeden önce verileri kaynağından teyit edin.</p>
+      <p>Kaynak: Yatırım ve emeklilik fonlarının günlük büyüklük, yatırımcı sayısı ve para akımı verileri TEFAS'tan, Fintables üzerinden alınmıştır; BES katılımcı ve fon tutarları Emeklilik Gözetim Merkezi'nin (egm.org.tr) özet verileridir. Ay sonu değeri, ayın son işlem günündeki değerdir; Aralık 2026 için 4 Aralık değeri ve 1–4 Aralık akımları kullanılmıştır. 2024 Temmuz sonunda emeklilik fonu verisinde eksik gün olduğu için o ay 29 Temmuz değeri kullanılmıştır. Aylık net akım, günlük net akımların toplamıdır. Tablolar ve hesaplamalar yapay zekâ destekli araçlarla hazırlanmıştır; yatırım kararı vermeden önce verileri kaynağından teyit edin.</p>
     </article>
   </main>'''
 
@@ -162,8 +163,8 @@ script=f'''  <script>
       var rows=D.sem.map(function(r){{return {{n:r[0],b:r[2],d:r[4]>2?(r[2]/r[4]-1)*100:null,t:r[2]-r[4],a:r[5]}};}});
       if(ytP==='d')rows=rows.filter(function(r){{return r.d!=null;}});
       var k=ytP;rows.sort(function(a,b){{return b[k]-a[k];}});
-      var C={{b:'Fon türüne göre büyüklük, 1 Aralık 2026, milyar TL',d:'Fon türüne göre büyüklüğün 2026 başından bu yana değişimi',a:'Fon türüne göre 2026 net para girişi ve çıkışı, milyar TL'}};
-      var N={{b:'',d:'Büyüklükteki değişim; yatırımcıların yatırdığı ve çektiği paranın yanında fonların getirisini ve yeni kurulan ya da kapanan fonları da içerir. Yüzdenin altında tutar (milyar TL) yazar.',a:'Net akım: yatırımcıların fonlara yatırdığı paradan çektikleri paranın düşülmesi. Fiyat değişimini içermez. 1 Ocak – 1 Aralık 2026.'}};
+      var C={{b:'Fon türüne göre büyüklük, 4 Aralık 2026, milyar TL',d:'Fon türüne göre büyüklüğün 2026 başından bu yana değişimi',a:'Fon türüne göre 2026 net para girişi ve çıkışı, milyar TL'}};
+      var N={{b:'',d:'Büyüklükteki değişim; yatırımcıların yatırdığı ve çektiği paranın yanında fonların getirisini ve yeni kurulan ya da kapanan fonları da içerir. Yüzdenin altında tutar (milyar TL) yazar.',a:'Net akım: yatırımcıların fonlara yatırdığı paradan çektikleri paranın düşülmesi. Fiyat değişimini içermez. 1 Ocak – 4 Aralık 2026.'}};
       document.getElementById('yt-cap').textContent=C[ytP];var nt=document.getElementById('yt-not');nt.textContent=N[ytP];nt.hidden=!N[ytP];
       var vs=rows.map(function(r){{return r[k];}}),lo=Math.min(0,Math.min.apply(null,vs)),hi=Math.max(0,Math.max.apply(null,vs)),span=hi-lo||1,z=(0-lo)/span*100,sgn=ytP!=='b';
       var sb=function(v,f){{return (v<0?'−':'+')+f(Math.abs(v));}};
