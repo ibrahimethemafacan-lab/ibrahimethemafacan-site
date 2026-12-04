@@ -1,82 +1,461 @@
-kod: 0
-HTTP/1.1 200 OK
-Date: Fri, 04 Dec 2026 21:49:16 GMT
-Server: MKK Web Server 1.0
-Cache-Control: must-revalidate, no-cache, private
-X-Drupal-Dynamic-Cache: UNCACHEABLE (response policy)
-Content-language: tr
-X-Content-Type-Options: nosniff
-X-Frame-Options: SAMEORIGIN
-Expires: Sun, 19 Nov 1978 05:00:00 GMT
-X-Drupal-Cache: UNCACHEABLE (response policy)
-X-XSS-Protection: 1; mode=block
-Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-Content-Type: text/html; charset=UTF-8
-Set-Cookie: NSC_xxx.wbq.psh.us_mc=ffffffffc3a0da6845525d5f4f58455e445a4a42378b; Max-Age=300; Path=/; Version=1; Secure; HttpOnly
-Set-Cookie: MKK=AAI7nzUTaztlkwUAAAAAADt3BagVEO5sePNWO8olrhKCvmJb_HUhwpWBOGOcR8k3Ow==yzYTaw==E-D8uU5EaIuGpOLNvGLBAGakTrg=; Domain=.vap.org.tr; Path=/; Secure; HttpOnly
-Transfer-Encoding: chunked
+===== p_ana.html 163458
+iframe: []
+settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'mkk_fvp_chart_metrics', 'drp', 'webform', 'ajax', 'user']
+  ajaxTrustedUrl 109 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/veri-analiz-platformu?ajax_form=1": true}
+  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
+  mkk_fvp_chart_metrics 988 {"70": {"value": "61,50", "trend": "up", "prefix": "%"}, "71": {"value": "38,50", "trend": "up", "prefix": "%"}, "74": {"value": "26,525", "trend": "up", "prefix": "%"}, "121": {"value": "76,828", "trend": "up", "prefix": "%"}, "122": {"value": "23,172", "trend": "up", "prefix": "%"}, "367": {"value": "10,693", "trend": "up", "prefix": "%"}, "370": {"value": "63,942", "trend": "up", "prefix": "%"}, "373": {"value": "7,696", "trend": "up", "prefix": "%"}, "376": {"value": "3,875", "trend": "up", "prefix": "%"}, "721": {"value": "12,798", "trend": "up", "prefix": "%"}, "722": {"value": "11,205", "trend": "up", "prefix": "%"}, "20001": {"value": "49,810", "trend": "up", "prefix": "%"}, "20002": {"value": "19,130", "trend": "up", "prefix": "%"}, "20003": {"value": "11,650", "trend": "up", "prefix": "%"}, "20004": {"value": "8,450", "trend": "up", "prefix": "%"}, "20005": {"value": "7,710", "trend": "up", "prefix": "%"}, "20006": {"value": "3,250", "trend": "up", "prefix": "%"}}
+  drp 6358 {"drpJS": {"block_view": {"#block_content": {}, "#view_mode": "full", "#cache": {"tags": ["block_content_view", "block_content:22"], "contexts": ["user.permissions"], "max-age": -1}, "#weight": 0, "field_popup_body": {"#theme": "field", "#title": "Body", "#label_display": "above", "#view_mode": "full", "#language": "tr", "#field_name": "field_popup_body", "#field_type": "text_long", "#field_translatable": true, "#entity_type": "block_content", "#bundle": "popup", "#object": {}, "#items": {}, "#formatter": "text_default", "#is_multiple": false, "#third_party_settings": [], "0": {"#type": "processed_text", "#text": "<p><a href=\"https://www.vap.org.tr/fiili-dolasim-raporu\"><img alt=\"fiili-dolasim-raporu-pop-up-duyuru_guncel_tr_1.jpg\" data-entity-type=\"file\" data-entity-uuid=\"c990ed17-8610-452f-b699-b62c43047d6d\" src=\"/sites/default/files/inline-images/fiili-dolasim-raporu-pop-up-duyuru_guncel_tr_1.jpg\" /></a></p>\r\n", "#format": "basic_html", "#langcode": "tr"}, "#cache": {"contexts": [], "tags": [], "max-age": -1}, "#weight": 0}, "field_popup_delay_time": {"#theme": "field", "#title": "Delay Time (s)", "#label_display": "above", "#view_mode": "full", "#language": "tr", "#field_name": "field_popup_delay_time", "#field_type": "integer", "#field_translatable": true, "#entity_type": "block_content", "#bundle": "popup", "#object": {}, "#items": {}, "#formatter": "number_unformatted", "#is_multiple": false, "#third_party_settings": [], "0": {"#markup": "1"}, "#cache": {"co
+  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
+  ajax 358 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/veri-analiz-platformu?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
+script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/21","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1kOuSgyAMhV-IwiM5UaJGuW0CbfXpF6md3Vm7PwgnX8IckgFSHmYwPQiqIcaVUMx5L8J6sOETlrw']
+--- metin:
 
-164972 index.html
-src="/modules/contrib/cookies/js/cookiesjsr.conf.js?v=10.6.23"
-src="/sites/default/files/js/js_TBL8uIA49gF5Ma8dXo8NNddNNtRAjyZ1DP5etIyIjy0.js?scope=footer&amp;delta=0&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
-src="/sites/default/files/js/js_TzUqQE1hxWW4ZI-A99XGB4_ueMwva-sRF4yjU43-Dvo.js?scope=header&amp;delta=0&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
-src="/sites/default/files/js/js_uAcTFru0-5qnnapHeKHyKZygzni5HnlPjrJYkvB6S4w.js?scope=footer&amp;delta=2&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
-src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
-src="https://cdn.jsdelivr.net/gh/jfeltkamp/cookiesjsr@1/dist/cookiesjsr-preloader.min.js"
-https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
-https://fonts.googleapis.com/css2?family=Open
-href="#"
-href="#main-content"
-href="/"
-href="/2014"
-href="/2016"
-href="/2016-2026-ortalama-finansal-oranlar"
-href="/2018"
-href="/2020"
-href="/2021"
-href="/2022"
-href="/2023"
-href="/2024"
-href="/2025"
-href="/bist-endeksleri-bazinda-portfoy-degerleri"
-href="/bist-sirketleri-kurumsal-yonetim-olgunluk-duzeyi"
-href="/donemsel-finansal-oranlar"
-href="/en"
-href="/fiili-dolasim-raporu"
-href="/fkb-ekonomik-gorunum-endeksi"
-href="/fon-turleri-bazinda-degisim"
-href="/genel-kurul-bilgileri"
-href="/illere-gore-yatirimci-sayilari"
-href="/image-captcha-refresh/webform_submission_contact_webform_node_21_add_form"
-href="/kurumsal-yonetim-olgunluk-endeksi"
-href="/mkk-ciro-endeksi"
-href="/mkk-kar-endeksi"
-href="/mkk-temettu-odeme-endeksi"
-href="/mkk-temettu-yayilim-endeksi"
-href="/pay-senedi-yabanci-yatirimci-sayilari-ilk-10-ulke"
-href="/portfoy-dilimi-bazinda-yatirimci-sayilari"
-href="/reks"
-href="/site-haritasi"
-href="/sites/default/files/2026-09/telif-hakki-ve-cekince-ihbari.pdf"
-href="/sites/default/files/2026-09/vap-internet-sitesi-gizlilik-politikasi.pdf"
-href="/sites/default/files/2026-09/vap_bilgi_notu_17_09_2026.pdf"
-href="/uyruk-bazinda-yatirimci-sayilari"
-href="/yas-gruplari-bazinda-yatirimci-sayilari"
-href="/yerli-yabanci-pay-senedi-analizi"
-href="/yonetim-kurulu-istatistikleri"
-href="https://eyatirimci.mkk.com.tr/"
-href="https://sosyal.teknofest.app/@merkezikayit"
-href="https://twitter.com/MerkeziKayitTur"
-href="https://www.instagram.com/merkezikayitistanbul/"
-href="https://www.linkedin.com/company/merkezi-kayit-kurulusu-a.s.-mkk-/"
-href="https://www.mkk.com.tr"
-href="https://www.mkk.com.tr/"
-href="https://www.mkk.com.tr/bize-ulasin"
-href="https://www.mkk.com.tr/haberler/2025-yili-12-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
-href="https://www.mkk.com.tr/haberler/2026-yili-3-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
-href="https://www.mkk.com.tr/haberler/2026-yili-6-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
-href="https://www.mkk.com.tr/haberler/kurumsal_yonetim_verileri_guncellendi"
-href="https://www.mkk.com.tr/haberler/mkk-temettu-endeksleri-2025-verileriyle-guncellendi"
-href="https://www.mkk.com.tr/haberler/mkknin-veri-analiz-platformu-vap-ingilizce-dil-secenegiyle-turkiye-sermaye-piyasalari-verilerini-dunyaya-aciyor"
-href="https://www.vap.org.tr/fiili-dolasim-raporu"
-href="https://www.youtube.com/@merkezikayit"
+
+Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Yatırımcı İstatistikleri
+Uyruk Bazında Yatırımcı Sayıları
+Portföy Dilimi Bazında Yatırımcı Sayıları
+Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
+İllere Göre Yatırımcı Sayıları
+Yaş Grupları Bazında Yatırımcı Sayıları
+Kurumsal Yönetim Verileri
+Genel Kurul Bilgileri
+Yönetim Kurulu İstatistikleri
+BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
+Endeksler
+REKS - Risk Eğilim Endeksi
+MKK Kâr Endeksi
+MKK Ciro Endeksi
+MKK Temettü Ödeme Endeksi
+MKK Temettü Yayılım Endeksi
+Kurumsal Yönetim Olgunluk Endeksi
+FKB Ekonomik Görünüm Endeksi
+Finansal Oranlar
+Dönemsel Finansal Oranlar
+2016-2026 Ortalama Finansal Oranlar
+Akademik Çalışmalar
+2025
+2024
+2023
+2022
+2021
+2020
+2018
+2016
+2014
+Veri Analiz Platformu
+ 03.12.2026
+ TR 
+/ ₺
+ EN 
+/ $
+ MKK Piyasa verilerine ulaşmak için tıklayınız
+ Piyasa
+Özeti 
+ Pay
+Piyasası 
+ Borçlanma Aracı Piyasası 
+ Yatırım Fonu
+Piyasası 
+ Katılım Esaslı
+Piyasalar 
+ Gelişen
+Piyasalar 
+ Kripto Varlık
+Piyasası 
+ Yatırımcı
+İstatistikleri 
+ MKK
+Endeksleri 
+ Değişim oranları bir önceki günün kapanış verilerine göre hesaplanmıştır. 
+ Değişim Oranları bir önceki günün kapanış verilerine göre hesaplanmıştır. 
+ TOPLAM PİYASA DEĞERİ 
+Aşağıdaki kıymet sınıflarının toplam piyasa değeridir:
+Pay Senedi (Borsa İstanbul'da işlem gören şirketler için piyasa değeri, borsa kot dışı şirketler için nominal değer esas alınmaktadır.)
+Devlet İç Borçlanma Senedi
+Yatırım Fonu
+Borsa Yatırım Fonu
+Özel Sektör Borçlanma Aracı
+Yapılandırılmış Ürünler
+Kira Sertifikaları, İpoteğe Dayalı Menkul Kıymetler, Varlığa Dayalı Menkul Kıymetler ve Varlık Teminatlı Menkul Kıymetler, Gayrimenkul Sertifikaları
+Kripto Varlıklar (06.08.2026 itibarıyla, Toplam Piyasa Değerine Kripto Varlık Piyasa Değeri eklenmiştir.)
+Hesap bakiyesi ile gün sonu kapanış fiyatı çarpılarak hesaplanmaktadır.
+"> 
+ ₺28,88 
+ Trilyon 
+ ( ₺28.877.853.656.750 ) 
+ YATIRIMCI SAYISI 
+Aşağıdaki kıymet sınıflarındaki toplam tekil yatırımcı sayısıdır:
+Pay Senedi (Borsa İstanbul’da işlem gören şirketler ve kot dışı şirketlerin yatırımcı sayıları.)
+Devlet İç Borçlanma Senedi
+Yatırım Fonu
+Borsa Yatırım Fonu
+Özel Sektör Borçlanma Aracı
+Yapılandırılmış Ürünler
+Kira Sertifikaları, İpoteğe Dayalı Menkul Kıymetler, Varlığa Dayalı Menkul Kıymetler ve Varlık Teminatlı Menkul Kıymetler, Gayrimenkul Sertifikaları
+ELÜS
+Kripto Varlıklar (06.08.2026 itibarıyla Bakiyeli Yatırımcı sayısına Kripto Varlık Bakiyeli Yatırımcı sayısı eklenmiştir.)
+"> 
+Kayıtlı
+ 39.315.529 
+ %0,008 
+Bakiyeli
+ 12.913.194 
+ %0,018 
+ HESAP SAYISI
+Kayıtlı
+ 95.412.823 
+ %0,008 
+Bakiyeli
+ 15.633.917 
+ %0,048 
+ PAY SENEDİ 
+ Piyasa Değeri
+ ₺15,23 
+ Trilyon 
+ ( ₺15.231.416.186.858 ) 
+ %1,450 
+ Bakiyeli Yatırımcı Sayısı
+ 6.495.789 
+ %0,055 
+ FON 
+ Piyasa Değeri
+ ₺9,38 
+ Trilyon 
+ ( ₺9.380.581.185.673 ) 
+ %0,198 
+ Bakiyeli Yatırımcı Sayısı
+ 5.898.181 
+ %0,027 
+ DEVLET İÇ BORÇLANMA SENEDİ
+ Piyasa Değeri
+ ₺3,11 
+ Trilyon 
+ ( ₺3.108.806.812.693 ) 
+ %0,015 
+ Bakiyeli Yatırımcı Sayısı
+ 45.837 
+ %0,458 
+ ÖZEL SEKTÖR BORÇLANMA ARACI 
+ Piyasa Değeri
+ ₺948,53 
+ Milyar 
+ ( ₺948.527.783.785 ) 
+ %0,606 
+ Bakiyeli Yatırımcı Sayısı
+ 238.372 
+ %0,118 
+ YAPILANDIRILMIŞ ÜRÜNLER
+ Piyasa Değeri
+ ₺76,99 
+ Milyar 
+ ( ₺76.994.162.093 ) 
+ %1,665 
+ Bakiyeli Yatırımcı Sayısı
+ 374.553 
+ %0,425 
+ KRİPTO VARLIK
+ Piyasa Değeri
+ ₺131,53 
+ Milyar 
+ ( ₺131.527.525.648 ) 
+ %4,145 
+ Bakiyeli Yatırımcı Sayısı
+ 3.798.743 
+ %0,055 
+ TARIM ÜRÜNLERİ PİYASASI
+ Kapasite
+ 15.507.440 Ton 
+ %0,000 
+ Bakiyeli Yatırımcı Sayısı
+ 4.194 
+ %0,945 
+ KİTLE FONLAMASI SİSTEMİ 
+ Fonlama Tutarı: 
+Başarılı olarak
+===== p_fon-turleri-bazinda-degisim.html 47239
+iframe: ['https://mobil.vap.org.tr/workspace/Fon.html']
+settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
+  ajaxTrustedUrl 115 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/fon-turleri-bazinda-degisim?ajax_form=1": true}
+  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
+  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
+  ajax 364 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/fon-turleri-bazinda-degisim?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
+script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/7","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3Tz']
+--- metin:
+
+Fon Türleri Bazında Değişim | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerl
+
+Fon Türleri Bazında Değişim | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Yatırımcı İstatistikleri
+Uyruk Bazında Yatırımcı Sayıları
+Portföy Dilimi Bazında Yatırımcı Sayıları
+Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
+İllere Göre Yatırımcı Sayıları
+Yaş Grupları Bazında Yatırımcı Sayıları
+Kurumsal Yönetim Verileri
+Genel Kurul Bilgileri
+Yönetim Kurulu İstatistikleri
+BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
+Endeksler
+REKS - Risk Eğilim Endeksi
+MKK Kâr Endeksi
+MKK Ciro Endeksi
+MKK Temettü Ödeme Endeksi
+MKK Temettü Yayılım Endeksi
+Kurumsal Yönetim Olgunluk Endeksi
+FKB Ekonomik Görünüm Endeksi
+Finansal Oranlar
+Dönemsel Finansal Oranlar
+2016-2026 Ortalama Finansal Oranlar
+Akademik Çalışmalar
+2025
+2024
+2023
+2022
+2021
+2020
+2018
+2016
+2014
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
+vaptalep@mkk.com.tr
+Fon Türleri Bazında Değişim
+ Tam Ekran 
+Your browser does not support iframes, but you can visit 
+​
+AÇIKLAMALAR:
+​Fon bazında T ve T-1 günleri arasında piyasadaki bakiye miktarı farkı hesaplanmaktadır.
+​Bu veri Fon Tipi ve Ay bazında gruplanarak raporlanmaktadır.
+Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
+Get new CAPTCHA!
+Dipnot
+Site Haritası
+Gizlilik Politikası
+Telif Hakkı ve Çekince İhbarı
+Bilgi Notu
+İletişim
+Copyright Merkezi Kayıt İstanbul © 2026 . Bütün hakları saklıdır.
+
+===== p_uyruk-bazinda-yatirimci-sayilari.html 49628
+iframe: ['https://mobil.vap.org.tr/workspace/Yatirimci.html']
+settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
+  ajaxTrustedUrl 120 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/uyruk-bazinda-yatirimci-sayilari?ajax_form=1": true}
+  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
+  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
+  ajax 369 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/uyruk-bazinda-yatirimci-sayilari?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
+script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/16","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3T']
+--- metin:
+
+Uyruk Bazında Yatırımcı Sayıları | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+
+Uyruk Bazında Yatırımcı Sayıları | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Yatırımcı İstatistikleri
+Uyruk Bazında Yatırımcı Sayıları
+Portföy Dilimi Bazında Yatırımcı Sayıları
+Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
+İllere Göre Yatırımcı Sayıları
+Yaş Grupları Bazında Yatırımcı Sayıları
+Kurumsal Yönetim Verileri
+Genel Kurul Bilgileri
+Yönetim Kurulu İstatistikleri
+BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
+Endeksler
+REKS - Risk Eğilim Endeksi
+MKK Kâr Endeksi
+MKK Ciro Endeksi
+MKK Temettü Ödeme Endeksi
+MKK Temettü Yayılım Endeksi
+Kurumsal Yönetim Olgunluk Endeksi
+FKB Ekonomik Görünüm Endeksi
+Finansal Oranlar
+Dönemsel Finansal Oranlar
+2016-2026 Ortalama Finansal Oranlar
+Akademik Çalışmalar
+2025
+2024
+2023
+2022
+2021
+2020
+2018
+2016
+2014
+Yatırımcı İstatistikleri
+Uyruk Bazında Yatırımcı Sayıları 
+Portföy Dilimi Bazında Yatırımcı Sayıları
+Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
+İllere Göre Yatırımcı Sayıları
+Yaş Grupları Bazında Yatırımcı Sayıları
+Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
+vaptalep@mkk.com.tr
+Uyruk Bazında Yatırımcı Sayıları
+ Tam Ekran 
+Your browser does not support iframes, but you can visit 
+AÇIK​LAMALAR:
+Pay senetleri verilerinin hesaplanmasında borsada işlem görebilir paylar (halka açık yasaksız intifalı ek tanımlar) kullanılmaktadır. 
+Fon kırılımı "Fon" ve "Borsa Yatırım Fonu" kıymet sınıflarını içermektedir.
+Yatırımcı ile eşleşmiş hesaplar kullanılmaktadır.
+Kimlik tipi kırılımında gerçek ve tüzel haricindekiler “Diğer” kırılımında yer almaktadır. (Fon, Yatırım Ortaklığı ve Diğer)
+Portföy değerinin hesaplanmasında yatırımcıların mülkiyet bakiyesi kullanılmaktadır.
+Verilerde Borsa İstanbul kapanış fiyatı kullanılmaktadır.
+Borsa Yatırım Fonları, Fon’un içinde yer almaktadır.
+Devlet İç Borçlanma Araçları:
+ Altına Dayalı Kira Sertifikası, Gelire Endeksli Bono, Dövizli Hazine İç Borçlanma Senedi, Hazine Kira Sertifikası, Hazine Bonosu, Devlet Tahvili, Altına Dayalı Tahvil, Dövizli Hazine Kira Sertifikası
+Özel Sektör Borçlanma Araçları: 
+Paya Dönüştürülebilir Tahvil, Sürdürülebilir Özel Sektör Tahvili, Sürdürülebilir Finansman Bonosu, Finansman Bonosu, Yapılandırılmış Borçlanma Araçları, Özel Sektör Finansman Bonosu, Özel Sektör Tahvili, Sürdürülebilir Sermaye Benzeri Borçlanma Aracı, Sermaye Benzeri Borçlanma Araçları, Yeşil Özel Sektör Tahvili
+Yapılandırılmış Ürünler:
+ Turbo Satım Varantı, Endeks Sertifikası, Turbo Alım Varantı, Darphane Serifikası-Altın, İskontolu Sertifika, Alım Hakkı Veren YK Varantı, Satım Hakkı Veren YK Varantı, Turbo Uzun Sertifika (alım), Turbo Kısa Sertifika (satım)
+Diğer Menkul Kıymetler:
+ Eser Sözleşmesine Dayalı Kira Sertifikası, Sürdürülebilir Yönetim Sözleşmesine Dayalı Kira Sertifikası, Yeşil Yönetim Sözleşmesine Dayalı Kira Sertifikası, Sahipliğe Dayalı Kira Sertifikası, Yönetim Sözleşmesine Dayalı Kira Sertifikası, Varlık Teminatlı Menkul Kıymet, Ortaklığa Dayalı Kira Sertifikası, Diğer Kira Sertifikaları, İpotek Teminatlı Menkul Kıymet, Alım Satıma Dayalı Kira Sertifikası, Gayrimenkul Sertifikaları, Varlığa Dayalı Menkul Kıymet 
+Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
+Get new CAPTCHA!
+Dipnot
+Site Haritası
+Gizlilik Politikası
+Telif Hakkı ve Çekince İhbarı
+Bilgi Notu
+İletişim
+C
+===== p_yerli-yabanci-pay-senedi-analizi.html 47590
+iframe: ['https://mobil.vap.org.tr/workspace/Yerliyabanci.html']
+settings keys: ['path', 'pluralDelimiter', 'suppressDeprecationErrors', 'ajaxPageState', 'ajaxTrustedUrl', 'lazy', 'cookies', 'webform', 'ajax', 'user']
+  ajaxTrustedUrl 120 {"form_action_p_pvdeGsVG5zNF_XLGPTvYSKCf43t8qZYSwcfZl2uzM": true, "/yerli-yabanci-pay-senedi-analizi?ajax_form=1": true}
+  lazy 581 {"lazysizes": {"lazyClass": "lazyload", "loadedClass": "lazyloaded", "loadingClass": "lazyloading", "preloadClass": "lazypreload", "errorClass": "lazyerror", "autosizesClass": "lazyautosizes", "srcAttr": "data-src", "srcsetAttr": "data-srcset", "sizesAttr": "data-sizes", "minSize": 40, "customMedia": [], "init": true, "expFactor": 1.5, "hFac": 0.8, "loadMode": 2, "loadHidden": true, "ricTimeout": 0, "throttleDelay": 125, "plugins": []}, "placeholderSrc": "/themes/custom/vap/images/lazy-load.png", "preferNative": false, "minified": true, "libraryPath": "/libraries/lazysizes"}
+  webform 673 {"xss": {"allowedTags": ["a", "abbr", "acronym", "address", "article", "aside", "b", "bdi", "bdo", "big", "blockquote", "br", "caption", "cite", "code", "col", "colgroup", "command", "dd", "del", "details", "dfn", "div", "dl", "dt", "em", "figcaption", "figure", "footer", "h1", "h2", "h3", "h4", "h5", "h6", "header", "hgroup", "hr", "i", "img", "ins", "kbd", "li", "mark", "menu", "meter", "nav", "ol", "output", "p", "pre", "progress", "q", "rp", "rt", "ruby", "s", "samp", "section", "small", "span", "strong", "sub", "summary", "sup", "table", "tbody", "td", "tfoot", "th", "thead", "time", "tr", "tt", "u", "ul", "var", "wbr", "label", "fieldset", "legend", "font"]}}
+  ajax 369 {"edit-actions-submit": {"callback": "::submitAjaxForm", "event": "click", "effect": "slide", "speed": 500, "progress": {"type": "fullscreen", "message": ""}, "disable-refocus": true, "url": "/yerli-yabanci-pay-senedi-analizi?ajax_form=1", "httpMethod": "POST", "dialogType": "ajax", "submit": {"_triggering_element_name": "op", "_triggering_element_value": "Gönder"}}}
+script inline veri: ["\nwindow.dataLayer = window.dataLayer || [];\nfunction gtag(){dataLayer.push(arguments);}\ngtag('js', new Date());\ngtag('config', 'G-SWLQQ1BKMM');\n", '{"path":{"baseUrl":"\\/","pathPrefix":"","currentPath":"node\\/5","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"tr"},"pluralDelimiter":"\\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJx1UFtywyAMvBCBI3lkEFguryJI4pw-mDjTTp1-IK1W0qwWDbnqBdQMjEKn9EXI6sgrF6lN_ERz3Tz']
+--- metin:
+
+Yerli Yabancı (Pay Senedi) Analizi | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerle
+
+Yerli Yabancı (Pay Senedi) Analizi | Veri Analiz Platformu
+ Ana içeriğe atla 
+Veriden Bilgiye, 
+ Bilgiden Stratejiye…
+TR
+EN
+Ana gezinti menüsü
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Yatırımcı İstatistikleri
+Uyruk Bazında Yatırımcı Sayıları
+Portföy Dilimi Bazında Yatırımcı Sayıları
+Pay Senedi Yabancı Yatırımcı Sayıları (İlk 10 Ülke)
+İllere Göre Yatırımcı Sayıları
+Yaş Grupları Bazında Yatırımcı Sayıları
+Kurumsal Yönetim Verileri
+Genel Kurul Bilgileri
+Yönetim Kurulu İstatistikleri
+BİST Şirketleri Kurumsal Yönetim Olgunluk Düzeyi
+Endeksler
+REKS - Risk Eğilim Endeksi
+MKK Kâr Endeksi
+MKK Ciro Endeksi
+MKK Temettü Ödeme Endeksi
+MKK Temettü Yayılım Endeksi
+Kurumsal Yönetim Olgunluk Endeksi
+FKB Ekonomik Görünüm Endeksi
+Finansal Oranlar
+Dönemsel Finansal Oranlar
+2016-2026 Ortalama Finansal Oranlar
+Akademik Çalışmalar
+2025
+2024
+2023
+2022
+2021
+2020
+2018
+2016
+2014
+Saklama Verileri
+BİST Endeksleri Bazında Portföy Değerleri
+Yerli Yabancı (Pay Senedi) Analizi
+Fiili Dolaşım Raporu
+Fon Türleri Bazında Değişim
+Akademik çalışmalar, ekonomi haberleri ve araştırma raporları için veri taleplerinizi iletebilirsiniz : 
+vaptalep@mkk.com.tr
+Yerli Yabancı (Pay Senedi) Analizi
+ Tam Ekran 
+Your browser does not support iframes, but you can visit 
+AÇIKLAMALAR:
+Uyruk bazında saklama verisi 10 iş günü gecikmeli yayınlanmaktadır.
+​​İlgili veriler sadece “Pay Senedi” kıymet sınıfını kapsamaktadır.
+Portföy değerinin hesaplanmasında yatırımcıların dağıtılmış saklama bakiyesi kullanılmaktadır.
+Portföy değeri hesaplamasında ilgili tarihteki günlük ağırlıklı ortalama fiyatlar dikkate alınmaktadır.
+Yeni verilere ve raporlara ilişkin düzenli bilgi almak için kayıt olabilirsiniz.
+Get new CAPTCHA!
+Dipnot
+Site Haritası
+Gizlilik Politikası
+Telif Hakkı ve Çekince İhbarı
+Bilgi Notu
+İletişim
+Copyright Merkezi Kayıt İstanbul © 2026 . Bütün hakları saklıdır.
+
