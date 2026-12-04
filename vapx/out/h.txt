@@ -1,0 +1,17 @@
+HTTP/1.1 200 OK
+Date: Fri, 04 Dec 2026 21:49:16 GMT
+Server: MKK Web Server 1.0
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: UNCACHEABLE (response policy)
+Content-language: tr
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Drupal-Cache: UNCACHEABLE (response policy)
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Content-Type: text/html; charset=UTF-8
+Set-Cookie: NSC_xxx.wbq.psh.us_mc=ffffffffc3a0da6845525d5f4f58455e445a4a42378b; Max-Age=300; Path=/; Version=1; Secure; HttpOnly
+Set-Cookie: MKK=AAI7nzUTaztlkwUAAAAAADt3BagVEO5sePNWO8olrhKCvmJb_HUhwpWBOGOcR8k3Ow==yzYTaw==E-D8uU5EaIuGpOLNvGLBAGakTrg=; Domain=.vap.org.tr; Path=/; Secure; HttpOnly
+Transfer-Encoding: chunked
+

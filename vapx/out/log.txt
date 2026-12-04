@@ -1,0 +1,82 @@
+kod: 0
+HTTP/1.1 200 OK
+Date: Fri, 04 Dec 2026 21:49:16 GMT
+Server: MKK Web Server 1.0
+Cache-Control: must-revalidate, no-cache, private
+X-Drupal-Dynamic-Cache: UNCACHEABLE (response policy)
+Content-language: tr
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Drupal-Cache: UNCACHEABLE (response policy)
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Content-Type: text/html; charset=UTF-8
+Set-Cookie: NSC_xxx.wbq.psh.us_mc=ffffffffc3a0da6845525d5f4f58455e445a4a42378b; Max-Age=300; Path=/; Version=1; Secure; HttpOnly
+Set-Cookie: MKK=AAI7nzUTaztlkwUAAAAAADt3BagVEO5sePNWO8olrhKCvmJb_HUhwpWBOGOcR8k3Ow==yzYTaw==E-D8uU5EaIuGpOLNvGLBAGakTrg=; Domain=.vap.org.tr; Path=/; Secure; HttpOnly
+Transfer-Encoding: chunked
+
+164972 index.html
+src="/modules/contrib/cookies/js/cookiesjsr.conf.js?v=10.6.23"
+src="/sites/default/files/js/js_TBL8uIA49gF5Ma8dXo8NNddNNtRAjyZ1DP5etIyIjy0.js?scope=footer&amp;delta=0&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
+src="/sites/default/files/js/js_TzUqQE1hxWW4ZI-A99XGB4_ueMwva-sRF4yjU43-Dvo.js?scope=header&amp;delta=0&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
+src="/sites/default/files/js/js_uAcTFru0-5qnnapHeKHyKZygzni5HnlPjrJYkvB6S4w.js?scope=footer&amp;delta=2&amp;language=tr&amp;theme=vap&amp;include=eJyFj0sSwjAMQy8UkiN1TCpat_lhJ0A5Pf3tGIaNpSdrYfucZ4Y6f-ikYn2fzIndQI4ShaWy1zUUOE4VskZ2ujfIYm9ZouFIAzpPpfqR3E6Xky6Cm0BHE-i9uG2YOM_dzBL5zV2hlJ1WqmoeVNyVFLvp29KkBZKdRlCPw5ZcWtmdBt7CJ67bDe5USxO9vkIERKRqe1TioFbpgb-lmoch_K5FqK6Pfu238QEgnISZ"
+src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"
+src="https://cdn.jsdelivr.net/gh/jfeltkamp/cookiesjsr@1/dist/cookiesjsr-preloader.min.js"
+https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js
+https://fonts.googleapis.com/css2?family=Open
+href="#"
+href="#main-content"
+href="/"
+href="/2014"
+href="/2016"
+href="/2016-2026-ortalama-finansal-oranlar"
+href="/2018"
+href="/2020"
+href="/2021"
+href="/2022"
+href="/2023"
+href="/2024"
+href="/2025"
+href="/bist-endeksleri-bazinda-portfoy-degerleri"
+href="/bist-sirketleri-kurumsal-yonetim-olgunluk-duzeyi"
+href="/donemsel-finansal-oranlar"
+href="/en"
+href="/fiili-dolasim-raporu"
+href="/fkb-ekonomik-gorunum-endeksi"
+href="/fon-turleri-bazinda-degisim"
+href="/genel-kurul-bilgileri"
+href="/illere-gore-yatirimci-sayilari"
+href="/image-captcha-refresh/webform_submission_contact_webform_node_21_add_form"
+href="/kurumsal-yonetim-olgunluk-endeksi"
+href="/mkk-ciro-endeksi"
+href="/mkk-kar-endeksi"
+href="/mkk-temettu-odeme-endeksi"
+href="/mkk-temettu-yayilim-endeksi"
+href="/pay-senedi-yabanci-yatirimci-sayilari-ilk-10-ulke"
+href="/portfoy-dilimi-bazinda-yatirimci-sayilari"
+href="/reks"
+href="/site-haritasi"
+href="/sites/default/files/2026-09/telif-hakki-ve-cekince-ihbari.pdf"
+href="/sites/default/files/2026-09/vap-internet-sitesi-gizlilik-politikasi.pdf"
+href="/sites/default/files/2026-09/vap_bilgi_notu_17_09_2026.pdf"
+href="/uyruk-bazinda-yatirimci-sayilari"
+href="/yas-gruplari-bazinda-yatirimci-sayilari"
+href="/yerli-yabanci-pay-senedi-analizi"
+href="/yonetim-kurulu-istatistikleri"
+href="https://eyatirimci.mkk.com.tr/"
+href="https://sosyal.teknofest.app/@merkezikayit"
+href="https://twitter.com/MerkeziKayitTur"
+href="https://www.instagram.com/merkezikayitistanbul/"
+href="https://www.linkedin.com/company/merkezi-kayit-kurulusu-a.s.-mkk-/"
+href="https://www.mkk.com.tr"
+href="https://www.mkk.com.tr/"
+href="https://www.mkk.com.tr/bize-ulasin"
+href="https://www.mkk.com.tr/haberler/2025-yili-12-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
+href="https://www.mkk.com.tr/haberler/2026-yili-3-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
+href="https://www.mkk.com.tr/haberler/2026-yili-6-aylik-mkk-endeksleri-ile-finansal-oranlar-yayimlandi"
+href="https://www.mkk.com.tr/haberler/kurumsal_yonetim_verileri_guncellendi"
+href="https://www.mkk.com.tr/haberler/mkk-temettu-endeksleri-2025-verileriyle-guncellendi"
+href="https://www.mkk.com.tr/haberler/mkknin-veri-analiz-platformu-vap-ingilizce-dil-secenegiyle-turkiye-sermaye-piyasalari-verilerini-dunyaya-aciyor"
+href="https://www.vap.org.tr/fiili-dolasim-raporu"
+href="https://www.youtube.com/@merkezikayit"
