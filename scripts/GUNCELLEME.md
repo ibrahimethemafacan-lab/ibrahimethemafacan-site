@@ -36,18 +36,8 @@ ana sayfa yarış kartı, `araclar/makro.html` Dünya sekmesi (DN_, US10, notlar
    Çıktıdaki ytd değerlerini sağduyuyla kontrol et (bir haftada %20'den fazla sıçrama varsa veri hatasıdır).
 4. OG görselini `img/og-getiriler.png` olarak Read ile aç, bak. Test, commit ("Verileri <tarih> kapanışına güncelle"), push.
 
-## 2. Fonlar sayfası — `scripts/fonlar_build.py` (cuma)
-Veri Fintables'tan; betiğin içindeki sabitleri elle güncelle, sonra `python3 scripts/fonlar_build.py`.
-- `M` listesi: aylık `("YYYY-MM", yatırım fonu büyüklüğü mlr TL, yatırımcı sayısı, emeklilik fonu büyüklüğü mlr TL)`; ay içindeyken son satır "ay içi" değeriyle güncellenir, yeni ayda satır eklenir.
-  Sorgu: `SELECT g.tarih_europe_istanbul t, f.fon_tipi, ROUND((SUM(g.fon_buyuklugu)/1e9)::numeric,1) b, SUM(g.yatirimci_sayisi) inv, ROUND((SUM(g.gunluk_nakit_giris_cikisi)/1e9)::numeric,2) fl FROM gunluk_fon_degerleri g JOIN fonlar f ON f.fon_kodu=g.fon_kodu WHERE g.tarih_europe_istanbul IN ('<günler>') AND f.fon_tipi IN ('mutual','pension') GROUP BY 1,2 ORDER BY 1,2`
-- Aylık net akım dizileri (yatırım `-1423.8,-288.0,...` ve emeklilik `16.2,3.9,...` ile biten): ay içi toplam = günlük `fl` toplamı (mlr TL).
-- `SEM` tablosu: şemsiye türüne göre (ad, adet, büyüklük mlr, yatırımcı, 2025 sonu büyüklük, yılbaşından akım). Sorgu:
-  `WITH a AS (SELECT COALESCE(f.semsiye_fon,'-') s, COUNT(*) n, ROUND((SUM(g.fon_buyuklugu)/1e9)::numeric,1) b, SUM(g.yatirimci_sayisi) inv FROM gunluk_fon_degerleri g JOIN fonlar f ON f.fon_kodu=g.fon_kodu WHERE g.tarih_europe_istanbul='<tarih>' AND f.fon_tipi='mutual' GROUP BY 1), y AS (SELECT COALESCE(f.semsiye_fon,'-') s, ROUND((SUM(g.gunluk_nakit_giris_cikisi)/1e9)::numeric,1) fy FROM gunluk_fon_degerleri g JOIN fonlar f ON f.fon_kodu=g.fon_kodu WHERE g.tarih_europe_istanbul>='2026-01-01' AND g.tarih_europe_istanbul<='<tarih>' AND f.fon_tipi='mutual' GROUP BY 1) SELECT a.s,a.n,a.b,a.inv,y.fy FROM a LEFT JOIN y ON y.s=a.s ORDER BY a.b DESC`
-  2025 sonu sütunu sabittir (Serbest 5047.6, Para piyasası 1466.5, Katılım 331.4, Borçlanma 174.1, Kıymetli madenler 180.6, Hisse 169.3, Fon sepeti 111.0, Değişken 84.6, Karma 4.6, Diğer 1.3).
-- Betikteki "<gün> <Ay> 2026" tarih metinlerini ve "Kasım 2026 için ... değeri ve 1–N Kasım akımları" notunu güncelle.
-- BES/OKS kartları `scripts/data/egm_ozet.json`'dan üretilir (EGM BES Özet ve OKS Özet ekranları; EGM'ye buradan erişim yok). Kullanıcı ekran görüntüsü gönderdiğinde bes/oks dizilerine yeni tarihli bir kayıt ekle (alanlar dosyada), betiği çalıştır; kartlar, haftalık fark satırı ve tarih metinleri kendiliğinden güncellenir.
-  (Göndermediyse dokunma, özet mesajında "BES verisi <tarih>te kaldı, EGM görüntüsü gönderirsen işlerim" de.)
-- Sosyal paylaşım görseli: `scripts/og/fonlar.html` içindeki değerleri güncelleyip `cd scripts/og && node render.js "$PWD" fonlar && cp og-fonlar.png ../../img/`.
+## 2. Fonlar — artık otomatik
+Ayrı Fonlar sayfası kaldırıldı (araclar/fonlar.html yalnızca yönlendirme). Fon verisi Makro sayfasının "Fonlar" sekmesinde; `scripts/vap_yatirimci.py` MKK VAP'tan çeker, `.github/workflows/vap-yatirimci.yml` her gün çalıştırır. Elle yapılacak bir şey yok.
 
 ## 3. Mevduat faizi (getiriler "TL mevduat" satırı)
 Yöntem (sayfanın dipnotu): 3 aya kadar vadeli TL mevduat her vade sonunda yenilenir; faiz, vade başındaki haftanın TCMB ağırlıklı

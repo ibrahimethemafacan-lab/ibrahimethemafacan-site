@@ -13,7 +13,8 @@ OUT = os.path.join(ROOT, 'veriler', 'vap-yatirimci.json')
 UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 B = 'https://mobil.vap.org.tr/MicroStrategyLibrary/api'
 PRJ = '0DDECAD844A1A9163420D5A4A08847F1'
-DOS = '6828FCA44A59C19B812F5A9D39C5556B'
+DOS = '6828FCA44A59C19B812F5A9D39C5556B'      # Uyruk Bazında Yatırımcı Sayıları
+DOSF = '858A455540835F6D2FA8A48B4B836FB6'     # Fon Türleri Bazında Değişim
 KAT = {'pay': 'PAY SENEDİ', 'fon': 'FON', 'dibs': 'DEVLET İÇ BORÇLANMA SENEDİ', 'osba': 'ÖZEL SEKTÖR BORÇLANMA ARACI',
        'yap': 'YAPILANDIRILMIŞ ÜRÜNLER', 'kripto': 'KRİPTO VARLIK'}
 
@@ -68,6 +69,27 @@ def pano():
     for k in ('ay', 'uyruk', 'kimlik'):
         if k not in res:
             raise SystemExit('VAP panosunda bulunamadı: ' + k)
+    # fon türleri: her ay ve tür için dönem sonu fon tutarı (milyar TL) ve fon sayısı
+    _, d = call('GET', '/v2/dossiers/%s/definition' % DOSF, h=A)
+    _, ins = call('POST', '/dossiers/%s/instances' % DOSF, {}, h=A)
+    ch = d['chapters'][0]
+    for v in ch['pages'][0]['visualizations']:
+        _, r = call('GET', '/v2/dossiers/%s/instances/%s/chapters/%s/visualizations/%s?limit=2000' % (DOSF, ins['mid'], ch['key'], v['key']), h=A)
+        g = r['definition']['grid']
+        if g.get('crossTab') or len(g.get('rows', [])) != 2:
+            continue
+        aylar = [e['formValues'][0] for e in g['rows'][0]['elements']]
+        turler = [e['formValues'][0] for e in g['rows'][1]['elements']]
+        met = [e['name'] for e in g['columns'][0]['elements']]
+        it, isay = met.index('Dönem Sonu Fon Tutarı (TL)'), met.index('Dönem Sonu Fon Sayısı')
+        sira = sorted(set(aylar))
+        T = {t: {'t': [0] * len(sira), 'n': [0] * len(sira)} for t in turler}
+        for (ia, itur), x in zip(r['data']['headers']['rows'], r['data']['metricValues']['raw']):
+            k = sira.index(aylar[ia])
+            T[turler[itur]]['t'][k] = round(x[it] / 1e9, 1); T[turler[itur]]['n'][k] = int(x[isay])
+        res['fon'] = {'ay': sira, 'tur': [{'ad': t, 't': T[t]['t'], 'n': T[t]['n']} for t in turler if max(T[t]['t']) > 0]}
+    if 'fon' not in res:
+        raise SystemExit('VAP fon panosunda tablo bulunamadı')
     return res
 
 
@@ -80,7 +102,7 @@ def main():
     eski = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
     gun = [x for x in eski.get('gun', []) if x['d'] != g['d']] + [g]
     gun.sort(key=lambda x: x['d'])
-    J = dict(pano() if '--html' not in sys.argv else {k: eski.get(k) for k in ('ay', 'uyruk', 'kimlik')})
+    J = dict(pano() if '--html' not in sys.argv else {k: eski.get(k) for k in ('ay', 'uyruk', 'kimlik', 'fon')})
     J['gun'] = gun[-800:]
     ayni = {k: v for k, v in eski.items() if k != 'guncel'} == J
     if ayni:
