@@ -31,6 +31,10 @@ for name,did in (('Yatirimci','6828FCA44A59C19B812F5A9D39C5556B'),):
                 rows=[[ (a.get('name'),len(a.get('elements',[]))) for a in g.get('rows',[])]]; cols=[(a.get('name'),[m.get('name') for m in a.get('elements',[])][:8]) for a in g.get('columns',[])]
                 print('        rows',rows,'cols',cols,'paging',data.get('paging'))
                 out[f"{pg.get('name')}|{v.get('name')}|{v['key']}"]=r
-json.dump(out,open('yatirimci_raw.json','w'),ensure_ascii=False)
+for k,r in out.items():
+    g=r['definition']['grid']; mv=r['data'].get('metricValues',{}).get('raw'); print('#####',k)
+    print('ROWS',[[e.get('formValues') for e in a.get('elements',[])] for a in g.get('rows',[])])
+    print('COLS',[[e.get('formValues') or e.get('name') for e in a.get('elements',[])] for a in g.get('columns',[])])
+    print('CT',g.get('crossTab'),'HDR',r['data'].get('headers')); print('RAW',mv)
 P
-ls -la yatirimci_raw.json
+
