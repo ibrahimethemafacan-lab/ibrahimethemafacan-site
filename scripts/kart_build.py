@@ -59,8 +59,8 @@ def reel4(k):
     return [round(sum(rl[i - 3:i + 1]) / 4, 1) for i in range(3, len(rl))]
 KK = {"d": tr(dates[-1]), "yil": yil, "fiyat": f"{AYN} {y}",
       "seri": {"d": [d.isoformat() for d in dates[3:]], "t": reel4(1), "c": reel4('c')},
-      "p": {"yy": donem(4, 52, "son dört hafta, geçen yılın aynı dönemine göre", "Son 4 hafta", "Geçen yıl aynı dönem", enf, f"Yıllık enflasyon, {AYN} {y}"),
-            "y": donem(ny, 52, f"{yil} yılı, geçen yılın aynı dönemine göre", f"{yil}", "Geçen yıl aynı dönem", enf_ort,
+      "p": {"yy": donem(4, 52, "son dört hafta, geçen yılın aynı dört haftasına göre", "Son 4 hafta", "Geçen yıl aynı dönem", enf, f"Yıllık enflasyon, {AYN} {y}"),
+            "y": donem(ny, 52, f"{yil} başından bugüne, geçen yılın aynı dönemine göre", f"{yil}", "Geçen yıl aynı dönem", enf_ort,
                        f"Ortalama yıllık enflasyon, {AY[int(ay_yil[0][5:]) - 1]}–{AY[int(ay_yil[-1][5:]) - 1]} {yil}")}}
 
 # --- KA: aylık reel yıllık değişim, son 12 tam ay
