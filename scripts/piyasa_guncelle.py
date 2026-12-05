@@ -33,7 +33,7 @@ OGD = os.path.join(ROOT, 'scripts', 'og')
 FXK = {'EUR': 'EURUSD', 'GBP': 'GBPUSD', 'JPY': 'USDJPY', 'KRW': 'USDKRW', 'CNY': 'USDCNY', 'TRY': 'USDTRY'}
 KOD = {'S&P 500|ABD': 'SPX500', 'Dow Jones|ABD': 'DJIC', 'Nasdaq-100|ABD': 'NDX', 'DAX|Almanya': 'DAX', 'FTSE 100|İngiltere': 'UKX',
        'CAC 40|Fransa': 'PX1', 'Nikkei 225|Japonya': 'NIKX', 'KOSPI|Güney Kore': 'KOSPI', 'Şanghay|Çin': 'SHCOMP', 'BIST 100|Türkiye': 'XU100',
-       'Altın|ons': 'XAUUSD', 'Gümüş|ons': 'XAGUSD', 'Brent petrol|varil': 'BRENT', 'Dolar endeksi|DXY': 'DXY'}
+       'Altın|ons': 'XAUUSD', 'Gümüş|ons': 'XAGUSD', 'Brent petrol|varil': 'BRENT', 'Dolar endeksi|DXY': 'DXY', 'Bitcoin|BTC': 'BTC', 'Ethereum|ETH': 'ETH'}
 AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık']
 EK_A = {'Ocak': 'a', 'Şubat': 'a', 'Mart': 'a', 'Nisan': 'a', 'Mayıs': 'a', 'Haziran': 'a', 'Temmuz': 'a', 'Ağustos': 'a', 'Eylül': 'e', 'Ekim': 'e', 'Kasım': 'a', 'Aralık': 'a'}
 
@@ -150,7 +150,7 @@ def main():
     fxk = FXK; kod = KOD
     _ = {'S&P 500|ABD': 'SPX500', 'Dow Jones|ABD': 'DJIC', 'Nasdaq-100|ABD': 'NDX', 'DAX|Almanya': 'DAX', 'FTSE 100|İngiltere': 'UKX',
            'CAC 40|Fransa': 'PX1', 'Nikkei 225|Japonya': 'NIKX', 'KOSPI|Güney Kore': 'KOSPI', 'Şanghay|Çin': 'SHCOMP', 'BIST 100|Türkiye': 'XU100',
-           'Altın|ons': 'XAUUSD', 'Gümüş|ons': 'XAGUSD', 'Brent petrol|varil': 'BRENT', 'Dolar endeksi|DXY': 'DXY'}
+           'Altın|ons': 'XAUUSD', 'Gümüş|ons': 'XAGUSD', 'Brent petrol|varil': 'BRENT', 'Dolar endeksi|DXY': 'DXY', 'Bitcoin|BTC': 'BTC', 'Ethereum|ETH': 'ETH'}
     def usd(v, c, i):
         if not c: return v
         f = W['fx'][c]; r = K[fxk[c]] if i == 2 else f[i]

@@ -22,6 +22,7 @@ Depo: `ibrahimethemafacan-lab/ibrahimethemafacan-site`, dal `main`, yerel kopya 
 ## 1. Haftalık piyasa güncellemesi (cuma akşamı) — `scripts/piyasa_guncelle.py`
 Günceller: `araclar/getiriler.html` (2026 satırları, dipnotlar, tarihler, OG sürümü), `img/og-getiriler.png`,
 ana sayfa yarış kartı, `araclar/makro.html` Dünya sekmesi (DN_, US10, notlar). Ay değişimini kendisi yapar.
+Dünya sekmesinde Bitcoin ve Ethereum da var: kapanis.json içinde `BTC` ve `ETH` (dolar; Matriks `BTC_USDT_BIN`, `ETH_USDT_BIN`) zorunlu.
 1. Kapanışları çek (Matriks `historicalData`, interval daily, rawBars true, o günün tarihi):
    GLDGR, XAGTRY, USDTRY, XU100, XU030, NDX, SPX500, DJIC, DAX, UKX, PX1, NIKX, KOSPI, SHCOMP, XAUUSD, XAGUSD, BRENT, DXY,
    USTBOND10Y, EURUSD, GBPUSD, USDJPY, USDKRW, USDCNY (USDCNY günlük bazen boş → son dolu günü al).
