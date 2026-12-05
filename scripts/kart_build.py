@@ -3,7 +3,7 @@
 
 Girdi: scripts/data/kart_haftalik.json (EVDS bie_kkhartut, cuma tarihli haftalık, bin TL; dates + KT1..KT51)
        scripts/data/tufe.json (TP.TUKFIY2025.GENEL, "YYYY-AA": endeks)
-Çıktı: araclar/makro.html içindeki `var KK=...;` (son 4 hafta, nominal yıllık değişim) ve
+Çıktı: araclar/makro.html içindeki `var KK=...;` (son 4 hafta, son 13 hafta ve yıl başından beri; nominal yıllık değişim) ve
        `var KA=...;` (son 12 tam ay, aylık reel yıllık değişim) satırları.
 Aylık tahmin: haftalık tutar o haftanın yedi gününe eşit dağıtılır, takvim ayına göre toplanır.
 """
@@ -21,19 +21,33 @@ dates = [D.date.fromisoformat(d) for d in H['dates']]
 tr = lambda d: f"{d.day} {AY[d.month - 1]} {d.year}"
 tr2 = lambda a, b: (f"{a.day} {AY[a.month - 1]}" + (f" {a.year}" if a.year != b.year else "") + f"–{tr(b)}")
 
-# --- KK: son 4 hafta / 52 hafta önceki 4 hafta
-def son4(k):
-    v = H['KT%d' % k]
-    return sum(v[-4:]) / 1e6, sum(v[-56:-52]) / 1e6
+# --- KK: üç dönem (son 4 hafta, son 13 hafta, yıl başından beri); her biri 52 hafta önceki aynı haftalarla karşılaştırılır
 assert (dates[-1] - dates[-53]).days == 364
-rows = [[N[k], round(son4(k)[0], 2), round(son4(k)[1], 2), ""] for k in N]
-rows.append(["Toplam", round(son4(1)[0], 2), round(son4(1)[1], 2), "t"])
-rows.append(["İnternetten alışveriş", round(son4(50)[0], 2), round(son4(50)[1], 2), "i"])
+def top(k, n):   # son n hafta ve 52 hafta önceki n hafta, milyar TL
+    v = H['KT%d' % k]
+    return sum(v[-n:]) / 1e6, sum(v[-n - 52:-52]) / 1e6
+def son4(k): return top(k, 4)
+def satirlar(n):
+    r = [[N[k], round(top(k, n)[0], 2), round(top(k, n)[1], 2), ""] for k in N]
+    r.append(["Toplam", round(top(1, n)[0], 2), round(top(1, n)[1], 2), "t"])
+    r.append(["İnternetten alışveriş", round(top(50, n)[0], 2), round(top(50, n)[1], 2), "i"])
+    return r
 aylar = sorted(TU)
 son_ay = aylar[-1]; y, m = map(int, son_ay.split('-'))
-enf = (TU[son_ay] / TU[f"{y - 1}-{m:02d}"] - 1) * 100
-KK = {"d": tr(dates[-1]), "a": tr2(dates[-4] - D.timedelta(6), dates[-1]),
-      "o": tr2(dates[-56] - D.timedelta(6), dates[-53]), "enf": round(enf, 1), "enfAy": f"{AY[m - 1]} {y}", "r": rows}
+yy = lambda a: (TU[a] / TU[f"{int(a[:4]) - 1}{a[4:]}"] - 1) * 100
+enf = yy(son_ay)
+yil = dates[-1].year
+ny = sum(1 for d in dates if d.year == yil)                      # bu yıl içinde biten hafta sayısı
+ay_yil = [a for a in aylar if a.startswith(str(yil))]
+enf_ort = sum(yy(a) for a in ay_yil) / len(ay_yil)
+enf3 = sum(yy(a) for a in aylar[-3:]) / 3
+def donem(n, ad, tablo, enf_v, enf_et):
+    return {"ad": ad, "tb": tablo, "a": tr2(dates[-n] - D.timedelta(6), dates[-1]),
+            "o": tr2(dates[-n - 52] - D.timedelta(6), dates[-53]), "enf": round(enf_v, 1), "enfEt": enf_et, "r": satirlar(n)}
+KK = {"d": tr(dates[-1]), "yil": yil,
+      "p": {"a": donem(4, "son dört hafta", "Son 4 hafta", enf, f"Yıllık enflasyon, {AY[m - 1]} {y}"),
+            "u": donem(13, "son 13 hafta", "Son 13 hafta", enf3, f"Ortalama yıllık enflasyon, {AY[int(aylar[-3][5:]) - 1]}–{AY[m - 1]} {y}"),
+            "y": donem(ny, f"{yil} yılı", f"{yil}", enf_ort, f"Ortalama yıllık enflasyon, {AY[int(ay_yil[0][5:]) - 1]}–{AY[int(ay_yil[-1][5:]) - 1]} {yil}")}}
 
 # --- KA: aylık reel yıllık değişim, son 12 tam ay
 def aylik(k):
@@ -65,5 +79,5 @@ for nm, o in (('KK', KK), ('KA', KA)):
     s, n = re.subn(r'var %s=\{.*?\};\n' % nm, lambda _: 'var %s=%s;\n' % (nm, js(o)), s, count=1, flags=re.S)
     assert n == 1, nm + ' satırı bulunamadı'
 open(p, 'w', encoding='utf-8').write(s)
-print('KK', KK['d'], 'enf', KK['enf'], '| KA', hedef[0], '→', hedef[-1], 'toplam reel', KA['t'])
+print('KK', KK['d'], 'enf', KK['p']['a']['enf'], 'yıl', KK['p']['y']['a'], KK['p']['y']['enf'], '| KA', hedef[0], '→', hedef[-1], 'toplam reel', KA['t'])
 for r in KA['s']: print(f"  {r[0]:32s} pay {r[1]:5.1f}  {min(r[2]):6.1f} … {max(r[2]):6.1f}  son {r[2][-1]:6.1f}")
