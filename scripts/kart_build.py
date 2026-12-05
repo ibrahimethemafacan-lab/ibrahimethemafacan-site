@@ -21,33 +21,44 @@ dates = [D.date.fromisoformat(d) for d in H['dates']]
 tr = lambda d: f"{d.day} {AY[d.month - 1]} {d.year}"
 tr2 = lambda a, b: (f"{a.day} {AY[a.month - 1]}" + (f" {a.year}" if a.year != b.year else "") + f"–{tr(b)}")
 
-# --- KK: üç dönem (son 4 hafta, son 13 hafta, yıl başından beri); her biri 52 hafta önceki aynı haftalarla karşılaştırılır
+# --- KK: dört görünüm
+#   a: son 4 hafta / önceki 4 hafta (aylık değişim)      u: son 13 hafta / önceki 13 hafta (3 aylık değişim)
+#   yy: son 4 hafta / geçen yılın aynı 4 haftası (yıllık)  y: yıl başından beri / geçen yılın aynı haftaları
 assert (dates[-1] - dates[-53]).days == 364
-def top(k, n):   # son n hafta ve 52 hafta önceki n hafta, milyar TL
+def top(k, n, kay=52):   # son n hafta ve kay hafta önceki n hafta, milyar TL
     v = H['KT%d' % k]
-    return sum(v[-n:]) / 1e6, sum(v[-n - 52:-52]) / 1e6
+    return sum(v[-n:]) / 1e6, sum(v[-n - kay:len(v) - kay]) / 1e6
 def son4(k): return top(k, 4)
-def satirlar(n):
-    r = [[N[k], round(top(k, n)[0], 2), round(top(k, n)[1], 2), ""] for k in N]
-    r.append(["Toplam", round(top(1, n)[0], 2), round(top(1, n)[1], 2), "t"])
-    r.append(["İnternetten alışveriş", round(top(50, n)[0], 2), round(top(50, n)[1], 2), "i"])
+def satirlar(n, kay):
+    r = [[N[k], round(top(k, n, kay)[0], 2), round(top(k, n, kay)[1], 2), ""] for k in N]
+    r.append(["Toplam", round(top(1, n, kay)[0], 2), round(top(1, n, kay)[1], 2), "t"])
+    r.append(["İnternetten alışveriş", round(top(50, n, kay)[0], 2), round(top(50, n, kay)[1], 2), "i"])
     return r
 aylar = sorted(TU)
 son_ay = aylar[-1]; y, m = map(int, son_ay.split('-'))
 yy = lambda a: (TU[a] / TU[f"{int(a[:4]) - 1}{a[4:]}"] - 1) * 100
 enf = yy(son_ay)
+enf_ay = (TU[aylar[-1]] / TU[aylar[-2]] - 1) * 100
+enf_3ay = (TU[aylar[-1]] / TU[aylar[-4]] - 1) * 100
 yil = dates[-1].year
 ny = sum(1 for d in dates if d.year == yil)                      # bu yıl içinde biten hafta sayısı
 ay_yil = [a for a in aylar if a.startswith(str(yil))]
 enf_ort = sum(yy(a) for a in ay_yil) / len(ay_yil)
-enf3 = sum(yy(a) for a in aylar[-3:]) / 3
-def donem(n, ad, tablo, enf_v, enf_et):
-    return {"ad": ad, "tb": tablo, "a": tr2(dates[-n] - D.timedelta(6), dates[-1]),
-            "o": tr2(dates[-n - 52] - D.timedelta(6), dates[-53]), "enf": round(enf_v, 1), "enfEt": enf_et, "r": satirlar(n)}
+AYN = AY[m - 1]
+def donem(n, kay, bas, tablo, kars, enf_v, enf_et, acik):
+    i0 = len(dates) - n - kay
+    return {"bas": bas, "tb": tablo, "kb": kars, "a": tr2(dates[-n] - D.timedelta(6), dates[-1]),
+            "o": tr2(dates[i0] - D.timedelta(6), dates[i0 + n - 1]), "enf": round(enf_v, 1), "enfEt": enf_et, "acik": acik, "r": satirlar(n, kay)}
+MEVS = "Mevsim etkisinden arındırılmamıştır: bayram, kampanya dönemleri ve vergi ödeme ayları oranı oynatır."
 KK = {"d": tr(dates[-1]), "yil": yil,
-      "p": {"a": donem(4, "son dört hafta", "Son 4 hafta", enf, f"Yıllık enflasyon, {AY[m - 1]} {y}"),
-            "u": donem(13, "son 13 hafta", "Son 13 hafta", enf3, f"Ortalama yıllık enflasyon, {AY[int(aylar[-3][5:]) - 1]}–{AY[m - 1]} {y}"),
-            "y": donem(ny, f"{yil} yılı", f"{yil}", enf_ort, f"Ortalama yıllık enflasyon, {AY[int(ay_yil[0][5:]) - 1]}–{AY[int(ay_yil[-1][5:]) - 1]} {yil}")}}
+      "p": {"a": donem(4, 4, "Kart harcamalarının aylık değişimi: son dört hafta, önceki dört haftaya göre", "Son 4 hafta", "Önceki 4 hafta",
+                       enf_ay, f"Aylık enflasyon, {AYN} {y}", "Bir önceki dört haftaya göre değişimdir. " + MEVS),
+            "u": donem(13, 13, "Kart harcamalarının üç aylık değişimi: son 13 hafta, önceki 13 haftaya göre", "Son 13 hafta", "Önceki 13 hafta",
+                       enf_3ay, f"Üç aylık enflasyon, {AY[int(aylar[-3][5:]) - 1]}–{AYN} {y}", "Bir önceki 13 haftaya göre değişimdir. " + MEVS),
+            "yy": donem(4, 52, "Kart harcamalarının yıllık değişimi: son dört hafta, geçen yılın aynı dönemine göre", "Son 4 hafta", "Geçen yıl aynı dönem",
+                        enf, f"Yıllık enflasyon, {AYN} {y}", "Geçen yılın aynı dört haftasına göre değişimdir."),
+            "y": donem(ny, 52, f"Kart harcamalarının yıllık değişimi: {yil} yılı, geçen yılın aynı dönemine göre", f"{yil}", "Geçen yıl aynı dönem",
+                       enf_ort, f"Ortalama yıllık enflasyon, {AY[int(ay_yil[0][5:]) - 1]}–{AY[int(ay_yil[-1][5:]) - 1]} {yil}", "Yıl başından bugüne, geçen yılın aynı haftalarına göre değişimdir.")}}
 
 # --- KA: aylık reel yıllık değişim, son 12 tam ay
 def aylik(k):
@@ -79,5 +90,5 @@ for nm, o in (('KK', KK), ('KA', KA)):
     s, n = re.subn(r'var %s=\{.*?\};\n' % nm, lambda _: 'var %s=%s;\n' % (nm, js(o)), s, count=1, flags=re.S)
     assert n == 1, nm + ' satırı bulunamadı'
 open(p, 'w', encoding='utf-8').write(s)
-print('KK', KK['d'], 'enf', KK['p']['a']['enf'], 'yıl', KK['p']['y']['a'], KK['p']['y']['enf'], '| KA', hedef[0], '→', hedef[-1], 'toplam reel', KA['t'])
+print('KK', KK['d'], 'aylık enf', KK['p']['a']['enf'], '3 aylık enf', KK['p']['u']['enf'], 'yıllık enf', KK['p']['yy']['enf'], '| KA', hedef[0], '→', hedef[-1], 'toplam reel', KA['t'])
 for r in KA['s']: print(f"  {r[0]:32s} pay {r[1]:5.1f}  {min(r[2]):6.1f} … {max(r[2]):6.1f}  son {r[2][-1]:6.1f}")
