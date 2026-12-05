@@ -161,8 +161,8 @@ var ay=aylar[aylar.length-1];
 function esc(t){{return String(t).replace(/[&<>"]/g,function(c){{return {{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}}[c];}});}}
 function trT(d){{var p=d.split('-');return (+p[2])+' '+AY[+p[1]-1]+' '+p[0];}}
 function li(x){{
-  if(x.tur==='kisa')return '<li class="brief"><div class="meta">'+IC+trT(x.tarih)+' · '+esc(x.etiket)+' · Kısa haber</div><p class="note-text">'+x.metin+'</p>'+(x.ek||'')+'</li>';
-  return '<li class="post"><div class="meta">'+trT(x.tarih)+' · '+esc(x.etiket)+'</div><a href="'+x.url+'">'+x.baslik+'</a><p class="note-summary">'+x.ozet+'</p><a class="more" href="'+x.url+'" aria-hidden="true" tabindex="-1">Yazıyı oku →</a></li>';
+  if(x.tur==='kisa')return '<li class="brief"><div class="meta">'+IC+esc(x.etiket)+' · Kısa haber</div><p class="note-text">'+x.metin+'</p>'+(x.ek||'')+'</li>';
+  return '<li class="post"><div class="meta">'+esc(x.etiket)+'</div><a href="'+x.url+'">'+x.baslik+'</a><p class="note-summary">'+x.ozet+'</p><a class="more" href="'+x.url+'" aria-hidden="true" tabindex="-1">Yazıyı oku →</a></li>';
 }}
 function liste(){{
   var L=A.filter(function(x){{return (!tur||x.tur===tur)&&(!gun||x.tarih===gun);}}),h='',son='';
