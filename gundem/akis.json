@@ -1,5 +1,18 @@
 [
   {
+    "tarih": "2026-12-03",
+    "tur": "kisa",
+    "etiket": "Makro",
+    "metin": "Kasım ayı TÜFE beklentiye paralel olarak %1,11 arttı. Yıllık artış ise böylece %30,08 oldu.",
+    "ek": "<figure class=\"brief-ek brief-fig\"><a href=\"/araclar/makro.html#enflasyon\"><img src=\"/gundem/img/tufe-kasim-2026.jpg\" width=\"1440\" height=\"742\" loading=\"lazy\" alt=\"Gerçekleşen yıllık enflasyon (TÜFE) grafiği, Kasım 2024 – Kasım 2026\"></a></figure>"
+  },
+  {
+    "tarih": "2026-12-03",
+    "tur": "kisa",
+    "etiket": "Teknoloji",
+    "metin": "8 teknoloji devi, kuantuma dayanıklı yeni şifreleme yöntemlerine (kriptografi) en kısa sürede geçilmesi çağrısı yaptı.<br>*Gelecekte yeterince güçlü kuantum bilgisayarların, bugün bankacılıktan mesajlaşmaya kadar her şeyi koruyan şifrelerin bir kısmını kırabileceği belirtiliyor."
+  },
+  {
     "tarih": "2026-12-02",
     "tur": "kisa",
     "etiket": "Mevzuat",
