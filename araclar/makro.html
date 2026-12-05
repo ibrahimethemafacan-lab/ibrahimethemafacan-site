@@ -641,7 +641,7 @@
         var q=plot('yt-deg',D,nice(Math.min.apply(null,D.concat([0])),Math.max.apply(null,D.concat([0])),5),{off:1,zero:true,label:'Pay senedi yatırımcı sayısında aylık değişim',fy:function(v){return String(v).replace('-','−');}});
         var bw=Math.max(6,q.bw*.62);
         D.forEach(function(v,i){var y0=q.Y(Math.max(v,0)),y1=q.Y(Math.min(v,0));q.svg.appendChild(el('rect',{x:q.X(i)-bw/2,y:y0,width:bw,height:Math.max(1,y1-y0),fill:v<0?SARI:MAVI,rx:3}));
-          if(!q.mob||Math.abs(v)>=100)q.svg.appendChild(el('text',{x:q.X(i),y:v<0?y1+13:y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'},f(v,0,1)));});
+          q.svg.appendChild(el('text',{x:q.X(i),y:v<0?y1+(q.mob?11:13):y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'+(q.mob?';font-size:9.5px;letter-spacing:-.02em':'')},f(v,0,!q.mob)));});
       }
       window.YTdraw=draw;
       fetch('/veriler/vap-yatirimci.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
@@ -711,7 +711,7 @@
         var B=A.slice(-13),M=B.map(function(r){return r.m;});
         p=plot('en-ay',B,nice(Math.min(0,Math.min.apply(null,M)),Math.max.apply(null,M)+.3,4),{label:'Aylık tüketici enflasyonu',tip:function(r){return row(C.rs,'Aylık',p1(r.m))+row(C.y,'Yıllık',p1(r.y));}});
         var bw=Math.max(6,p.bw*.62);B.forEach(function(r,i){var ya=p.Y(Math.max(r.m,0)),yb=p.Y(Math.min(r.m,0));p.svg.appendChild(el('rect',{x:p.X(i)-bw/2,y:ya,width:bw,height:Math.max(1,yb-ya),fill:i===B.length-1?C.y:C.rs,rx:3}));
-          if(!p.mob||i%2===(B.length-1)%2)p.svg.appendChild(el('text',{x:p.X(i),y:ya-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'},f(r.m,1)));});
+          p.svg.appendChild(el('text',{x:p.X(i),y:ya-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'+(p.mob?';font-size:9.5px;letter-spacing:-.02em':'')},f(r.m,1)));});
         p.svg.appendChild(p.ov);
         /* 3) beklentiler */
         var all=[];A.forEach(function(r){['y','hh','rs','pk'].forEach(function(k){if(r[k]!=null)all.push(r[k]);});});
