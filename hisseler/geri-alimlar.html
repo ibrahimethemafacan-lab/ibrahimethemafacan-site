@@ -98,7 +98,7 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
 .ga-tabs button{justify-content:center;text-align:center;line-height:1.25}
 .ga-dbas{font-family:var(--sans);font-size:.78rem;font-weight:700;margin:.7rem 0 .15rem}
 .ga-t .alt.sat{color:var(--down)}
-@media (max-width:640px){.ga-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:640px){.ga-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.ga-t tr.det td{padding-left:.35rem;padding-right:.35rem}.ga-d{font-size:.76rem}.ga-d th{font-size:.7rem}.ga-d th,.ga-d td{padding-right:.3rem}.ga-d th:last-child,.ga-d td:last-child{padding-right:0}}
   </style>
 <!-- seo:start -->
   <link rel="canonical" href="https://ibrahimethemafacan.com/hisseler/geri-alimlar.html">
@@ -267,7 +267,7 @@ function ciz(){
     if(acik){
       var oz='Sermayeye oran: şirket geri alımı '+(e.gr?oran(e.gr):'yok')+', ortak ve yönetici alımı '+(e.or?oran(e.or):'yok')+(e.gr&&e.or?', toplam '+oran(e.g):'')+'.'
         +(e.sr?' Elden çıkarılan '+oran(e.sr)+(e.kz!=null?', şirketin beyan ettiği '+(e.kz<0?'kayıp '+tl(-e.kz):'kazanç '+tl(e.kz))+' TL':'')+'.':'');
-      var d='<p class="ga-doz">'+oz+'</p>';
+      var d='<p class="ga-doz">'+oz+'</p><p class="ga-doz">"Toplam tutar" o güne kadarki alımların birikimli tutarıdır; şirketin elden çıkardığı paylar düşülür.</p>';
       if(e.rb){
         var k=e.rb.x.filter(function(z){return z[0]>=W0[w].slice(0,z[0].length)}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:0}})
           .concat(e.rb.e.filter(function(z){return z[0]>=W0[w]}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:1}}));
@@ -281,8 +281,9 @@ function ciz(){
       if(e.rt&&e.or){
         var kk=e.rt.x.filter(function(z){return z[0]>=W0[w]});
         (function(){var c=0;kk.slice().reverse().forEach(function(z){c+=z[2]*z[3];z.c=c})})();
-        d+='<p class="ga-dbas">Ortak ve yönetici alımları</p><table class="ga-d"><tr><th>Tarih</th><th>Alan</th><th class="r">Adet</th><th class="r gz">Ort. fiyat</th><th class="r">Tutar (TL)</th><th class="r gz">Toplam tutar</th></tr>'
-          +kk.map(function(z){return '<tr><td style="white-space:nowrap">'+tarih(z[0],true)+'</td><td>'+esc(ad(z[1]))+'</td><td class="r">'+Math.round(z[2]).toLocaleString('tr-TR')+'</td><td class="r gz">'+fiyat(z[3])+'</td><td class="r">'+tl(z[2]*z[3])+'</td><td class="r gz"><b>'+tl(z.c)+'</b></td></tr>'}).join('')+'</table>';
+        var tek={};kk.forEach(function(z){tek[z[1]]=1});var cok=Object.keys(tek).length>1;
+        d+='<p class="ga-dbas">Ortak ve yönetici alımları'+(cok?'':': '+esc(ad(kk[0][1])))+'</p><table class="ga-d"><tr><th>Tarih</th>'+(cok?'<th>Alan</th>':'')+'<th class="r'+(cok?' gz':'')+'">Adet</th><th class="r gz">Ort. fiyat</th><th class="r">Tutar (TL)</th><th class="r">Toplam tutar</th></tr>'
+          +kk.map(function(z){return '<tr><td style="white-space:nowrap">'+tarih(z[0],true)+'</td>'+(cok?'<td>'+esc(ad(z[1]))+'</td>':'')+'<td class="r'+(cok?' gz':'')+'">'+Math.round(z[2]).toLocaleString('tr-TR')+'</td><td class="r gz">'+fiyat(z[3])+'</td><td class="r">'+tl(z[2]*z[3])+'</td><td class="r"><b>'+tl(z.c)+'</b></td></tr>'}).join('')+'</table>';
       }
       h+='<tr class="det"><td colspan="'+kol+'">'+d+'</td></tr>';
     }
