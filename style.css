@@ -739,3 +739,6 @@ main .tools .tool .meta, main .tools .tool h3 .wt, .desk-h, .desk-sub a, .desk-t
 .bubble { text-wrap: balance; }
 @media (min-width: 821px) { .bubbles { flex-basis: 19.5rem !important; } }
 main .tools .tool h3, .prose h2 { text-wrap: balance; }
+
+/* Dar ekranda menü tek satır: ikonlar gizlenir */
+@media (max-width: 480px) { .nav { gap: .35rem 1rem; } .nav a::before { display: none !important; } }
