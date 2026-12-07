@@ -17,7 +17,7 @@ KISI_ID, SITE_ID = SITE + "/#person", SITE + "/#website"
 KISI = {"@type": "Person", "@id": KISI_ID, "name": AD, "url": SITE + "/hakkinda.html", "jobTitle": "Portföy Yöneticisi",
         "sameAs": ["https://www.linkedin.com/in/ibrahim-ethem-afacan-563142a1/", "https://x.com/ibrahim___ethem", "https://www.instagram.com/ibrahimethemafacan"]}
 WEBSITE = {"@type": "WebSite", "@id": SITE_ID, "url": SITE + "/", "name": AD, "inLanguage": "tr", "publisher": {"@id": KISI_ID}}
-BOLUM = {"araclar": ("Araçlar", "/araclar/"), "calisma-masasi": ("Çalışma Masası", "/calisma-masasi/"), "gundem": ("Gündem", "/gundem/"), "veriler": ("Veriler", "/veriler/")}
+BOLUM = {"araclar": ("Veriler", "/veriler/"), "hisseler": ("Hisseler", "/hisseler/"), "calisma-masasi": ("Çalışma Masası", "/calisma-masasi/"), "gundem": ("Gündem", "/gundem/"), "veriler": ("Veriler", "/veriler/")}
 GRUP = {"grp-spl": ("SPL lisanslama sınavlarına hazırlık için ücretsiz çalışma seti.", "SPL lisanslama sınavları"),
         "grp-masak": ("MASAK uyum görevlisi sınavına hazırlık için ücretsiz çalışma seti.", "MASAK uyum görevlisi sınavı"),
         "grp-cfa": ("CFA Level I sınavına hazırlık için ücretsiz çalışma seti.", "CFA Level I")}
