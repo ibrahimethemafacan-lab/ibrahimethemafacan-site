@@ -88,6 +88,7 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
 .ga-t .kod a{color:inherit;text-decoration-color:var(--rule)}
 .ga-sira [hidden]{display:none}
 .ga-doz{font-size:.82rem;color:var(--muted);margin:.2rem 0 .5rem;max-width:44rem}
+.ga-doz .ozs{display:block;margin-bottom:.3rem}.ga-doz .ozs b{color:var(--ink)}
 .ga-sira{display:flex;align-items:center;gap:.4rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
 .ga-daha{font:inherit;font-family:var(--sans);font-size:.88rem;font-weight:600;border:1px solid var(--rule);border-radius:8px;background:var(--panel);color:var(--ink);padding:.5rem 1rem;cursor:pointer;margin:.4rem 0 1rem}
 .ga-daha:hover{border-color:var(--ink)}
@@ -271,13 +272,14 @@ function ciz(){
       +hucre(e.gr,1)+hucre(e.or,2)+hucre(e.g,3)
       +'<td class="r gz">'+tl(tut)+'</td><td class="r gz">'+fiyat(mal)+'</td><td class="r gz">'+tarih(son,true)+'</td><td class="r gz">'+yz(e.sr,'ga-eksi')+'</td></tr>';
     if(acik){
-      var oz='Sermayeye oran: şirket geri alımı '+(e.gr?oran(e.gr):'yok')+', ortak ve yönetici alımı '+(e.or?oran(e.or):'yok')+(e.gr&&e.or?', toplam '+oran(e.g):'')+'.'
-        +(e.sr?' Elden çıkarılan '+oran(e.sr)+(e.kz!=null?', şirketin beyan ettiği '+(e.kz<0?'kayıp '+tl(-e.kz):'kazanç '+tl(e.kz))+' TL':'')+'.':'');
-      var mz=[];if(e.ga)mz.push('şirket geri alımı '+fiyat(e.ga)+' TL');if(e.oa)mz.push('ortak ve yönetici alımı '+fiyat(e.oa)+' TL');
-      if(mz.length)oz+=' Ortalama maliyet: '+mz.join(', ')+'.';
-      if(e.sa)oz+=' Elden çıkarılan payların ortalama satış fiyatı '+fiyat(e.sa)+' TL.';
+      var adet=function(n){return Math.round(n).toLocaleString('tr-TR')},sat=[];
+      if(e.gr)sat.push('<b>Şirket geri alımı:</b> '+adet(e.gq)+' pay, '+tl(e.gv)+' TL, sermayenin '+oran(e.gr)+'\'i'+(e.ga?', ortalama '+fiyat(e.ga)+' TL':''));
+      if(e.or)sat.push('<b>Ortak ve yönetici alımı:</b> '+adet(e.oq)+' pay, '+tl(e.ov)+' TL, sermayenin '+oran(e.or)+'\'i'+(e.oa?', ortalama '+fiyat(e.oa)+' TL':''));
+      if(e.gr&&e.or)sat.push('<b>Toplam:</b> '+adet(e.gq+e.oq)+' pay, '+tl(e.gv+e.ov)+' TL, sermayenin '+oran(e.g)+'\'i');
+      if(e.sr)sat.push('<b>Elden çıkarılan:</b> '+(e.xb&&e.xb.sq?adet(e.xb.sq)+' pay, ':'')+'sermayenin '+oran(e.sr)+'\'i'+(e.sa?', ortalama satış '+fiyat(e.sa)+' TL':'')+(e.kz!=null?', beyan edilen '+(e.kz<0?'kayıp '+tl(-e.kz):'kazanç '+tl(e.kz))+' TL':''));
+      var oz=sat.map(function(x){return '<span class="ozs">'+x+'</span>'}).join('');
       var dzl=((e.rb&&e.rb.dz)||(e.rt&&e.rt.dz)||[]).map(function(z){return tarih(z[0])+' '+(z[1]?'%'+Math.round(z[1])+' bedelsiz':'')+(z[1]&&z[2]?' ve ':'')+(z[2]?'%'+Math.round(z[2])+' bedelli':'')});
-      if(dzl.length)oz+=' Sermaye artırımı: '+dzl.join('; ')+'. Bu tarihten önceki işlemlerin adedi ve fiyatı bugünkü paya göre düzeltildi.';
+      if(dzl.length)oz+='<span class="ozs">Sermaye artırımı: '+dzl.join('; ')+'. Bu tarihten önceki işlemlerin adedi ve fiyatı bugünkü paya göre düzeltildi.</span>';
       var d='<p class="ga-doz">'+oz+'</p><p class="ga-doz">"Toplam tutar" o güne kadarki alımların birikimli tutarıdır; şirketin elden çıkardığı paylar düşülür.</p>';
       if(e.rb){
         var k=e.rb.x.filter(function(z){return z[0]>=W0[w].slice(0,z[0].length)}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:0}})
