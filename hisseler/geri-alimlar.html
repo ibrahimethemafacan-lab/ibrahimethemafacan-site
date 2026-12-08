@@ -64,6 +64,7 @@
 .ga-t .no{color:var(--muted);width:1.8rem;font-size:.8rem}
 .ga-t .kod{font-weight:700;letter-spacing:.01em;white-space:nowrap}
 .ga-t .alt{display:block;font-size:.76rem;color:var(--muted);font-weight:500;line-height:1.35;margin-top:.1rem;white-space:normal;max-width:19rem}
+.ga-t tr.gm{display:none}
 .ga-oran{display:grid;grid-template-columns:minmax(3.5rem,1fr) 4.1rem;gap:.5rem;align-items:center;min-width:8.5rem}
 .ga-oran i{display:block;height:.7rem;background:var(--track);border-radius:3px;overflow:hidden}
 .ga-oran i u{display:block;height:100%;background:var(--accent);border-radius:3px;text-decoration:none}
@@ -93,7 +94,7 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
 .ga-bos{font-family:var(--sans);color:var(--muted);padding:1.2rem 0}
 .ga-not{font-family:var(--sans);font-size:.8125rem;color:var(--muted);max-width:46rem;margin:1rem 0 2.5rem;display:grid;gap:.45rem}
 .ga-not p{margin:0}
-@media (max-width:640px){.ga-oz{grid-template-columns:repeat(2,minmax(0,1fr))}.ga-t .gz{display:none}.ga-t .altp{display:none}.ga-t .alt{max-width:9.5rem}.ga-d th,.ga-d td{padding-right:.35rem}.ga-t tr.det td{padding:.3rem .5rem .6rem}.ga-d{font-size:.8rem}.ga-t{font-size:.86rem}.ga-oran{display:block;min-width:0}.ga-oran i{display:none}.ga-oran b{text-align:left}.ga-t thead th{white-space:normal;line-height:1.25;vertical-align:bottom}.ga-t .no{width:1.3rem}.ga-t th,.ga-t td{padding-right:.35rem}.tabs button{flex:1;justify-content:center;padding:.5rem .6rem}}
+@media (max-width:640px){.ga-oz{grid-template-columns:repeat(2,minmax(0,1fr))}.ga-t .gz{display:none}.ga-t .altp{display:none}.ga-t .alt{max-width:9.5rem}.ga-t tr.gm{display:table-row}.ga-t tr.gm td{padding-top:0;font-size:.76rem;color:var(--muted)}.ga-t tr.esat td{border-bottom:0;padding-bottom:.15rem}.ga-d th,.ga-d td{padding-right:.35rem}.ga-t tr.det td{padding:.3rem .5rem .6rem}.ga-d{font-size:.8rem}.ga-t{font-size:.86rem}.ga-oran{display:block;min-width:0}.ga-oran i{display:none}.ga-oran b{text-align:left}.ga-t thead th{white-space:normal;line-height:1.25;vertical-align:bottom}.ga-t .no{width:1.3rem}.ga-t th,.ga-t td{padding-right:.35rem}.tabs button{flex:1;justify-content:center;padding:.5rem .6rem}}
 .ga-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
 .ga-tabs button{justify-content:center;text-align:center;line-height:1.25}
 .ga-dbas{font-family:var(--sans);font-size:.78rem;font-weight:700;margin:.7rem 0 .15rem}
@@ -153,9 +154,11 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
   <div id="ga-alt"></div>
 
   <div class="ga-not">
-    <p><b>Nasıl hesaplandı.</b> Bütün oranlar pay adedinin şirketin ödenmiş sermayesine oranıdır. "Toplam", şirketin geri alımı ile ortak ve yönetici alımlarının toplamıdır. Elden çıkarılan ayrıca gösterilir, toplamdan düşülmez.</p>
+    <p><b>Nasıl hesaplandı.</b> Bütün oranlar pay adedinin şirketin bugünkü ödenmiş sermayesine oranıdır. "Toplam", şirketin geri alımı ile ortak ve yönetici alımlarının toplamıdır. Elden çıkarılan ayrıca gösterilir, toplamdan düşülmez.</p>
     <p><b>İki görünüm.</b> "1 Eylül'den beri" 1 Eylül 2026 sonrasındaki işlemleri kapsar. "Bugüne kadar" şirketin geri alımlarının birikimli toplamıdır; elimizdeki veri Ocak 2024'ten başlar, daha eski geri alımlar dahil değildir. Bu görünümde ortak alımları Ocak 2026'dan, elden çıkarmalar Ocak 2025'ten itibaren sayılır.</p>
     <p><b>Ortak ve yönetici alımları.</b> KAP pay alım satım bildirimlerindeki alımlar. Yabancı bankalar ve portföy yönetim şirketlerinin bildirimleri ile şirketin kendi adına yaptığı, geri alım olarak zaten sayılan alımlar çıkarıldı. Dönem toplamı sermayenin %30'unu aşan hisseler şirket satışı sayılarak listeye alınmadı. Fiyat içermeyen bildirimler de hariç.</p>
+    <p><b>Ortalama maliyet.</b> Dönemdeki alımların toplam tutarının toplam adede bölümüdür, yani ağırlıklı ortalamadır; şirketin açıkladığı ortalama kullanılmadı. Ortak alımlarında bildirim fiyat aralığı veriyorsa aralığın ortası alındı, bu yüzden o rakam yaklaşıktır. Elden çıkarılanlar sekmesindeki geri alım ortalaması, şirketin Ocak 2024'ten satış gününe kadar yaptığı geri alımların ortalamasıdır; şirketin kendi hesapladığı maliyetten farklı olabilir.</p>
+    <p><b>Sermaye artırımları.</b> Bedelsiz artırımdan önceki işlemlerin adedi artırım oranında çoğaltıldı, fiyatı aynı oranda düşürüldü; tutar değişmez. Bedelli artırımda adet aynı kalır, fiyat piyasanın kullandığı düzeltme katsayısına bölünür. Tahsisli artırım ve birleşmede düzeltme yapılmaz. Temettü için de düzeltme yapılmaz.</p>
     <p><b>Elden çıkarılanlar.</b> "Geri Alınan Payların Elden Çıkarılması" bildirimlerinden okundu. Oran ve kazanç ya da kayıp tutarı şirketin beyanıdır.</p>
     <p>Kaynak: KAP bildirimleri (Matriks üzerinden), ödenmiş sermaye Fintables. Veriler kaynaktan geldiği gibi kullanıldı, tek tek KAP ile karşılaştırılmadı.</p>
   </div>
@@ -170,7 +173,7 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
   </footer>
 <script data-goatcounter="https://ibrahimethemafacan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-fetch('/hisseler/geri-alim.json?v=20261208f').then(function(r){return r.json()}).then(function(D){
+fetch('/hisseler/geri-alim.json?v=20261208g').then(function(r){return r.json()}).then(function(D){
 
 
 var S={t:'b',w:'eyl',q:'',all:false,so:{b:'o',t:'o',g:'o',e:'l'},ac:{}};var W0={eyl:'2026-09-01',tum:'0000-00-00'};
@@ -204,7 +207,7 @@ var HEPSI=(function(){var m={};D.b.forEach(function(r){m[r.s]=1});D.t.forEach(fu
 function kayit(s,w){
   var rb=TB[s],rt=TT[s],xb=rb?rb[w]:null,xt=rt?rt[w]:null;
   var gr=xb&&xb.n?xb.r:0,or=xt&&xt.q?xt.r:0,gv=xb&&xb.n?xb.v:0,ov=xt&&xt.q?xt.v:0,gl=xb&&xb.n?xb.l:'',ol=xt&&xt.q?xt.l:'';
-  return {s:s,rb:rb,rt:rt,xb:xb,xt:xt,gr:gr,or:or,g:gr+or,gv:gv,ov:ov,gl:gl,ol:ol,sr:xb&&xb.sr?xb.sr:0,kz:xb?xb.kz:null,w:xt&&xt.q?xt.w:[]};
+  return {s:s,rb:rb,rt:rt,xb:xb,xt:xt,gr:gr,or:or,g:gr+or,gv:gv,ov:ov,gl:gl,ol:ol,sr:xb&&xb.sr?xb.sr:0,kz:xb?xb.kz:null,w:xt&&xt.q?xt.w:[],ga:xb&&xb.n?xb.a:0,oa:xt&&xt.q?xt.a:0,gq:xb&&xb.n?xb.q:0,oq:xt&&xt.q?xt.q:0,sa:xb&&xb.sq?xb.sa:0};
 }
 function sirala(L,tab){
   var k=S.so[tab];
@@ -224,11 +227,13 @@ function cizElden(){
   if(k==='v')L=L.slice().sort(function(a,b){return b.q*b.p-a.q*a.p});
   else if(k==='o')L=L.slice().sort(function(a,b){return b.r-a.r});
   var top=L.length,gos=(S.all||q)?L:L.slice(0,40);
-  $('ga-t').tHead.innerHTML='<tr><th>Tarih</th><th>Hisse</th><th class="r">Sermayeye oran</th><th class="r">Tutar (TL)</th><th class="r gz">Adet</th><th class="r gz">Fiyat</th><th class="r">Kazanç / kayıp</th></tr>';
+  $('ga-t').tHead.innerHTML='<tr><th>Tarih</th><th>Hisse</th><th class="r">Oran</th><th class="r">Tutar (TL)</th><th class="r gz">Adet</th><th class="r gz">Satış fiyatı</th><th class="r gz">Alım ort.</th><th class="r">Kazanç / kayıp</th></tr>';
   var h='';
   gos.forEach(function(e){
     var kz=e.kz==null?'–':'<span class="'+(e.kz<0?'ga-eksi':e.kz>0?'ga-arti':'')+'">'+tl(e.kz)+'</span>';
-    h+='<tr><td style="white-space:nowrap">'+tarih(e.d,true)+'</td><td><span class="kod">'+(e.u?'<a href="'+esc(e.u)+'" rel="noopener" target="_blank">'+esc(e.s)+'</a>':esc(e.s))+'</span></td><td class="r"><b>'+oran(e.r)+'</b></td><td class="r">'+tl(e.q*e.p)+'</td><td class="r gz">'+Math.round(e.q).toLocaleString('tr-TR')+'</td><td class="r gz">'+fiyat(e.p)+'</td><td class="r">'+kz+'</td></tr>';
+    var em=e.m||0;
+    h+='<tr class="esat"><td style="white-space:nowrap">'+tarih(e.d,true)+'</td><td><span class="kod">'+(e.u?'<a href="'+esc(e.u)+'" rel="noopener" target="_blank">'+esc(e.s)+'</a>':esc(e.s))+'</span>'+'</td><td class="r"><b>'+oran(e.r)+'</b></td><td class="r">'+tl(e.q*e.p)+'</td><td class="r gz">'+Math.round(e.q).toLocaleString('tr-TR')+'</td><td class="r gz">'+fiyat(e.p)+'</td><td class="r gz">'+fiyat(em)+'</td><td class="r">'+kz+'</td></tr>';
+    if(e.p)h+='<tr class="gm"><td></td><td colspan="7">'+fiyat(e.p)+' TL\'den satıldı'+(em?'; geri alım ortalaması '+fiyat(em)+' TL':'')+'</td></tr>';
   });
   $('ga-t').tBodies[0].innerHTML=h;
   var ss={},kar=0,zar=0;L.forEach(function(e){ss[e.s]=1;if(e.kz>0)kar+=e.kz;else if(e.kz<0)zar+=-e.kz});
@@ -252,21 +257,27 @@ function ciz(){
     dis.forEach(function(e){e.no='';e.dis=true});disari=dis.length;L=ic.concat(dis);
   }
   var gos=(S.all||q)?L:L.slice(0,25);
-  $('ga-t').tHead.innerHTML='<tr><th></th><th>Hisse</th><th class="r">Geri alım</th><th class="r">Ortak alımı</th><th class="r">Toplam</th><th class="r gz">Tutar (TL)</th><th class="r gz">Son işlem</th><th class="r gz">Elden çıkarılan</th></tr>';
-  var h='',kol=8,vur=tab==='b'?1:tab==='t'?2:3;
+  $('ga-t').tHead.innerHTML='<tr><th></th><th>Hisse</th><th class="r">Geri alım</th><th class="r">Ortak alımı</th><th class="r">Toplam</th><th class="r gz">Tutar (TL)</th><th class="r gz">Ort. maliyet</th><th class="r gz">Son işlem</th><th class="r gz">Elden çıkarılan</th></tr>';
+  var h='',kol=9,vur=tab==='b'?1:tab==='t'?2:3;
   var hucre=function(v,n){return '<td class="r">'+(v?(n===vur?'<b>'+oran(v)+'</b>':oran(v)):'–')+'</td>'};
   gos.forEach(function(e){
     var acik=!!S.ac[e.s],alt='';
     if(e.w&&e.w.length)alt+='<span class="alt">'+e.w.map(function(n){return esc(ad(n))}).join(', ')+'</span>';
     if(e.sr)alt+='<span class="alt sat">Elden çıkarılan '+oran(e.sr)+'</span>';
     var tut=tab==='b'?e.gv:tab==='t'?e.ov:e.gv+e.ov,son=tab==='b'?e.gl:tab==='t'?e.ol:(e.gl>e.ol?e.gl:e.ol);
-    if(e.dis){tut=e.gv+e.ov;son=e.gl>e.ol?e.gl:e.ol}
+    var ikisi=(e.gq+e.oq)?(e.ga*e.gq+e.oa*e.oq)/(e.gq+e.oq):0,mal=tab==='b'?e.ga:tab==='t'?e.oa:ikisi;
+    if(e.dis){tut=e.gv+e.ov;son=e.gl>e.ol?e.gl:e.ol;mal=ikisi}
     h+='<tr class="ana'+(acik?' acik':'')+'" data-s="'+esc(e.s)+'"><td class="no">'+e.no+'</td><td><button type="button" class="ga-ac" aria-expanded="'+acik+'"><span class="kod">'+esc(e.s)+'</span></button>'+alt+'</td>'
       +hucre(e.gr,1)+hucre(e.or,2)+hucre(e.g,3)
-      +'<td class="r gz">'+tl(tut)+'</td><td class="r gz">'+tarih(son,true)+'</td><td class="r gz">'+yz(e.sr,'ga-eksi')+'</td></tr>';
+      +'<td class="r gz">'+tl(tut)+'</td><td class="r gz">'+fiyat(mal)+'</td><td class="r gz">'+tarih(son,true)+'</td><td class="r gz">'+yz(e.sr,'ga-eksi')+'</td></tr>';
     if(acik){
       var oz='Sermayeye oran: şirket geri alımı '+(e.gr?oran(e.gr):'yok')+', ortak ve yönetici alımı '+(e.or?oran(e.or):'yok')+(e.gr&&e.or?', toplam '+oran(e.g):'')+'.'
         +(e.sr?' Elden çıkarılan '+oran(e.sr)+(e.kz!=null?', şirketin beyan ettiği '+(e.kz<0?'kayıp '+tl(-e.kz):'kazanç '+tl(e.kz))+' TL':'')+'.':'');
+      var mz=[];if(e.ga)mz.push('şirket geri alımı '+fiyat(e.ga)+' TL');if(e.oa)mz.push('ortak ve yönetici alımı '+fiyat(e.oa)+' TL');
+      if(mz.length)oz+=' Ortalama maliyet: '+mz.join(', ')+'.';
+      if(e.sa)oz+=' Elden çıkarılan payların ortalama satış fiyatı '+fiyat(e.sa)+' TL.';
+      var dzl=((e.rb&&e.rb.dz)||(e.rt&&e.rt.dz)||[]).map(function(z){return tarih(z[0])+' '+(z[1]?'%'+Math.round(z[1])+' bedelsiz':'')+(z[1]&&z[2]?' ve ':'')+(z[2]?'%'+Math.round(z[2])+' bedelli':'')});
+      if(dzl.length)oz+=' Sermaye artırımı: '+dzl.join('; ')+'. Bu tarihten önceki işlemlerin adedi ve fiyatı bugünkü paya göre düzeltildi.';
       var d='<p class="ga-doz">'+oz+'</p><p class="ga-doz">"Toplam tutar" o güne kadarki alımların birikimli tutarıdır; şirketin elden çıkardığı paylar düşülür.</p>';
       if(e.rb){
         var k=e.rb.x.filter(function(z){return z[0]>=W0[w].slice(0,z[0].length)}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:0}})
