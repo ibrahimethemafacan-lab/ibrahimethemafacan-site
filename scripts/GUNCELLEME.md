@@ -141,6 +141,9 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
   Bağlı ortaklığın ana şirket payını geri alım programı kapsamında alması da `geri` sayılır (KLRHO örneği).
 - `ortak`: şirketin ortağı, yöneticisi, ana ortağı ya da grup şirketinin ALIMI. `kisi` gerçek alıcıdır; bildirimi şirket ortağı adına yaptıysa alıcı ortaktır, şirket değil.
   Fiyatı bildirimdeki gibi ver ("5,95-5,99" ya da ağırlıklı ortalama varsa onu).
+- Ortak satışı (net gösterim): tabloda alımı olan bir ortak ya da yönetici satış yaptıysa `{"tip":"ortak","yon":"satis",...}` kaydıyla ekle; betik alımından düşer, sayfada kırmızı satır olur.
+  Aracı kurumun resen yaptığı satışlar da satıştır (RUZYE, Ekim 2026). Bildirim aynı gün hem alım hem satım içeriyorsa ikisini ayrı kayıt ver (Matriks o günü yalnızca net olarak verir; KAP ekinden brüt rakamları oku).
+  Devir sayılan işlemin satış ayağı eklenmez.
 - `elden`: "Geri Alınan Payların Elden Çıkarılması" bildirimindeki satışlar; `kz` şirketin beyan ettiği kazanç (+) ya da kayıp (−), `u` KAP bağlantısı.
   Satış geri alım bildiriminin içinde de duyurulabilir (MAGEN örneği).
 
@@ -148,7 +151,7 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 - Yabancı bankalar (Bank of America, Goldman Sachs, Morgan Stanley vb.), portföy yönetim şirketleri, emeklilik şirketleri, fon yöneticileri (betik adından tanıyıp atar).
 - Fonların pay sahipliği oran bildirimleri (i-SPK.15.2, %3-%5 eşiği): işlem değil, durum bildirimi.
 - Ortaklar arası devirler: aynı gün aynı fiyattan bir ortağın sattığını öbürünün alması (BINHO örneği). Şirketin geri alınmış payını aynı gün ortağına satması da böyle (FRIGO, 3 Eylül 2026): ekleme, özet mesajında belirt.
-- Satışlar (ortağın satışı tabloya girmez), fiyatı olmayan bildirimler, program açılış/kapanış duyuruları (işlem içermez).
+- Tabloda alımı OLMAYAN kişilerin satışları, fiyatı olmayan alım bildirimleri, program açılış/kapanış duyuruları (işlem içermez).
 - Emin olmadığın kayıt: ekleme, özet mesajında kullanıcıya sor.
 
 **Sermaye artırımı**

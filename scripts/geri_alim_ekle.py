@@ -8,8 +8,10 @@ Kullanım (depo kökünden):
 yeni.json bir listedir; her kayıt şu üç türden biridir (d = İŞLEM tarihi, YYYY-AA-GG):
   {"tip":"geri",  "s":"METEN", "d":"2026-12-08", "q":429580, "p":19.63}
   {"tip":"ortak", "s":"DOFRB", "d":"2026-12-04", "kisi":"MUSTAFA MERTCAN", "q":55000, "p":"46,76-47,92"}
+  {"tip":"ortak", "yon":"satis", "s":"RUZYE", "d":"2026-10-12", "kisi":"MEHMED NUREDDİN ÇEVİK", "q":7000000, "p":"3,96-4,28"}
   {"tip":"elden", "s":"MAGEN", "d":"2026-11-30", "q":7699327, "p":3.1274, "kz":-235934750.35, "u":"https://www.kap.org.tr/Bildirim/1701466"}
 "ortak" kayıtlarında p sayı ya da bildirimdeki metin olabilir ("5,95-5,99" → aralığın ortası alınır).
+Ortak satışı ("yon":"satis") yalnızca o kişinin tabloda alımı varsa eklenir ve alımından düşülür (net gösterim).
 Aynı kayıt ikinci kez verilirse eklenmez. Betik sonunda ne eklediğini ve neyi atladığını yazar.
 """
 import json, re, sys, os, collections, argparse
@@ -80,18 +82,22 @@ def hesap_b(rec, cap):
 
 
 def hesap_t(rec, cap):
+    # satışlar x içinde eksi adetle durur; dönem neti = alımlar - aynı kişilerin satışları
     for w, d0 in W.items():
         x = [z for z in rec['x'] if z[0] >= d0]
-        q = sum(z[2] for z in x)
-        if cap and q / cap >= 0.30:      # dönem toplamı sermayenin %30'unu aşıyorsa şirket satışı sayılır
-            x = []; q = 0
+        al = [z for z in x if z[2] > 0]
+        bq = sum(z[2] for z in al); sq = -sum(z[2] for z in x if z[2] < 0)
+        if cap and bq / cap >= 0.30:      # dönem alımı sermayenin %30'unu aşıyorsa şirket satışı sayılır
+            x = []; al = []; bq = sq = 0
+        q = bq - sq
         who = collections.Counter()
         for z in x:
             who[z[1]] += z[2]
-        rec[w] = {'q': q, 'v': round(sum(z[2] * z[3] for z in x)),
-                  'a': yuv(sum(z[2] * z[4] for z in x) / q) if q else 0,
-                  'r': round(q / cap * 100, 4) if cap else 0, 'n': len(x),
-                  'l': max((z[0] for z in x), default=''), 'w': [n for n, _ in who.most_common(2)]}
+        rec[w] = {'q': q if q > 0 else 0, 'v': round(sum(z[2] * z[3] for z in x)) if q > 0 else 0,
+                  'a': yuv(sum(z[2] * z[4] for z in al) / bq) if bq and q > 0 else 0,
+                  'r': round(q / cap * 100, 4) if cap and q > 0 else 0, 'n': len(x),
+                  'l': max((z[0] for z in al), default=''), 'w': [n for n, k in who.most_common(2) if k > 0],
+                  'bq': bq, 'sq': sq}
 
 
 def main():
@@ -173,7 +179,13 @@ def main():
                 atlanan.append((y, 'adet sermayeden büyük')); continue
             rec = T.get(s)
             if not rec:
+                if y.get('yon') == 'satis':
+                    atlanan.append((y, 'bu kişinin tabloda alımı yok; satışı eklenmez')); continue
                 rec = {'s': s, 'x': []}; T[s] = rec; D['t'].append(rec)
+            satis = y.get('yon') == 'satis'
+            if satis and not any(z[1] == kisi and z[2] > 0 for z in rec['x']):
+                atlanan.append((y, 'bu kişinin tabloda alımı yok; satışı eklenmez')); continue
+            if satis: q = -q
             if any(z[0] == d and z[1] == kisi and abs(z[2] - q) < 1 for z in rec['x']):
                 atlanan.append((y, 'zaten var')); continue
             rec['x'].append([d, kisi, round(q), round(p, 4), round(p, 4)])
