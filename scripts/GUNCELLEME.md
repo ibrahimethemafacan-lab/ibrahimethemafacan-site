@@ -111,3 +111,51 @@ Otomatik betik bunlara dokunmaz. EVDS'de "Bitiş" tarihi sayfadaki son aydan yen
 Matriks `historicalData` barSource=nbbo, günlük: NVDA, AAPL, MSFT, GOOGL, AMZN, META, TSLA, QQQ için önceki güncelleme günü ve yeni günün kapanışı.
 Her seride 2026* değeri: usd = (1+eski usd)×(yeni/eski kapanış)−1; tl = (1+usd)×(USDTRY/42,9557)−1; cu ve ct = (1+2025 kümülatifi)×(1+usd ya da tl)−1.
 "Muhteşem Yedili (eşit ağırlık)" = yedi hissenin usd ve tl ortalaması. Sayfadaki tarih metinleri, `scripts/og/nasdaq.html` değerleri, görsel ve `og-nasdaq.png?v=`.
+
+## Geri alımlar ve ortak alımları (her gün 10:00 ve 20:00) — `scripts/geri_alim_ekle.py`
+Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın amacı pay fiyatını destekleyen hamleleri göstermek:
+şirketin kendi geri alımı ve şirketin ortak ya da yöneticilerinin alımı. Tek ölçü: pay adedi / bugünkü ödenmiş sermaye.
+
+**Adımlar**
+1. `git pull`. `python3 -c "import json;print(json.load(open('hisseler/geri-alim.json'))['asof'])"` ile son güncelleme gününü gör.
+   Son güncellemeden bu yana geçen bütün günleri tara (hafta sonu ve kaçan çalıştırmalar dahil; emin değilsen son 4 günü tara, betik tekrarları atar).
+2. Bildirimleri Fintables MCP `dokumanlarda_ara` ile listele (ToolSearch ile şemayı yükle). Filtre:
+   `dokuman_tipi = "kap_haberi" AND kap_bildirim_konu IN ["Payların Geri Alınmasına İlişkin Bildirim", "Pay Alım Satım Bildirimi", "Geri Alınan Payların Elden Çıkarılması"] AND yayinlanma_tarihi_utc >= "<son tarama, UTC>"`,
+   `sirala="yayinlanma_tarihi_utc:asc"`, `sayfa_basi=50`, bütün sayfalar. İçerik için `dokuman_chunk_yukle(ids=[...])` (bir çağrıda en çok 8-10).
+   Bildirim "açıklama ekte yer almaktadır" diyorsa PDF ekini ForMind MCP `news` ile oku (mode general, source KAP, tags [kod], o gün; hasAttachment=true olanın ref'i ile mode attachment-download).
+3. **Genel açıklama başlığını da tara.** Bazı şirketler ortak alımını "Özel Durum Açıklaması (Genel)" başlığıyla duyurur
+   (DOFRB, GLRMK, MOGAN, PAHOL, PSGYO, MOPAS, CEMAS böyle yaptı). Aynı tarih filtresiyle `kap_bildirim_konu = "Özel Durum Açıklaması (Genel)"` ve şu sorguları ayrı ayrı çalıştır:
+   `"Pay Alım Bildirimi"`, `"satın aldığını"`, `"alış işlemi"`, `"pay alımı"`, `"alım işlemi"`, `"satın almıştır"`. Pay alımı olanları oku.
+4. Karşı kontrol: Matriks MCP `newsAndEvents` ile `includeStockTrading` (son günler) ve `includeShareBuyback` (start/end; çıktı büyükse dosyaya düşer, Python ile oku).
+   Fintables'ta görmediğin bir işlem Matriks'te varsa KAP bildirimini bulup doğrula.
+5. Bulduklarını bir JSON listesine yaz (biçim betiğin başında) ve çalıştır:
+   `python3 scripts/geri_alim_ekle.py /tmp/yeni.json --asof <bugün>`. Betik aynı kaydı ikinci kez eklemez, neyi atladığını yazar.
+   Yeni bir hisse için "sermaye yok" derse Fintables `SELECT odenmis_sermaye FROM hisse_senetleri WHERE hisse_senedi_kodu='KOD'` ile bulup `scripts/data/geri-alim/sermaye.json` dosyasına ekle.
+6. `hisseler/geri-alimlar.html` içinde `geri-alim.json?v=` sürümünü artır (örn. tarih + harf). Playwright ile sayfayı aç: pageerror yok, 390 px'te taşma yok.
+7. Commit + push. Sonunda SendUserMessage ile özet: kaç bildirim tarandı, hangi hisseye ne eklendi, emin olunmayanlar.
+
+**Ne eklenir**
+- `geri`: geri alım bildirimindeki tablonun yeni satırları. Her işlem günü için günün toplam adedi ve ağırlıklı ortalama fiyatı tek kayıt
+  (aynı günde birden çok fiyat satırı varsa toplayıp ağırlıklı ortalamasını al). `d` işlem tarihidir, bildirim tarihi değil.
+  Bildirim programın bütün geçmişini tekrar listeler; yalnızca tabloda olmayan günleri ver. Şirketin beyan ettiği toplam adet ile tablodaki toplamı karşılaştır.
+  Bağlı ortaklığın ana şirket payını geri alım programı kapsamında alması da `geri` sayılır (KLRHO örneği).
+- `ortak`: şirketin ortağı, yöneticisi, ana ortağı ya da grup şirketinin ALIMI. `kisi` gerçek alıcıdır; bildirimi şirket ortağı adına yaptıysa alıcı ortaktır, şirket değil.
+  Fiyatı bildirimdeki gibi ver ("5,95-5,99" ya da ağırlıklı ortalama varsa onu).
+- `elden`: "Geri Alınan Payların Elden Çıkarılması" bildirimindeki satışlar; `kz` şirketin beyan ettiği kazanç (+) ya da kayıp (−), `u` KAP bağlantısı.
+  Satış geri alım bildiriminin içinde de duyurulabilir (MAGEN örneği).
+
+**Ne eklenmez**
+- Yabancı bankalar (Bank of America, Goldman Sachs, Morgan Stanley vb.), portföy yönetim şirketleri, emeklilik şirketleri, fon yöneticileri (betik adından tanıyıp atar).
+- Fonların pay sahipliği oran bildirimleri (i-SPK.15.2, %3-%5 eşiği): işlem değil, durum bildirimi.
+- Ortaklar arası devirler: aynı gün aynı fiyattan bir ortağın sattığını öbürünün alması (BINHO örneği). Şirketin geri alınmış payını aynı gün ortağına satması da böyle (FRIGO, 3 Eylül 2026): ekleme, özet mesajında belirt.
+- Satışlar (ortağın satışı tabloya girmez), fiyatı olmayan bildirimler, program açılış/kapanış duyuruları (işlem içermez).
+- Emin olmadığın kayıt: ekleme, özet mesajında kullanıcıya sor.
+
+**Sermaye artırımı**
+Tablodaki bir hisse bedelsiz ya da bedelli yaptıysa (Fintables `hisse_senedi_sermaye_artirimlari`, son güncellemeden sonraki tarihler; `scripts/data/geri-alim/olaylar.json` işlenmişleri tutar):
+`python3 scripts/geri_alim_ekle.py --olay KOD <tarih> --bedelsiz <oran>` (bedelli için ayrıca `--fiyat-katsayisi <ForMind corporateActions AdjustmentRatio>`),
+sonra `sermaye.json` içinde o hissenin sermayesini yeni değere çek. Betik o tarihten önceki işlemlerin adedini çoğaltır, fiyatını düşürür.
+Tahsisli artırım ve birleşmede yalnızca `sermaye.json` güncellenir (o hissede bir kayıt eklenince oran yeniden hesaplanır).
+Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
+
+**Bilinen sınırlar**: Ortak alımlarında fiyat aralığının ortası kullanılır. Eski kayıtlar Matriks'in yapılandırılmış akışından geldi; KAP ile tek tek karşılaştırılmadı.
