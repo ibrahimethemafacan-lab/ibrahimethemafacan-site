@@ -131,6 +131,13 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 5. Bulduklarını bir JSON listesine yaz (biçim betiğin başında) ve çalıştır:
    `python3 scripts/geri_alim_ekle.py /tmp/yeni.json --asof <bugün>`. Betik aynı kaydı ikinci kez eklemez, neyi atladığını yazar.
    Yeni bir hisse için "sermaye yok" derse Fintables `SELECT odenmis_sermaye FROM hisse_senetleri WHERE hisse_senedi_kodu='KOD'` ile bulup `scripts/data/geri-alim/sermaye.json` dosyasına ekle.
+   **Fiyat grafiği verisi (her çalıştırmada, yeni bildirim olmasa da):** açılan satırdaki grafik `hisseler/geri-alim-fiyat.json`
+   dosyasındaki günlük kapanışlarla çizilir. `python3 scripts/geri_alim_fiyat.py --sorgu` çalıştır; yazdığı `/tmp/gaf_N.sql`
+   dosyalarının her birini Fintables `veri_sorgula` ile çalıştır (sorgu metnini aynen ver). Sonuçlar büyük olduğu için araç
+   bunları dosyaya kaydeder; o dosyaların hepsini birlikte `python3 scripts/geri_alim_fiyat.py --yukle <dosya1> <dosya2> ...`
+   ile yükle. Seri her seferinde 1 Eylül'den baştan kurulur (yeni hisse ve bedelsiz düzeltmesi kendiliğinden gelir).
+   Sonra `geri-alimlar.html` içindeki `geri-alim-fiyat.json?v=` sürümünü artır. Fintables çalışmazsa bu adımı atla, özetinde belirt.
+   Kontrol: yeni eklenen bir alımın fiyatı o günkü kapanıştan %30'dan fazla sapıyorsa kaydı tekrar incele.
 6. `hisseler/geri-alimlar.html` içinde `geri-alim.json?v=` sürümünü artır (örn. tarih + harf). Playwright ile sayfayı aç: pageerror yok, 390 px'te taşma yok.
 7. Commit + push. Sonunda SendUserMessage ile özet: kaç bildirim tarandı, hangi hisseye ne eklendi, emin olunmayanlar.
 

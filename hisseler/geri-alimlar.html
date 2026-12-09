@@ -87,6 +87,19 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
 .ga-d tr.sat td{color:var(--down)}
 .ga-t .kod a{color:inherit;text-decoration-color:var(--rule)}
 .ga-sira [hidden]{display:none}
+.ga-gr{position:relative;margin:.5rem 0 .9rem;max-width:46rem;--g1:#1A5FFF;--g2:#C2570C;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+:root[data-theme="dark"] .ga-gr{--g1:#4F8DF7;--g2:#D98236}
+.ga-gr svg{display:block;width:100%;height:auto;overflow:visible}
+.ga-gr .ek{font:500 11px var(--sans);fill:var(--muted)}
+.ga-gr .iz{stroke:var(--rule);stroke-width:1}
+.ga-gr .fy{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round;opacity:.62}
+.ga-gr .mk{stroke:var(--soft);stroke-width:1.5}
+.ga-gr .ar{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 3;display:none}
+.ga-gr .ip{position:absolute;top:0;display:none;min-width:9.5rem;max-width:15rem;background:var(--panel);border:1px solid var(--rule);border-radius:8px;padding:.4rem .55rem;font:400 .74rem/1.45 var(--sans);color:var(--ink);pointer-events:none;box-shadow:0 4px 14px rgba(14,28,54,.10)}
+.ga-gr .ip b{font-weight:600}.ga-gr .ip span{display:block}.ga-gr .ip .k{color:var(--muted)}
+.ga-grl{display:flex;flex-wrap:wrap;gap:.2rem .9rem;font:400 .76rem var(--sans);color:var(--muted);margin:.35rem 0 0}
+.ga-grl span{display:inline-flex;align-items:center;gap:.35rem}.ga-grl svg{width:11px;height:11px;flex:none}
+.ga-grb{font:600 .8rem var(--sans);color:var(--ink);margin:.7rem 0 .1rem}
 .ga-doz{font-size:.82rem;color:var(--muted);margin:.2rem 0 .5rem;max-width:44rem}
 .ga-doz .ozs{display:block;margin-bottom:.3rem}.ga-doz .ozs b{color:var(--ink)}
 .ga-sira{display:flex;align-items:center;gap:.4rem;font-family:var(--sans);font-size:.82rem;color:var(--muted)}
@@ -174,13 +187,58 @@ tr.acik .ga-ac .kod::after{transform:rotate(-135deg);vertical-align:-.02rem}
   </footer>
 <script data-goatcounter="https://ibrahimethemafacan.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
-fetch('/hisseler/geri-alim.json?v=20261209b').then(function(r){return r.json()}).then(function(D){
+fetch('/hisseler/geri-alim.json?v=20261209c').then(function(r){return r.json()}).then(function(D){
 
 
 var S={t:'b',w:'eyl',q:'',all:false,so:{b:'o',t:'o',g:'o',e:'l'},ac:{}};var W0={eyl:'2026-09-01',tum:'0000-00-00'};
 var SIRA={b:[['o','Geri alım oranı'],['v','Tutar'],['l','Son işlem']],t:[['o','Ortak alımı oranı'],['v','Tutar'],['l','Son alım']],g:[['o','Toplam oran'],['v','Tutar'],['l','Son işlem']],e:[['l','Tarih'],['o','Sermayeye oran'],['v','Tutar']]};
 var $=function(i){return document.getElementById(i)};
 var AY=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
+var PX={g:[],s:{}};
+var GRE={},GI=null;
+function grafik(el,e){
+  var a=PX.s[e.s],G=PX.g,n=G.length;if(!a||!e)return;
+  if(!GI){GI={};G.forEach(function(g,i){GI[g]=i})}
+  var ev=[],ek=function(d,q,p,t,k){var i=GI[d];if(i==null||!p)return;ev.push({i:i,q:Math.abs(q),p:p,t:t,k:k})};
+  if(e.rb){e.rb.x.forEach(function(z){ek(z[0],z[1],z[2],'g')});(e.rb.e||[]).forEach(function(z){ek(z[0],z[1],z[2],'s','Şirket')})}
+  if(e.rt)e.rt.x.forEach(function(z){ek(z[0],z[2],z[3],z[2]<0?'s':'o',ad(z[1]))});
+  var W=Math.max(260,el.clientWidth),bh=W<480?40:48,H=W<480?252:300,ml=4,mr=44,mt=12,mb=22+bh+14,pw=W-ml-mr,ph=H-mt-mb,yb=H-22,y0=yb-bh;
+  var lo=Infinity,hi=-Infinity;a.forEach(function(v){if(v!=null){if(v<lo)lo=v;if(v>hi)hi=v}});ev.forEach(function(z){if(z.p<lo)lo=z.p;if(z.p>hi)hi=z.p});
+  var pay=(hi-lo)*.08||hi*.05;lo-=pay;hi+=pay;if(lo<0)lo=0;
+  var X=function(i){return ml+pw*i/(n-1)},Y=function(v){return mt+ph*(1-(v-lo)/(hi-lo))};
+  var ham=(hi-lo)/3,us=Math.pow(10,Math.floor(Math.log(ham)/Math.LN10)),ad1=ham/us,adim=(ad1<1.5?1:ad1<3.5?2:ad1<7.5?5:10)*us,s='';
+  for(var v=Math.ceil(lo/adim)*adim;v<=hi;v+=adim){var y=Y(v).toFixed(1);s+='<line class="iz" x1="'+ml+'" x2="'+(ml+pw)+'" y1="'+y+'" y2="'+y+'"/><text class="ek" x="'+(ml+pw+6)+'" y="'+y+'" dy=".32em">'+v.toLocaleString('tr-TR',{maximumFractionDigits:adim<1?2:adim<10?1:0})+'</text>'}
+  G.forEach(function(g,i){if(i===0||g.slice(5,7)!==G[i-1].slice(5,7))s+='<text class="ek" x="'+X(i).toFixed(1)+'" y="'+(H-5)+'">'+AY[+g.slice(5,7)-1].slice(0,3)+'</text>'});
+  var yol='',acik=0;a.forEach(function(v,i){if(v==null){acik=0;return}yol+=(acik?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1);acik=1});
+  s+='<path class="fy" d="'+yol+'"/><line class="ar" y1="'+mt+'" y2="'+yb+'"/>';
+  var r=W<480?3.2:3.8,var_={g:'var(--g1)',o:'var(--g2)',s:'var(--down)'},sek=function(t,x,y,r){
+    if(t==='g')return '<circle class="mk" cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+var_.g+'"/>';
+    if(t==='o'){var k=r*1.25;return '<path class="mk" fill="'+var_.o+'" d="M'+x+' '+(y-k)+'L'+(x+k)+' '+y+'L'+x+' '+(y+k)+'L'+(x-k)+' '+y+'Z"/>'}
+    var u=r*1.3;return '<path class="mk" fill="'+var_.s+'" d="M'+(x-u)+' '+(y-u*.8)+'L'+(x+u)+' '+(y-u*.8)+'L'+x+' '+(y+u)+'Z"/>'};
+  var gt={},enb=0;ev.forEach(function(z){z.v=z.q*z.p;var k=gt[z.i]||(gt[z.i]={g:0,o:0,s:0,t:0});k[z.t]+=z.v;k.t+=z.v;if(k.t>enb)enb=k.t});
+  var cw=Math.max(2,Math.min(9,pw/(n-1)-1.5));
+  s+='<line class="iz" x1="'+ml+'" x2="'+(ml+pw)+'" y1="'+yb+'" y2="'+yb+'"/><text class="ek" x="'+(ml+pw+6)+'" y="'+(y0+4)+'">'+tl(enb)+'</text>';
+  Object.keys(gt).forEach(function(i){var k=gt[i],y=yb,x=X(+i)-cw/2;['g','o','s'].forEach(function(c){if(!k[c])return;var h=Math.max(2,bh*k[c]/enb);y-=h;s+='<rect x="'+x.toFixed(1)+'" y="'+y.toFixed(1)+'" width="'+cw.toFixed(1)+'" height="'+(h-(y<yb-h-.5?1:0)).toFixed(1)+'" rx="1" fill="'+var_[c]+'"/>'})});
+  ['g','o','s'].forEach(function(c){ev.forEach(function(z){if(z.t===c)s+=sek(c,+X(z.i).toFixed(1),+Y(z.p).toFixed(1),r)})});
+  var var2={g:0,o:0,s:0};ev.forEach(function(z){var2[z.t]++});
+  var lej=[['g','Şirket geri alımı'],['o','Ortak ve yönetici alımı'],['s','Satış']].filter(function(l){return var2[l[0]]}).map(function(l){return '<span><svg viewBox="0 0 12 12">'+sek(l[0],6,6,3.6).replace('class="mk" ','')+'</svg>'+l[1]+'</span>'}).join('');if(ev.length>1)lej+='<span>Alttaki çubuklar günlük işlem tutarı (TL)</span>';
+  el.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(e.s)+' kapanış fiyatı ve alım satım işlemleri">'+s+'<rect x="0" y="0" width="'+W+'" height="'+H+'" fill="transparent"/></svg><div class="ip"></div><div class="ga-grl"><span><svg viewBox="0 0 12 12"><line x1="0" x2="12" y1="6" y2="6" stroke="var(--ink)" stroke-width="2" opacity=".62"/></svg>Kapanış fiyatı</span>'+lej+'</div>';
+  var svg=el.firstChild,ar=svg.querySelector('.ar'),ip=el.querySelector('.ip'),ADI={g:'Geri alım',o:'Alım',s:'Satış'};
+  var goster=function(cx){
+    var b=svg.getBoundingClientRect(),x=(cx-b.left)*W/b.width,i=Math.round((x-ml)/pw*(n-1));if(i<0)i=0;if(i>n-1)i=n-1;
+    var px=X(i);ar.setAttribute('x1',px);ar.setAttribute('x2',px);ar.style.display='block';
+    ip.textContent='';var sp=function(c,m){var q=document.createElement(c);q.textContent=m;ip.appendChild(q);return q};
+    sp('b',tarih(G[i]));sp('span','Kapanış '+(a[i]!=null?fiyat(a[i])+' TL':'–')).className='k';
+    var gun=ev.filter(function(z){return z.i===i});
+    gun.slice(0,4).forEach(function(z){sp('span',(z.t==='g'?ADI.g:(z.k?z.k+', ':'')+(z.t==='s'?'satış':'alım'))+': '+Math.round(z.q).toLocaleString('tr-TR')+' pay, '+fiyat(z.p)+' TL, '+tl(z.v)+' TL')});
+    if(gun.length>4)sp('span','ve '+(gun.length-4)+' işlem daha').className='k';
+    ip.style.display='block';var sx=px*b.width/W,gw=ip.offsetWidth;ip.style.left=Math.max(0,Math.min(b.width-gw,sx<b.width/2?sx+10:sx-gw-10))+'px';
+  };
+  svg.addEventListener('pointermove',function(o){goster(o.clientX)});
+  svg.addEventListener('pointerdown',function(o){goster(o.clientX)});
+  svg.addEventListener('pointerleave',function(o){if(o.pointerType==='mouse'){ip.style.display='none';ar.style.display='none'}});
+}
+var GRZ;window.addEventListener('resize',function(){clearTimeout(GRZ);GRZ=setTimeout(function(){Array.prototype.forEach.call(document.querySelectorAll('.ga-gr'),function(el){if(GRE[el.dataset.s])grafik(el,GRE[el.dataset.s])})},150)});
 function tarih(d,kisa){if(!d)return '–';var p=d.split('-');if(p.length===2)return AY[+p[1]-1]+' '+p[0];return (+p[2])+' '+(kisa?AY[+p[1]-1].slice(0,3):AY[+p[1]-1])+((kisa&&p[0]==='2026')?'':' '+p[0])}
 function tl(v){if(!v)return '–';var a=Math.abs(v),g=v<0?'−':'';if(a>=1e9)return g+(a/1e9).toLocaleString('tr-TR',{maximumFractionDigits:2})+' mlr';if(a>=1e6)return g+(a/1e6).toLocaleString('tr-TR',{maximumFractionDigits:1})+' mn';return g+Math.round(a/1e3).toLocaleString('tr-TR')+' bin'}
 function oran(r){return (r<0?'−':'')+'%'+Math.abs(r).toLocaleString('tr-TR',{minimumFractionDigits:2,maximumFractionDigits:2})}
@@ -280,7 +338,7 @@ function ciz(){
       var oz=sat.map(function(x){return '<span class="ozs">'+x+'</span>'}).join('');
       var dzl=((e.rb&&e.rb.dz)||(e.rt&&e.rt.dz)||[]).map(function(z){return tarih(z[0])+' '+(z[1]?'%'+Math.round(z[1])+' bedelsiz':'')+(z[1]&&z[2]?' ve ':'')+(z[2]?'%'+Math.round(z[2])+' bedelli':'')});
       if(dzl.length)oz+='<span class="ozs">Sermaye artırımı: '+dzl.join('; ')+'. Bu tarihten önceki işlemlerin adedi ve fiyatı bugünkü paya göre düzeltildi.</span>';
-      var d='<p class="ga-doz">'+oz+'</p><p class="ga-doz">"Toplam tutar" o güne kadarki alımların birikimli tutarıdır; şirketin elden çıkardığı paylar ve ortağın satışları düşülür.</p>';
+      var d='<p class="ga-doz">'+oz+'</p>'+(PX.s[e.s]?'<p class="ga-grb">Fiyat ve işlemler, 1 Eylül\'den bugüne</p><div class="ga-gr" data-s="'+esc(e.s)+'"></div>':'')+'<p class="ga-doz">"Toplam tutar" o güne kadarki alımların birikimli tutarıdır; şirketin elden çıkardığı paylar ve ortağın satışları düşülür.</p>';
       if(e.rb){
         var k=e.rb.x.filter(function(z){return z[0]>=W0[w].slice(0,z[0].length)}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:0}})
           .concat(e.rb.e.filter(function(z){return z[0]>=W0[w]}).map(function(z){return {d:z[0],q:z[1],p:z[2],s:1}}));
@@ -302,6 +360,7 @@ function ciz(){
     }
   });
   $('ga-t').tBodies[0].innerHTML=h;
+  GRE={};gos.forEach(function(e){GRE[e.s]=e});Array.prototype.forEach.call($('ga-t').querySelectorAll('.ga-gr'),function(el){grafik(el,GRE[el.dataset.s])});
   Array.prototype.forEach.call($('ga-t').querySelectorAll('tr.ana'),function(tr){tr.addEventListener('click',function(){S.ac[tr.dataset.s]=!S.ac[tr.dataset.s];ciz()})});
   var don=w==='eyl'?'1 Eylül 2026\'dan beri':'bugüne kadar';
   var acik=tab==='b'?top+' şirket '+don+' kendi payını geri aldı.':tab==='t'?top+' hissede '+(w==='eyl'?don:'2026 başından beri')+' ortak ya da yönetici pay aldı.':top+' hissede '+don+' hem şirket geri alım yaptı hem ortak ya da yönetici pay aldı.';
@@ -321,6 +380,7 @@ function grup(sel,attr,key,ek){Array.prototype.forEach.call(document.querySelect
 grup('.tabs button','aria-selected','t','t');grup('#ga-donem button','aria-pressed','w','w');
 $('ga-ara').addEventListener('input',function(e){S.q=e.target.value;ciz()});
 ciz();
+fetch('/hisseler/geri-alim-fiyat.json?v=20261209a').then(function(r){return r.json()}).then(function(P){PX=P;GI=null;ciz()}).catch(function(){});
 }).catch(function(){document.getElementById('ga-acik').textContent='Veri yüklenemedi. Sayfayı yenileyin.'});
 </script>
 </body>
