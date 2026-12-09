@@ -162,3 +162,5 @@ Tahsisli artırım ve birleşmede yalnızca `sermaye.json` güncellenir (o hisse
 Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
 
 **Bilinen sınırlar**: Ortak alımlarında fiyat aralığının ortası kullanılır. Eski kayıtlar Matriks'in yapılandırılmış akışından geldi; KAP ile tek tek karşılaştırılmadı.
+
+- Bildirimi yapan şirket ile payı alınan şirket farklı olabilir: Sarkuysan'ın (SARKY) bildirdiği alımlar Demisaş (DMSAS) paylarıdır, DMSAS'a ortak alımı olarak yazılır. Kayıt eklemeden önce işlem fiyatını hissenin o günkü fiyatıyla karşılaştır; çok uzaksa bildirimde hangi şirketin payının alındığına bak.
