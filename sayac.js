@@ -14,9 +14,12 @@
     if (!(n >= ESIK)) return;
     var p = document.createElement('p');
     p.className = 'gc-sayac';
-    p.style.cssText = 'font-family:var(--sans,system-ui,sans-serif);font-size:.78rem;color:var(--muted,#6b7280);margin:' + (h1.closest('header.top') ? '-.2rem 0 .8rem' : '-.6rem 0 1.2rem') + ';font-variant-numeric:tabular-nums;letter-spacing:.01em';
+    p.style.cssText = 'display:flex;width:-moz-fit-content;width:fit-content;align-items:center;gap:.4rem;font-family:var(--sans,system-ui,sans-serif);font-size:.8rem;line-height:1;color:var(--muted,#6b7280);background:var(--panel,#fff);border:1px solid var(--rule,#d7e0ec);border-radius:999px;padding:.34rem .8rem .34rem .62rem;margin:.6rem 0 .7rem;font-variant-numeric:tabular-nums';
     p.setAttribute('title', 'Bu sayfanın yayına girdiği günden bu yana toplam ziyaret (aynı kişinin aynı gün içindeki tekrar açmaları tek sayılır)');
-    p.textContent = n.toLocaleString('tr-TR') + ' ziyaret';
+    p.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--accent,#1a5fff);flex:none"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span><span style="color:var(--ink,#111);font-weight:600">' + n.toLocaleString('tr-TR') + '</span> ziyaret</span>';
+    /* rozet her sayfada başlıktan aynı uzaklıkta dursun: başlığın alt boşluğu büyükse üst boşluk eksiye çekilir */
+    var mb = parseFloat(getComputedStyle(h1).marginBottom) || 0;
+    p.style.marginTop = (mb > 9 ? Math.round(9 - mb) : 9) + 'px';
     h1.insertAdjacentElement('afterend', p);
   }).catch(function () {});
 
