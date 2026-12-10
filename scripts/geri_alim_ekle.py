@@ -12,6 +12,7 @@ yeni.json bir listedir; her kayıt şu üç türden biridir (d = İŞLEM tarihi,
   {"tip":"elden", "s":"MAGEN", "d":"2026-11-30", "q":7699327, "p":3.1274, "kz":-235934750.35, "u":"https://www.kap.org.tr/Bildirim/1701466"}
 "ortak" kayıtlarında p sayı ya da bildirimdeki metin olabilir ("5,95-5,99" → aralığın ortası alınır).
 Ortak satışı ("yon":"satis") yalnızca o kişinin tabloda alımı varsa eklenir ve alımından düşülür (net gösterim).
+Kullanıcı istediğinde alımı olmayan ortağın satışı da "alimsiz": true ile eklenir.
 Aynı kayıt ikinci kez verilirse eklenmez. Betik sonunda ne eklediğini ve neyi atladığını yazar.
 """
 import json, re, sys, os, collections, argparse
@@ -179,11 +180,11 @@ def main():
                 atlanan.append((y, 'adet sermayeden büyük')); continue
             rec = T.get(s)
             if not rec:
-                if y.get('yon') == 'satis':
+                if y.get('yon') == 'satis' and not y.get('alimsiz'):
                     atlanan.append((y, 'bu kişinin tabloda alımı yok; satışı eklenmez')); continue
                 rec = {'s': s, 'x': []}; T[s] = rec; D['t'].append(rec)
             satis = y.get('yon') == 'satis'
-            if satis and not any(z[1] == kisi and z[2] > 0 for z in rec['x']):
+            if satis and not y.get('alimsiz') and not any(z[1] == kisi and z[2] > 0 for z in rec['x']):
                 atlanan.append((y, 'bu kişinin tabloda alımı yok; satışı eklenmez')); continue
             if satis: q = -q
             if any(z[0] == d and z[1] == kisi and abs(z[2] - q) < 1 for z in rec['x']):
