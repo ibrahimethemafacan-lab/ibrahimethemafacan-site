@@ -33,8 +33,9 @@
       if (!(n > 0)) return;
       var p = document.createElement('p');
       p.className = 'gc-toplam';
-      p.style.cssText = 'font-size:.8rem;color:var(--muted,#6b7280);margin:.2rem 0 .6rem;font-variant-numeric:tabular-nums';
-      p.innerHTML = '24 Ekim 2026\'da yayına girdiğinden bu yana <b style="color:var(--ink,#111);font-weight:700">' + n.toLocaleString('tr-TR') + '</b> ziyaret.';
+      p.style.cssText = 'display:flex;width:-moz-fit-content;width:fit-content;align-items:center;gap:.4rem;font-family:var(--sans,system-ui,sans-serif);font-size:.8rem;line-height:1;color:var(--muted,#6b7280);background:var(--panel,#fff);border:1px solid var(--rule,#d7e0ec);border-radius:999px;padding:.34rem .8rem .34rem .62rem;margin:.2rem 0 .7rem;font-variant-numeric:tabular-nums';
+      p.setAttribute('title', 'Sitenin 24 Ekim 2026\'da yayına girdiği günden bu yana toplam ziyaret (aynı kişinin aynı gün içindeki tekrar açmaları tek sayılır)');
+      p.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--accent,#1a5fff);flex:none"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg><span><span style="color:var(--ink,#111);font-weight:600">' + n.toLocaleString('tr-TR') + '</span> ziyaret · 24 Ekim 2026\'dan bu yana</span>';
       var son = tel.querySelector('p:last-of-type');
       if (son) tel.insertBefore(p, son); else tel.appendChild(p);
     }).catch(function () {});
