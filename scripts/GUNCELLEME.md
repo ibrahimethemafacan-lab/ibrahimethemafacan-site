@@ -177,3 +177,7 @@ Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
 - Kaynak: Matriks ve ForInvest ekonomik takvimleri (TR + ABD, yüksek önem). En az 4–6 hafta ilerisi dolu tutulur.
 - Geride kalan gelişmeler `gundem/akis.json` içinde `tur: kisa` kayıtlarıdır; her birinde tek satırlık `baslik` zorunlu.
 - Değişiklikten sonra: `python3 scripts/gundem.py`
+
+Yatırımcı konferansları: etiketi "Konferans" olan kayıtlar elle eklenir (kaynak: TÜYİD etkinlik takvimi,
+https://www.tuyid.org/tr/etkinlik.php?tur=organizasyon&id=32). Haftalık görev bunlara dokunmaz. Çok günlü
+etkinlikte ilk gün listede görünür, diğer günler `"liste": false` ile yalnızca takvimde işaretlenir.

@@ -1,165 +1,237 @@
 [
- {
-  "tarih": "2026-12-15",
-  "saat": "16:30",
-  "baslik": "ABD üretici enflasyonu (Kasım)",
-  "etiket": "ABD"
- },
- {
-  "tarih": "2026-12-17",
-  "saat": "14:30",
-  "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
-  "etiket": "Türkiye",
-  "url": "/araclar/makro.html#haftalik"
- },
- {
-  "tarih": "2026-12-21",
-  "saat": "10:00",
-  "baslik": "Kapasite kullanım oranı ve tüketici güveni (Aralık)",
-  "etiket": "Türkiye",
-  "not": "Önceki: %74,1 ve 86,8"
- },
- {
-  "tarih": "2026-12-23",
-  "saat": "16:30",
-  "baslik": "ABD PCE enflasyonu (Kasım)",
-  "etiket": "ABD",
-  "not": "Önceki yıllık: %3,8"
- },
- {
-  "tarih": "2026-12-24",
-  "saat": "21:00",
-  "baslik": "Noel arifesi: ABD borsalarında yarım gün",
-  "etiket": "ABD",
-  "not": "Kapanış TSİ 21:00; hafta boyunca işlem hacmi düşük olur"
- },
- {
-  "tarih": "2026-12-25",
-  "baslik": "Noel: ABD borsaları kapalı",
-  "etiket": "ABD",
-  "onemli": true
- },
- {
-  "tarih": "2026-12-30",
-  "saat": "10:00",
-  "baslik": "İşsizlik oranı (Kasım)",
-  "etiket": "Türkiye",
-  "not": "Önceki: %8,3"
- },
- {
-  "tarih": "2026-12-31",
-  "saat": "10:00",
-  "baslik": "Dış ticaret dengesi (Kasım)",
-  "etiket": "Türkiye",
-  "not": "Beklenti: 10,4 milyar $ açık"
- },
- {
-  "tarih": "2027-01-01",
-  "baslik": "Yılbaşı: Borsa İstanbul ve ABD borsaları kapalı",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-01-04",
-  "saat": "10:00",
-  "baslik": "Aralık ayı enflasyonu (TÜFE ve Yİ-ÜFE)",
-  "etiket": "Türkiye",
-  "not": "Kasım: aylık %1,11, yıllık %30,08",
-  "url": "/araclar/makro.html#enflasyon",
-  "onemli": true
- },
- {
-  "tarih": "2027-01-05",
-  "saat": "14:30",
-  "baslik": "Reel efektif döviz kuru (Aralık)",
-  "etiket": "Türkiye",
-  "not": "Önceki: 107,34"
- },
- {
-  "tarih": "2027-01-08",
-  "saat": "10:00",
-  "baslik": "Sanayi üretimi (Kasım)",
-  "etiket": "Türkiye",
-  "not": "Önceki yıllık: %2,6"
- },
- {
-  "tarih": "2027-01-21",
-  "saat": "14:00",
-  "baslik": "TCMB faiz kararı",
-  "etiket": "Türkiye",
-  "not": "Politika faizi: %36",
-  "onemli": true
- },
- {
-  "tarih": "2027-03-08",
-  "baslik": "Ramazan Bayramı arifesi: Borsa İstanbul'da yarım gün",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-03-09",
-  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "not": "9–11 Mart, üç gün"
- },
- {
-  "tarih": "2027-03-10",
-  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "liste": false
- },
- {
-  "tarih": "2027-03-11",
-  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "liste": false
- },
- {
-  "tarih": "2027-04-23",
-  "baslik": "23 Nisan: Borsa İstanbul kapalı",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-05-17",
-  "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "not": "17–19 Mayıs, üç gün; arife ve ilk gün hafta sonuna denk geliyor"
- },
- {
-  "tarih": "2027-05-18",
-  "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "liste": false
- },
- {
-  "tarih": "2027-05-19",
-  "baslik": "Kurban Bayramı ve 19 Mayıs: Borsa İstanbul kapalı",
-  "etiket": "Borsa",
-  "liste": false
- },
- {
-  "tarih": "2027-07-15",
-  "baslik": "15 Temmuz: Borsa İstanbul kapalı",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-08-30",
-  "baslik": "30 Ağustos: Borsa İstanbul kapalı",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-10-11",
-  "baslik": "Borsa İstanbul'da T+1 takasa geçiş için hedeflenen tarih",
-  "etiket": "Borsa",
-  "not": "AB, İngiltere ve İsviçre ile aynı gün",
-  "onemli": true
- },
- {
-  "tarih": "2027-10-28",
-  "baslik": "Cumhuriyet Bayramı arifesi: Borsa İstanbul'da yarım gün",
-  "etiket": "Borsa"
- },
- {
-  "tarih": "2027-10-29",
-  "baslik": "Cumhuriyet Bayramı: Borsa İstanbul kapalı",
-  "etiket": "Borsa"
- }
+  {
+    "tarih": "2026-12-15",
+    "saat": "16:30",
+    "baslik": "ABD üretici enflasyonu (Kasım)",
+    "etiket": "ABD"
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "14:30",
+    "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
+    "etiket": "Türkiye",
+    "url": "/araclar/makro.html#haftalik"
+  },
+  {
+    "tarih": "2026-12-21",
+    "saat": "10:00",
+    "baslik": "Kapasite kullanım oranı ve tüketici güveni (Aralık)",
+    "etiket": "Türkiye",
+    "not": "Önceki: %74,1 ve 86,8"
+  },
+  {
+    "tarih": "2026-12-23",
+    "saat": "16:30",
+    "baslik": "ABD PCE enflasyonu (Kasım)",
+    "etiket": "ABD",
+    "not": "Önceki yıllık: %3,8"
+  },
+  {
+    "tarih": "2026-12-24",
+    "saat": "21:00",
+    "baslik": "Noel arifesi: ABD borsalarında yarım gün",
+    "etiket": "ABD",
+    "not": "Kapanış TSİ 21:00; hafta boyunca işlem hacmi düşük olur"
+  },
+  {
+    "tarih": "2026-12-25",
+    "baslik": "Noel: ABD borsaları kapalı",
+    "etiket": "ABD",
+    "onemli": true
+  },
+  {
+    "tarih": "2026-12-30",
+    "saat": "10:00",
+    "baslik": "İşsizlik oranı (Kasım)",
+    "etiket": "Türkiye",
+    "not": "Önceki: %8,3"
+  },
+  {
+    "tarih": "2026-12-31",
+    "saat": "10:00",
+    "baslik": "Dış ticaret dengesi (Kasım)",
+    "etiket": "Türkiye",
+    "not": "Beklenti: 10,4 milyar $ açık"
+  },
+  {
+    "tarih": "2027-01-01",
+    "baslik": "Yılbaşı: Borsa İstanbul ve ABD borsaları kapalı",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-01-04",
+    "saat": "10:00",
+    "baslik": "Aralık ayı enflasyonu (TÜFE ve Yİ-ÜFE)",
+    "etiket": "Türkiye",
+    "not": "Kasım: aylık %1,11, yıllık %30,08",
+    "url": "/araclar/makro.html#enflasyon",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-01-05",
+    "saat": "14:30",
+    "baslik": "Reel efektif döviz kuru (Aralık)",
+    "etiket": "Türkiye",
+    "not": "Önceki: 107,34"
+  },
+  {
+    "tarih": "2027-01-08",
+    "saat": "10:00",
+    "baslik": "Sanayi üretimi (Kasım)",
+    "etiket": "Türkiye",
+    "not": "Önceki yıllık: %2,6"
+  },
+  {
+    "tarih": "2027-01-11",
+    "baslik": "BofA Securities Türkiye Konferansı (Londra)",
+    "etiket": "Konferans",
+    "not": "11–12 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür"
+  },
+  {
+    "tarih": "2027-01-12",
+    "baslik": "BofA Securities Türkiye Konferansı (Londra)",
+    "etiket": "Konferans",
+    "not": "11–12 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-01-13",
+    "baslik": "BofA Securities Türkiye Konferansı (New York)",
+    "etiket": "Konferans",
+    "not": "13–14 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür"
+  },
+  {
+    "tarih": "2027-01-14",
+    "baslik": "BofA Securities Türkiye Konferansı (New York)",
+    "etiket": "Konferans",
+    "not": "13–14 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-01-21",
+    "saat": "14:00",
+    "baslik": "TCMB faiz kararı",
+    "etiket": "Türkiye",
+    "not": "Politika faizi: %36",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-03-03",
+    "baslik": "J.P. Morgan Gelişen Piyasalar Şirketler Konferansı (Miami)",
+    "etiket": "Konferans",
+    "not": "3–5 Mart · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür"
+  },
+  {
+    "tarih": "2027-03-04",
+    "baslik": "J.P. Morgan Gelişen Piyasalar Şirketler Konferansı (Miami)",
+    "etiket": "Konferans",
+    "not": "3–5 Mart · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-03-05",
+    "baslik": "J.P. Morgan Gelişen Piyasalar Şirketler Konferansı (Miami)",
+    "etiket": "Konferans",
+    "not": "3–5 Mart · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-03-08",
+    "baslik": "Ramazan Bayramı arifesi: Borsa İstanbul'da yarım gün",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-03-09",
+    "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "not": "9–11 Mart, üç gün"
+  },
+  {
+    "tarih": "2027-03-10",
+    "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "liste": false
+  },
+  {
+    "tarih": "2027-03-11",
+    "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "liste": false
+  },
+  {
+    "tarih": "2027-04-08",
+    "baslik": "WOOD & Company EME Konferansı (New York)",
+    "etiket": "Konferans",
+    "not": "8–9 Nisan · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür"
+  },
+  {
+    "tarih": "2027-04-09",
+    "baslik": "WOOD & Company EME Konferansı (New York)",
+    "etiket": "Konferans",
+    "not": "8–9 Nisan · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-04-23",
+    "baslik": "23 Nisan: Borsa İstanbul kapalı",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-05-17",
+    "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "not": "17–19 Mayıs, üç gün; arife ve ilk gün hafta sonuna denk geliyor"
+  },
+  {
+    "tarih": "2027-05-18",
+    "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "liste": false
+  },
+  {
+    "tarih": "2027-05-19",
+    "baslik": "Kurban Bayramı ve 19 Mayıs: Borsa İstanbul kapalı",
+    "etiket": "Borsa",
+    "liste": false
+  },
+  {
+    "tarih": "2027-05-27",
+    "baslik": "Ata Yatırım yatırımcı etkinliği (Londra)",
+    "etiket": "Konferans",
+    "not": "27–28 Mayıs · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür"
+  },
+  {
+    "tarih": "2027-05-28",
+    "baslik": "Ata Yatırım yatırımcı etkinliği (Londra)",
+    "etiket": "Konferans",
+    "not": "27–28 Mayıs · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
+  },
+  {
+    "tarih": "2027-07-15",
+    "baslik": "15 Temmuz: Borsa İstanbul kapalı",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-08-30",
+    "baslik": "30 Ağustos: Borsa İstanbul kapalı",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-10-11",
+    "baslik": "Borsa İstanbul'da T+1 takasa geçiş için hedeflenen tarih",
+    "etiket": "Borsa",
+    "not": "AB, İngiltere ve İsviçre ile aynı gün",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-10-28",
+    "baslik": "Cumhuriyet Bayramı arifesi: Borsa İstanbul'da yarım gün",
+    "etiket": "Borsa"
+  },
+  {
+    "tarih": "2027-10-29",
+    "baslik": "Cumhuriyet Bayramı: Borsa İstanbul kapalı",
+    "etiket": "Borsa"
+  }
 ]
