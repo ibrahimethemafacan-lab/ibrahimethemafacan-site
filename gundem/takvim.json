@@ -1,0 +1,14 @@
+[
+ {"tarih":"2026-12-15","saat":"11:00","baslik":"Kasım ayı bütçe dengesi","etiket":"Türkiye","not":"Önceki ay: 481 milyar TL açık"},
+ {"tarih":"2026-12-15","saat":"16:30","baslik":"ABD üretici enflasyonu (Kasım)","etiket":"ABD"},
+ {"tarih":"2026-12-17","saat":"14:30","baslik":"Haftalık TCMB verileri: yabancı işlemleri ve rezervler","etiket":"Türkiye","url":"/araclar/makro.html#haftalik"},
+ {"tarih":"2026-12-21","saat":"10:00","baslik":"Kapasite kullanım oranı ve tüketici güveni (Aralık)","etiket":"Türkiye","not":"Önceki: %74,1 ve 86,8"},
+ {"tarih":"2026-12-23","saat":"16:30","baslik":"ABD PCE enflasyonu (Kasım)","etiket":"ABD","not":"Önceki yıllık: %3,8"},
+ {"tarih":"2026-12-30","saat":"10:00","baslik":"İşsizlik oranı (Kasım)","etiket":"Türkiye","not":"Önceki: %8,3"},
+ {"tarih":"2026-12-31","saat":"10:00","baslik":"Dış ticaret dengesi (Kasım)","etiket":"Türkiye","not":"Beklenti: 10,4 milyar $ açık"},
+ {"tarih":"2027-01-04","saat":"10:00","baslik":"Aralık ayı enflasyonu (TÜFE ve Yİ-ÜFE)","etiket":"Türkiye","not":"Kasım: aylık %1,11, yıllık %30,08","url":"/araclar/makro.html#enflasyon","onemli":true},
+ {"tarih":"2027-01-05","saat":"14:30","baslik":"Reel efektif döviz kuru (Aralık)","etiket":"Türkiye","not":"Önceki: 107,34"},
+ {"tarih":"2027-01-08","saat":"10:00","baslik":"Sanayi üretimi (Kasım)","etiket":"Türkiye","not":"Önceki yıllık: %2,6"},
+ {"tarih":"2027-01-21","saat":"14:00","baslik":"TCMB faiz kararı","etiket":"Türkiye","not":"Politika faizi: %36","onemli":true},
+ {"tarih":"2027-10-11","baslik":"Borsa İstanbul'da T+1 takasa geçiş için hedeflenen tarih","etiket":"Borsa","not":"AB, İngiltere ve İsviçre ile aynı gün","onemli":true}
+]
