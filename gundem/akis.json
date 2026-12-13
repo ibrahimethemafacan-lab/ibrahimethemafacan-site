@@ -2,11 +2,17 @@
   {
     "tarih": "2026-12-10",
     "tur": "kisa",
+    "etiket": "Makro",
+    "metin": "Yabancılar hisse senedinde 456,6 milyon $'lık satış yaptı; üst üste 3.haftalık çıkış, toplam 836 milyon $ oldu.<br>*DİBS'te 633,9 milyon $'lık çıkış.<br>*Brüt rezervler 3,6 milyar $ artışla 140,2 milyar $'a yükseldi."
+  },
+  {
+    "tarih": "2026-12-09",
+    "tur": "kisa",
     "etiket": "Dünya",
     "metin": "FED, beklentilere paralel olarak politika faizini oybirliği ile 25 baz puan artırdı.<br>*Kevin Warsh, bugünkü toplantıya kadar görülen eğilimlerin, daha fazla adım atılması gerektiğini gösterdiğini söyledi."
   },
   {
-    "tarih": "2026-12-10",
+    "tarih": "2026-12-09",
     "tur": "kisa",
     "etiket": "Piyasa",
     "metin": "Borsa İstanbul, 05/05/2025'te takas süresinin T+1 olarak kısaltılması için değerlendirme sürecini başlatmıştı.<br>*AB, İngiltere ve İsviçre'nin 18/11/2024'te T+1'e geçiş için hedeflediği 11/10/2027 tarihine Borsa İstanbul'un da yetişmesi amaçlanıyor."
