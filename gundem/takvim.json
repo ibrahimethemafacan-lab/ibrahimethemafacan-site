@@ -90,10 +90,76 @@
   "onemli": true
  },
  {
+  "tarih": "2027-03-08",
+  "baslik": "Ramazan Bayramı arifesi: Borsa İstanbul'da yarım gün",
+  "etiket": "Borsa"
+ },
+ {
+  "tarih": "2027-03-09",
+  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "not": "9–11 Mart, üç gün"
+ },
+ {
+  "tarih": "2027-03-10",
+  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "liste": false
+ },
+ {
+  "tarih": "2027-03-11",
+  "baslik": "Ramazan Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "liste": false
+ },
+ {
+  "tarih": "2027-04-23",
+  "baslik": "23 Nisan: Borsa İstanbul kapalı",
+  "etiket": "Borsa"
+ },
+ {
+  "tarih": "2027-05-17",
+  "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "not": "17–19 Mayıs, üç gün; arife ve ilk gün hafta sonuna denk geliyor"
+ },
+ {
+  "tarih": "2027-05-18",
+  "baslik": "Kurban Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "liste": false
+ },
+ {
+  "tarih": "2027-05-19",
+  "baslik": "Kurban Bayramı ve 19 Mayıs: Borsa İstanbul kapalı",
+  "etiket": "Borsa",
+  "liste": false
+ },
+ {
+  "tarih": "2027-07-15",
+  "baslik": "15 Temmuz: Borsa İstanbul kapalı",
+  "etiket": "Borsa"
+ },
+ {
+  "tarih": "2027-08-30",
+  "baslik": "30 Ağustos: Borsa İstanbul kapalı",
+  "etiket": "Borsa"
+ },
+ {
   "tarih": "2027-10-11",
   "baslik": "Borsa İstanbul'da T+1 takasa geçiş için hedeflenen tarih",
   "etiket": "Borsa",
   "not": "AB, İngiltere ve İsviçre ile aynı gün",
   "onemli": true
+ },
+ {
+  "tarih": "2027-10-28",
+  "baslik": "Cumhuriyet Bayramı arifesi: Borsa İstanbul'da yarım gün",
+  "etiket": "Borsa"
+ },
+ {
+  "tarih": "2027-10-29",
+  "baslik": "Cumhuriyet Bayramı: Borsa İstanbul kapalı",
+  "etiket": "Borsa"
  }
 ]

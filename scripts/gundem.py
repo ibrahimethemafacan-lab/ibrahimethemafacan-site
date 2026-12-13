@@ -8,6 +8,7 @@ Tek veri kaynağı: gundem/akis.json (en yeni en üstte). Her öğe:
 
 İkinci kaynak: gundem/takvim.json (önümüzdeki gelişmeler). Her öğe:
   {"tarih": "2027-01-21", "saat": "14:00", "baslik": "…", "etiket": "Türkiye", "not": "…", "url": "…", "onemli": true}
+  "liste": false verilirse kayıt yalnızca takvim ızgarasında görünür, listede görünmez (çok günlü tatillerin 2. ve 3. günleri).
   Tarihi geçen takvim kayıtları sayfada kendiliğinden gizlenir; sonucu akis.json'a kısa haber olarak eklenir.
 
 Çalıştırınca:
@@ -83,7 +84,7 @@ JS_ORTAK = ('var AY=' + json.dumps(AYLAR, ensure_ascii=False) + ',AYK=' + json.d
             'return \'<li class="tk-r\'+(e.onemli?" tk-on":"")+\'"><div class="tk-d"><b>\'+(+e.tarih.slice(8))+"</b><span>"+AYK[+e.tarih.slice(5,7)-1]+y+"</span></div>"'
             '+\'<div class="tk-b"><p class="tk-t">\'+(e.url?\'<a href="\'+e.url+\'">\'+esc(e.baslik)+"</a>":esc(e.baslik))+\'</p><p class="tk-a">\'+esc(alt)+"</p></div>"'
             '+\'<span class="tk-e">\'+esc(e.etiket)+"</span></li>";}'
-            'function onumuzde(T,n){var L=T.filter(function(e){return e.tarih>=BS;}).sort(function(a,b){return a.tarih<b.tarih?-1:a.tarih>b.tarih?1:(a.saat||"")<(b.saat||"")?-1:1;});'
+            'function onumuzde(T,n){var L=T.filter(function(e){return e.tarih>=BS&&e.liste!==false;}).sort(function(a,b){return a.tarih<b.tarih?-1:a.tarih>b.tarih?1:(a.saat||"")<(b.saat||"")?-1:1;});'
             'if(n)L=L.slice(0,n);var h="",son=null;L.forEach(function(e){var g=grup(e.tarih);if(!n&&g!==son){if(son)h+="</ul>";h+=\'<h3 class="tk-g">\'+g+\'</h3><ul class="tk-l">\';son=g;}h+=satir(e);});'
             'if(!n&&son)h+="</ul>";return h||\'<p class="tk-bos">Yakın tarihli kayıt yok.</p>\';}'
             # takvim ızgarası
