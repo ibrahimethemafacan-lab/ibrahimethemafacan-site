@@ -92,6 +92,7 @@ JS_ORTAK = ('var AY=' + json.dumps(AYLAR, ensure_ascii=False) + ',AYK=' + json.d
             'function takvimKur(R,T,A,sec){var G={};T.forEach(function(e){if(e.tarih>=BS)(G[e.tarih]=G[e.tarih]||[]).push({t:"g",b:e.baslik,a:e.saat||"",u:e.url||""});});'
             'A.forEach(function(x){(G[x.tarih]=G[x.tarih]||[]).push({t:x.tur==="yazi"?"y":"o",b:x.baslik,a:"",u:x.url||""});});'
             'var aylar=Object.keys(G).map(function(d){return d.slice(0,7);}).concat([BS.slice(0,7)]).filter(function(v,i,a){return a.indexOf(v)===i;}).sort(),ay=BS.slice(0,7),gun=null;'
+            '(function(){var t=[],k=aylar[0],z=aylar[aylar.length-1];for(;k<=z;k=ayIleri(k))t.push(k);aylar=t;})();'
             'var q=location.hash.slice(1);if(sec&&G[q]){gun=q;ay=q.slice(0,7);}'
             'function ciz(){var y=+ay.slice(0,4),m=+ay.slice(5,7);R.querySelector(".ct").textContent=AY[m-1]+" "+y;var i=aylar.indexOf(ay);'
             'R.querySelector(".cp").disabled=i<=0;R.querySelector(".cn").disabled=i>=aylar.length-1;'
