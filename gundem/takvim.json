@@ -13,6 +13,12 @@
     "onemli": true
   },
   {
+    "tarih": "2026-12-14",
+    "baslik": "Trump–Şi Cinping görüşmesi (Miami)",
+    "etiket": "Dünya",
+    "not": "14–15 Aralık · G20 zirvesi kapsamında · İki liderin bu yılki dördüncü görüşmesi"
+  },
+  {
     "tarih": "2026-12-15",
     "baslik": "Miami'de G20 Liderler Zirvesi",
     "etiket": "Dünya",
@@ -25,6 +31,13 @@
     "etiket": "Türkiye",
     "not": "14–15 Aralık · G20 zirvesi kapsamında · Gündem: S-400'ler, F-35 programına dönüş ve ABD yaptırımları",
     "onemli": true,
+    "liste": false
+  },
+  {
+    "tarih": "2026-12-15",
+    "baslik": "Trump–Şi Cinping görüşmesi (Miami)",
+    "etiket": "Dünya",
+    "not": "14–15 Aralık · G20 zirvesi kapsamında · İki liderin bu yılki dördüncü görüşmesi",
     "liste": false
   },
   {
