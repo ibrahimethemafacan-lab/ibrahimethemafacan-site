@@ -181,3 +181,9 @@ Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
 Yatırımcı konferansları: etiketi "Konferans" olan kayıtlar elle eklenir (kaynak: TÜYİD etkinlik takvimi,
 https://www.tuyid.org/tr/etkinlik.php?tur=organizasyon&id=32). Haftalık görev bunlara dokunmaz. Çok günlü
 etkinlikte ilk gün listede görünür, diğer günler `"liste": false` ile yalnızca takvimde işaretlenir.
+
+Takvime önce öner, sonra ekle: Olağan veri takvimi (enflasyon, faiz kararları, işsizlik vb.) ve borsa tatilleri
+dışındaki her şey (yatırımcı konferansları, zirveler, liderler görüşmeleri, endeks değişiklikleri, mevzuat
+tarihleri gibi) takvime doğrudan EKLENMEZ. Önce kullanıcıya tarih, başlık ve kaynakla önerilir; onay verirse
+eklenip yayına alınır. Haftalık görev de böyle bir gelişme bulursa eklemez, özet mesajında "Önerilenler"
+başlığıyla sıralar.
