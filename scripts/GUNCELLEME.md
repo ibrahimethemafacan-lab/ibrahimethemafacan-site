@@ -201,3 +201,11 @@ Eklenmezse grafikte BIST çizgisi son çeyrekte eksik kalır, sayfa bozulmaz.
 
 Okuma uyarısı sayfada durmalı: endeks nominaldir; 2023 yıl sonundan itibaren TMS 29 uygulanır ve MKK geçmişi
 yeniden hesaplamaz. Reel (TÜFE'ye bölünmüş) seri eklenmez. Çerçeve Tankut Taner Çelik'in yazısından alınmıştır (sayfada atıf var).
+
+Merkez bankası faiz kararları: FED, TCMB, Avrupa Merkez Bankası (ECB), İngiltere Merkez Bankası (BoE) ve Japonya
+Merkez Bankası (BoJ) faiz kararı günleri takvimde mutlaka bulunur (etiket: FED "ABD", TCMB "Türkiye", diğerleri
+"Dünya"; hepsi `"onemli": true`). `not` alanına mevcut faiz ve beklenti yazılır: "Politika faizi: %4,00 · Beklenti:
+25 baz puan artışla %4,25". Beklenti toplantıdan önceki hafta WebSearch ile güncel haberlerden (AA, Bloomberg HT,
+Reuters anketi, piyasa fiyatlaması) alınır; ekonomistlerle piyasa ayrışıyorsa ikisi de yazılır. Beklenti henüz
+oluşmadıysa yalnızca mevcut faiz yazılır, toplantı haftasında not güncellenir. BoJ sabit saatte açıklamaz; saat yazılmaz.
+Bu kayıtlar olağan takvim sayılır, öneri beklemeden eklenir.

@@ -46,6 +46,29 @@
     "url": "/araclar/makro.html#haftalik"
   },
   {
+    "tarih": "2026-12-17",
+    "saat": "15:00",
+    "baslik": "İngiltere Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Politika faizi: %4,00 · Piyasa 25 baz puan artışı (%4,25) fiyatlıyor, ekonomistler bölünmüş",
+    "onemli": true
+  },
+  {
+    "tarih": "2026-12-17",
+    "saat": "16:15",
+    "baslik": "Avrupa Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Mevduat faizi: %2,50 · Beklenti: 25 baz puan artışla %2,75",
+    "onemli": true
+  },
+  {
+    "tarih": "2026-12-18",
+    "baslik": "Japonya Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Politika faizi: %1,25 · Beklenti: 25 baz puan artışla %1,50",
+    "onemli": true
+  },
+  {
     "tarih": "2026-12-21",
     "saat": "10:00",
     "baslik": "Kapasite kullanım oranı ve tüketici güveni (Aralık)",
