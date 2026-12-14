@@ -86,14 +86,13 @@ ticari gayrimenkul `bie_tgfe` (üç aylık), satışlar `bie_akonutsat1..4` (TÜ
 `gundem/akis.json` en başa `{"tarih","tur":"kisa","etiket","metin"(HTML), "ek"(isteğe bağlı HTML)}` ekle, `python3 scripts/gundem.py`, commit.
 Kullanıcının metnini aynen koy; yalnızca yazım hatası düzelt.
 
-## Makro: kart harcamaları (`araclar/makro.html`, `var KK` ve `var KA`) — cuma, haftalık TCMB güncellemesiyle birlikte
-`python3 scripts/kart_build.py` iki değişkeni de üretir; elle düzenleme yok.
-1. EVDS `bie_kkhartut` (haftalık, cuma tarihli, bin TL): `TP.KKHARTUT.KT1` (toplam), `KT2`–`KT26`, `KT49` (diğer), `KT50`, `KT51`.
-   `get_series_data` tek çağrıda `-` ile ayrılmış 10 seri alır. Yeni haftaları `scripts/data/kart_haftalik.json` içine ekle:
-   `dates` listesine ISO tarih, her `KTn` listesine aynı sıradaki değer (liste uzunlukları eşit kalmalı).
-2. Yeni ay TÜFE'si açıklandıysa `scripts/data/tufe.json` içine `"YYYY-AA": endeks` ekle (`TP.TUKFIY2025.GENEL`).
-3. `python3 scripts/kart_build.py` çalıştır; çıktıdaki son tarih ve aylık aralık beklenenle uyuşmalı.
-KK: son 4 hafta / 52 hafta önceki 4 hafta, nominal. KA: son 12 tam ay, haftalık tutar yedi güne eşit dağıtılıp takvim ayına toplanır, yıllık TÜFE ile arındırılır.
+## Makro: kart harcamaları ve işlem adedi (`araclar/makro.html`, `var KK`, `var KA`, `var KD`) — otomatik
+`.github/workflows/kart-haftalik.yml` perşembe 15:17 ve cuma 10:17 çalışır: `scripts/kart_cek.py` EVDS'den
+`bie_kkhartut` (tutar, `scripts/data/kart_haftalik.json`), `bie_kkislade` (işlem adedi, `scripts/data/kart_adet.json`)
+ve TÜFE'yi (`scripts/data/tufe.json`) çeker; `scripts/kart_build.py` üç değişkeni üretir. Elle iş yok.
+Elle çalıştırmak gerekirse: `EVDS_KEY=... python3 scripts/kart_cek.py && python3 scripts/kart_build.py`.
+KK: son 4 hafta / 52 hafta önceki 4 hafta, nominal. KA: son 12 tam ay, haftalık tutar yedi güne eşit dağıtılıp takvim ayına toplanır,
+yıllık TÜFE ile arındırılır. KD: işlem adedi (son 4 hafta ve yılbaşından), ortalama sepet (tutar / adet) ve sektör başına 4 haftalık seri.
 
 ## Makro: aylık seriler (`araclar/makro.html`, `var D`) — elle; ayın 15'i ve son haftası kontrol
 Otomatik betik bunlara dokunmaz. EVDS'de "Bitiş" tarihi sayfadaki son aydan yeniyse güncelle; pencere uzunluğunu koru (baştan bir ay düş).

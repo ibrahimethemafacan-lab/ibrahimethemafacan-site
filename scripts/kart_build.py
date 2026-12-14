@@ -2,6 +2,8 @@
 """Makro sayfasındaki kart harcamaları verisini üretir (var KK ve var KA).
 
 Girdi: scripts/data/kart_haftalik.json (EVDS bie_kkhartut, cuma tarihli haftalık, bin TL; dates + KT1..KT51)
+       scripts/data/kart_adet.json (EVDS bie_kkislade, işlem adedi; dates + KA1..KA51) → `var KD=...;`
+       İkisini ve TÜFE'yi scripts/kart_cek.py EVDS'den çeker.
        scripts/data/tufe.json (TP.TUKFIY2025.GENEL, "YYYY-AA": endeks)
 Çıktı: araclar/makro.html içindeki `var KK=...;` (son 4 hafta ve yıl başından beri yıllık değişim; reel 4 haftalık ortalama seri) ve
        `var KA=...;` (son 12 tam ay, aylık reel yıllık değişim) satırları.
@@ -87,11 +89,33 @@ def reel(k):
 tot = son4(1)[0]
 KA = {"m": hedef, "t": reel(1),
       "s": sorted([[N[k], round(son4(k)[0] / tot * 100, 1), reel(k)] for k in N], key=lambda r: -r[1])}
+# --- KD: işlem adedi (bie_kkislade). Sektör bazında adet, yıllık değişim, ortalama sepet ve 4 haftalık ortalama seri
+AD = json.load(open(R + '/scripts/data/kart_adet.json'))
+assert AD['dates'] == H['dates'], 'kart_adet.json ile kart_haftalik.json tarihleri aynı olmalı (scripts/kart_cek.py ikisini birlikte çeker)'
+def atop(k, n, kay=52):   # son n hafta ve kay hafta önceki n haftanın işlem adedi, milyon
+    v = AD['KA%d' % k]
+    return sum(v[-n:]) / 1e6, sum(v[-n - kay:len(v) - kay]) / 1e6
+def asatir(n, kay):
+    r = []
+    for k, ad, tip in [(k, N[k], "") for k in N] + [(1, "Toplam", "t"), (50, "İnternetten alışveriş", "i")]:
+        a, ag = atop(k, n, kay); t, tg = top(k, n, kay)
+        r.append([ad, round(a, 2), round(ag, 2), round(t, 2), round(tg, 2), tip])
+    return r
+def adonem(n, kay, kkp):
+    return {"bas": kkp["bas"], "a": kkp["a"], "o": kkp["o"], "enf": kkp["enf"], "enfEt": kkp["enfEt"], "r": asatir(n, kay)}
+def adet4(k):
+    v = AD['KA%d' % k]
+    return [round(sum(v[i - 3:i + 1]) / 4 / 1e6, 2 if max(v) < 5e6 else 1) for i in range(3, len(v))]
+KD = {"d": tr(dates[-1]), "yil": yil,
+      "p": {"yy": adonem(4, 52, KK["p"]["yy"]), "y": adonem(ny, 52, KK["p"]["y"])},
+      "seri": {"d": [d.isoformat() for d in dates[3:]],
+               "s": dict([(N[k], adet4(k)) for k in N] + [("Toplam", adet4(1)), ("İnternetten alışveriş", adet4(50))])}}
 p = R + '/araclar/makro.html'; s = open(p, encoding='utf-8').read()
 js = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
-for nm, o in (('KK', KK), ('KA', KA)):
+for nm, o in (('KK', KK), ('KA', KA), ('KD', KD)):
     s, n = re.subn(r'var %s=\{.*?\};\n' % nm, lambda _: 'var %s=%s;\n' % (nm, js(o)), s, count=1, flags=re.S)
     assert n == 1, nm + ' satırı bulunamadı'
 open(p, 'w', encoding='utf-8').write(s)
 print('KK', KK['d'], 'yıllık enf', KK['p']['yy']['enf'], 'seri', len(KK['seri']['t']), KK['seri']['t'][-1], KK['seri']['c'][-1], '| KA', hedef[0], '→', hedef[-1], 'toplam reel', KA['t'])
+Ty=[r for r in KD['p']['yy']['r'] if r[5]=='t'][0]; print('KD toplam adet son 4 hafta', Ty[1], 'mn, geçen yıl', Ty[2], '| sepet', round(Ty[3]*1000/Ty[1]), 'TL')
 for r in KA['s']: print(f"  {r[0]:32s} pay {r[1]:5.1f}  {min(r[2]):6.1f} … {max(r[2]):6.1f}  son {r[2][-1]:6.1f}")

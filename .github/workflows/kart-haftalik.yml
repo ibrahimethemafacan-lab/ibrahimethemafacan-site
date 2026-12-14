@@ -1,0 +1,29 @@
+name: Kart harcamaları ve işlem adedi
+on:
+  schedule:
+    - cron: "17 12 * * 4"   # perşembe 15:17 TR (TCMB haftalık verileriyle)
+    - cron: "17 7 * * 5"    # cuma 10:17 TR, veri geç gelirse ikinci deneme
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: kart-haftalik
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: EVDS'den çek
+        env:
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python3 scripts/kart_cek.py | tee sonuc.txt
+      - name: Grafik verisini üret
+        run: python3 scripts/kart_build.py | head -3
+      - name: Yayınla
+        run: |
+          git config user.name "kart-bot"
+          git config user.email "noreply@ibrahimethemafacan.com"
+          git add araclar/makro.html scripts/data/kart_haftalik.json scripts/data/kart_adet.json scripts/data/tufe.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Makro: kart harcamaları ve işlem adedi (otomatik) — $(head -1 sonuc.txt)"
+          git pull --rebase origin main
+          git push origin main
