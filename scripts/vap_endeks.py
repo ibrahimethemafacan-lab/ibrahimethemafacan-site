@@ -3,6 +3,7 @@
 
 - Kaynak: VAP'ın herkese açık "KAP Nominal Endeks" (kâr) ve "KAP Ciro Endeks" panoları. 2016/4Ç = 100, yılda dört kez güncellenir.
 - Kırılımlar: ana endeks, sınai, mali (yalnızca kâr), hizmetler, teknoloji.
+- 'tufe' alanı (çeyrek sonu TÜFE endeksi) korunur; yeni çeyrek veriler/enflasyon.json'daki aylık değişimlerle zincirlenir.
 - 'bist' alanı (BIST 100 Getiri Endeksi çeyrek sonu kapanışları) bu betikle çekilmez; dosyadaki değerler korunur.
   Yeni çeyrek gelince scripts/GUNCELLEME.md'deki adımla elle eklenir.
 Kullanım: python3 scripts/vap_endeks.py   (DEGISTI / GUNCEL yazar)
@@ -54,6 +55,27 @@ def cek():
     return res
 
 
+def tufe_tamamla(donem, tufe):
+    """Çeyrek sonu TÜFE endeksi (2003=100 zinciri). Eksik çeyreği, bir önceki çeyreğin değerini
+    veriler/enflasyon.json'daki aylık değişimlerle zincirleyerek tamamlar; ay eksikse dokunmaz."""
+    try:
+        enf = {r['a']: r['m'] for r in json.load(open(os.path.join(ROOT, 'veriler', 'enflasyon.json'), encoding='utf-8'))['ay']}
+    except Exception:
+        return tufe
+    for i, d in enumerate(donem):
+        if d in tufe or i == 0 or donem[i - 1] not in tufe:
+            continue
+        y, c = int(d[:4]), int(d[5:])
+        aylar = ['%d-%02d' % (y, m) for m in range(3 * c - 2, 3 * c + 1)]
+        if any(enf.get(a) is None for a in aylar):
+            continue
+        x = tufe[donem[i - 1]]
+        for a in aylar:
+            x *= 1 + enf[a] / 100
+        tufe[d] = round(x, 2)
+    return tufe
+
+
 def main():
     res = cek()
     donem, kar = res['kar']; donem2, ciro = res['ciro']
@@ -64,8 +86,8 @@ def main():
     eski = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
     if eski.get('donem') and len(donem) < len(eski['donem']):
         raise SystemExit('Yeni veri eskisinden kısa; dosya değiştirilmedi')
-    yeni = {'donem': donem, 'kar': kar, 'ciro': ciro, 'bist': eski.get('bist', {})}
-    if all(eski.get(k) == yeni[k] for k in ('donem', 'kar', 'ciro')):
+    yeni = {'donem': donem, 'kar': kar, 'ciro': ciro, 'bist': eski.get('bist', {}), 'tufe': tufe_tamamla(donem, dict(eski.get('tufe', {})))}
+    if all(eski.get(k) == yeni[k] for k in ('donem', 'kar', 'ciro', 'tufe')):
         print('GUNCEL', donem[-1]); return
     yeni['guncel'] = datetime.date.today().isoformat()
     json.dump(yeni, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

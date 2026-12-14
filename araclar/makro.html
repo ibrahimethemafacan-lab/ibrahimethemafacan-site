@@ -335,11 +335,11 @@
     <section class="grp" id="karlar">
       <div class="gh-row"><h2 class="gh">Şirket kârları</h2></div>
       <div class="hf-top"><p class="hf-et">MKK Kâr ve Ciro Endeksi · <span id="kr-don"></span></p><div class="kpi" id="kr-kpi"></div></div>
-      <p class="kr-uyari"><b>Okurken dikkat:</b> Endeks nominaldir, enflasyondan arındırılmamıştır. Ayrıca 2023 yıl sonundan itibaren şirketler enflasyon muhasebesi (TMS 29) uyguluyor; MKK geçmiş değerleri yeniden hesaplamadığı için 2023 sonu öncesi ile sonrası aynı ölçüyle ölçülmüş değildir. Bankalar ve farklı muhasebe düzenlemelerine tabi şirketler bu geçişin dışındadır. Grafiklerdeki kesikli çizgi geçişi gösterir.</p>
-      <figure class="chart" id="kr-ana"><figcaption>Şirket kârları ve borsa getirisi, 2021 sonu = 100</figcaption><p class="hf-n" id="kr-ana-not"></p><div class="lg"></div><div class="plot"></div></figure>
-      <figure class="chart" id="kr-yil"><figcaption>Kâr ve ciro endeksinin yıllık değişimi, %</figcaption><p class="hf-n" id="kr-yil-not"></p><div class="lg"></div><div class="plot"></div></figure>
-      <figure class="chart" id="kr-sek"><figcaption>Sektörlere göre kâr: son bir yılda ne değişti?</figcaption><p class="hf-n" id="kr-sek-not"></p><div class="yt-bars" id="kr-bars"></div></figure>
-      <p class="calc-note">MKK Kâr Endeksi, Borsa İstanbul şirketlerinin KAP'ta yayımladığı finansal tablolardan hesaplanır: her çeyrekte geriye dönük son 12 ayın net kârları toplanır (konsolide tablolarda ana ortaklık payı), 2016 sonu 100 kabul edilir. Ciro Endeksi aynı yöntemle hasılattan hesaplanır ve mali sektörü içermez. Endeksler yılda dört kez güncellenir. BIST 100 Getiri Endeksi çeyrek sonu kapanışlarıyla gösterilmiştir. Burada yer alan bilgiler yatırım tavsiyesi değildir. Kaynak: MKK Veri Analiz Platformu (vap.org.tr), Borsa İstanbul.<span id="kr-guncel"></span></p>
+      <p class="kr-uyari"><b>Okurken dikkat:</b> MKK endeksleri nominal yayımlar; bu sayfadaki rakamlar TÜFE ile enflasyondan arındırılmıştır. Yine de 2023 sonu öncesi ile sonrası aynı ölçü değildir: şirketler 2023 yıl sonundan itibaren enflasyon muhasebesi (TMS 29) uyguluyor ve MKK geçmiş değerleri yeniden hesaplamıyor. Öncesindeki kârlar tarihsel maliyetle ölçüldüğü için TÜFE'ye bölmek bu farkı gidermez. Bankalar ve farklı muhasebe düzenlemelerine tabi şirketler bu geçişin dışındadır. Grafiklerdeki kesikli çizgi geçişi gösterir.</p>
+      <figure class="chart" id="kr-ana"><figcaption>Enflasyon düşülünce: şirket kârları ve borsa getirisi, 2021 sonu = 100</figcaption><p class="hf-n" id="kr-ana-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <figure class="chart" id="kr-yil"><figcaption>Kâr ve ciro endeksinin reel yıllık değişimi, %</figcaption><p class="hf-n" id="kr-yil-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <figure class="chart" id="kr-sek"><figcaption>Sektörlere göre reel kâr: son bir yılda ne değişti?</figcaption><p class="hf-n" id="kr-sek-not"></p><div class="yt-bars" id="kr-bars"></div></figure>
+      <p class="calc-note">MKK Kâr Endeksi, Borsa İstanbul şirketlerinin KAP'ta yayımladığı finansal tablolardan hesaplanır: her çeyrekte geriye dönük son 12 ayın net kârları toplanır (konsolide tablolarda ana ortaklık payı), 2016 sonu 100 kabul edilir. Ciro Endeksi aynı yöntemle hasılattan hesaplanır ve mali sektörü içermez. Endeksler yılda dört kez güncellenir. Reel değerler, nominal endeksin ilgili çeyrek sonundaki TÜFE'ye (TÜİK) bölünmesiyle bulunur; BIST 100 Getiri Endeksi çeyrek sonu kapanışlarıyla ve aynı yöntemle arındırılarak gösterilmiştir. Burada yer alan bilgiler yatırım tavsiyesi değildir. Kaynak: MKK Veri Analiz Platformu (vap.org.tr), Borsa İstanbul, TÜİK.<span id="kr-guncel"></span></p>
       <p class="calc-note">Bu sayfa hazırlanırken Tankut Taner Çelik'in <a href="https://medium.com/@dzctzbt/borsa-i%CC%87stanbulun-karlar%C4%B1-ger%C3%A7ekten-ne-kadar-d%C3%BC%C5%9Ft%C3%BC-b239ff341452" target="_blank" rel="noopener">"Borsa İstanbul'un kârları gerçekten ne kadar düştü?"</a> başlıklı yazısı esas alınmıştır.</p>
     </section>
 
@@ -724,7 +724,7 @@
       var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
     })();
 
-    /* ---- şirket kârları (MKK Kâr ve Ciro Endeksi) ---- */
+    /* ---- şirket kârları (MKK Kâr ve Ciro Endeksi, TÜFE ile arındırılmış) ---- */
     (function(){
       var NS='http://www.w3.org/2000/svg',J=null,MAVI='#1A5FFF',SARI='#F2A20C',LACI='#0E3A8C',GRI='#B8C2D6';
       function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
@@ -732,7 +732,9 @@
       function yuz(v,d){return (v<0?'−':'+')+'%'+f(Math.abs(v),d==null?1:d);}
       function donAd(d){var p=d.split('/');return p[0]+' '+p[1]+'. çeyrek';}
       function nice(mn,mx,n){var r=mx-mn||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),e=r/n/st;st*=e>=5?10:e>=2?5:e>=1?2:1;var a=Math.floor(mn/st)*st,b=Math.ceil(mx/st)*st,t=[];for(var v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t;}
-      function yy(A,i){return i>=4&&A[i-4]?(A[i]/A[i-4]-1)*100:null;}
+      /* reel seri: nominal endeks / (TÜFE / TÜFE 2016 sonu). N: TÜFE'si bilinen son dönemin sırası */
+      function reel(A){var D=J.donem,T=J.tufe,t0=T[D[0]];return A.map(function(v,i){return T[D[i]]?v/(T[D[i]]/t0):null;});}
+      function yy(A,i){return i>=4&&A[i]!=null&&A[i-4]?(A[i]/A[i-4]-1)*100:null;}
       function cerceve(id,n,ys,label,fy){
         var box=document.querySelector('#'+id+' .plot');box.innerHTML='';
         var w=box.clientWidth||680,mob=w<520,h=mob?240:290,m={t:22,r:mob?12:16,b:26,l:mob?36:44};
@@ -745,47 +747,49 @@
         p.svg.appendChild(el('text',{x:x+(sag?5:-5),y:p.m.t+6,'text-anchor':sag?'start':'end',style:'font-weight:700;fill:var(--ink)'},p.mob?'Enf. muhasebesi':'Enflasyon muhasebesi'));}
       function draw(){
         if(!J||document.getElementById('karlar').hidden)return;
-        var D=J.donem,K=J.kar.ana,C=J.ciro.ana,B=J.bist,i0=D.indexOf('2018/4'),ib=D.indexOf('2021/4'),n=D.length-i0;
-        /* 1) kâr endeksi ve BIST 100 getiri, 2021 sonu = 100 */
-        var kr=[],bs=[];for(var i=i0;i<D.length;i++){kr.push(K[i]/K[ib]*100);bs.push(B[D[i]]!=null?B[D[i]]/B['2021/4']*100:null);}
-        var mx=Math.max.apply(null,kr.concat(bs.filter(function(v){return v!=null;})));
-        var p=cerceve('kr-ana',n,nice(0,mx,5),'MKK Kâr Endeksi ve BIST 100 Getiri Endeksi, 2021 sonu 100',function(v){return f(v,0);});
-        for(i=0;i<n;i++){var d=D[i0+i];if(d.slice(5)==='4'&&(!p.mob||(+d.slice(0,4))%2===0))p.svg.appendChild(el('text',{x:p.X(i),y:p.h-8,'text-anchor':'middle'},d.slice(0,4)));}
-        gecis(p,p.X(D.indexOf('2023/4')-i0));
+        var D=J.donem,T=J.tufe,K=reel(J.kar.ana),C=reel(J.ciro.ana),B=J.bist,i0=D.indexOf('2018/4'),ib=D.indexOf('2021/4'),n=D.length-i0;
+        /* 1) reel kâr endeksi ve reel BIST 100 getiri, 2021 sonu = 100 */
+        var kr=[],bs=[];for(var i=i0;i<D.length;i++){var d=D[i];kr.push(K[i]!=null?K[i]/K[ib]*100:null);bs.push(B[d]!=null&&T[d]?B[d]/B['2021/4']/(T[d]/T['2021/4'])*100:null);}
+        var hep=kr.concat(bs).filter(function(v){return v!=null;});
+        var p=cerceve('kr-ana',n,nice(0,Math.max.apply(null,hep),5),'Enflasyondan arındırılmış MKK Kâr Endeksi ve BIST 100 Getiri Endeksi, 2021 sonu 100',function(v){return f(v,0);});
+        for(i=0;i<n;i++){d=D[i0+i];if(d.slice(5)==='4'&&(!p.mob||(+d.slice(0,4))%2===0))p.svg.appendChild(el('text',{x:p.X(i),y:p.h-8,'text-anchor':'middle'},d.slice(0,4)));}
+        p.svg.appendChild(el('line',{x1:p.X(0)-p.bw/2,x2:p.X(n-1)+p.bw/2,y1:p.Y(100),y2:p.Y(100),stroke:'var(--muted)','stroke-width':1}));
+        gecis(p,p.X(D.indexOf('2023/4')-i0),true);
         function cizgi(V,c,wd){var pts=[];V.forEach(function(v,i){if(v!=null)pts.push(p.X(i)+','+p.Y(v));});p.svg.appendChild(el('polyline',{points:pts.join(' '),fill:'none',stroke:c,'stroke-width':wd,'stroke-linejoin':'round','stroke-linecap':'round'}));}
         cizgi(bs,SARI,2.2);cizgi(kr,MAVI,2.6);
-        var sb=-1;bs.forEach(function(v,i){if(v!=null)sb=i;});
-        [[kr,n-1,MAVI],[bs,sb,SARI]].forEach(function(r){if(r[1]<0)return;var v=r[0][r[1]];p.svg.appendChild(el('circle',{cx:p.X(r[1]),cy:p.Y(v),r:4.2,fill:r[2],stroke:'var(--panel)','stroke-width':1.2}));
-          p.svg.appendChild(el('text',{x:p.X(r[1])-7,y:p.Y(v)-8,'text-anchor':'end',style:'font-weight:700;fill:var(--ink)'},f(v,0)));});
-        document.querySelector('#kr-ana .lg').innerHTML='<span><i class="ln" style="background:'+MAVI+'"></i>MKK Kâr Endeksi</span><span><i class="ln" style="background:'+SARI+'"></i>BIST 100 Getiri Endeksi</span>';
-        /* 2) yıllık değişim: yıl sonları + son çeyrek */
-        var S=[];for(i=4;i<D.length;i++){if(D[i].slice(5)==='4'||i===D.length-1)S.push({d:D[i],k:yy(K,i),c:yy(C,i),son:D[i].slice(5)!=='4'});}
+        function son(V){var s=-1;V.forEach(function(v,i){if(v!=null)s=i;});return s;}
+        [[kr,son(kr),MAVI,1],[bs,son(bs),SARI,-1]].forEach(function(r){if(r[1]<0)return;var v=r[0][r[1]];p.svg.appendChild(el('circle',{cx:p.X(r[1]),cy:p.Y(v),r:4.2,fill:r[2],stroke:'var(--panel)','stroke-width':1.2}));
+          p.svg.appendChild(el('text',{x:p.X(r[1])-7,y:p.Y(v)+(r[3]>0?16:-8),'text-anchor':'end',style:'font-weight:700;fill:var(--ink)'},f(v,0)));});
+        document.querySelector('#kr-ana .lg').innerHTML='<span><i class="ln" style="background:'+MAVI+'"></i>Kâr endeksi (reel)</span><span><i class="ln" style="background:'+SARI+'"></i>BIST 100 Getiri Endeksi (reel)</span>';
+        /* 2) reel yıllık değişim: yıl sonları + son çeyrek */
+        var S=[],N=son(K);for(i=4;i<=N;i++){if(D[i].slice(5)==='4'||i===N)S.push({d:D[i],k:yy(K,i),c:yy(C,i),son:D[i].slice(5)!=='4'});}
         var V=[];S.forEach(function(r){V.push(r.k,r.c);});
-        var q=cerceve('kr-yil',S.length,nice(Math.min.apply(null,V.concat([0])),Math.max.apply(null,V),5),'MKK Kâr ve Ciro Endeksi yıllık değişim',function(v){return String(v).replace('-','−');});
+        var q=cerceve('kr-yil',S.length,nice(Math.min.apply(null,V.concat([0])),Math.max.apply(null,V),5),'Enflasyondan arındırılmış kâr ve ciro endeksi, yıllık değişim',function(v){return String(v).replace('-','−');});
         var bw=Math.max(4,q.bw*.34);
         S.forEach(function(r,i){[[r.k,MAVI,-1],[r.c,GRI,1]].forEach(function(z){var v=z[0],y0=q.Y(Math.max(v,0)),y1=q.Y(Math.min(v,0)),x=q.X(i)+z[2]*(bw/2+1);
             q.svg.appendChild(el('rect',{x:x-bw/2,y:y0,width:bw,height:Math.max(1,y1-y0),fill:z[1],rx:2.5,opacity:r.son?.6:1}));
-            if(z[2]<0&&(!q.mob||Math.abs(v)>60||i===S.length-1))q.svg.appendChild(el('text',{x:x,y:v<0?y1+12:y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'+(q.mob?';font-size:9.5px':'')},f(v,0)));});
+            if(z[2]<0&&(!q.mob||Math.abs(v)>25||i===S.length-1))q.svg.appendChild(el('text',{x:x,y:v<0?y1+12:y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'+(q.mob?';font-size:9.5px':'')},f(v,0)));});
           q.svg.appendChild(el('text',{x:q.X(i),y:q.h-8,'text-anchor':'middle'},r.son?(q.mob?r.d.slice(5)+'Ç':r.d+'Ç'):(q.mob?"'"+r.d.slice(2,4):r.d.slice(0,4))));});
         var ig=-1;S.forEach(function(r,i){if(r.d==='2023/4')ig=i;});if(ig>=0)gecis(q,q.X(ig)-q.bw/2,true);
-        document.querySelector('#kr-yil .lg').innerHTML='<span><i style="background:'+MAVI+'"></i>Kâr endeksi</span><span><i style="background:'+GRI+'"></i>Ciro endeksi</span>';
+        document.querySelector('#kr-yil .lg').innerHTML='<span><i style="background:'+MAVI+'"></i>Kâr endeksi (reel)</span><span><i style="background:'+GRI+'"></i>Ciro endeksi (reel)</span>';
       }
       window.KRdraw=draw;
       fetch('/veriler/mkk-endeks.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
-        J=d;var D=d.donem,n=D.length,K=d.kar.ana,C=d.ciro.ana,L=D[n-1],ib=D.indexOf('2021/4');
-        document.getElementById('kr-don').textContent=donAd(L);
+        J=d;var D=d.donem,T=d.tufe||{},K=reel(d.kar.ana),C=reel(d.ciro.ana),N=-1;K.forEach(function(v,i){if(v!=null)N=i;});
+        var L=D[N],ib=D.indexOf('2021/4'),kn=d.kar.ana,cn=d.ciro.ana;
+        document.getElementById('kr-don').textContent=donAd(L)+' · enflasyondan arındırılmış';
         function k(t,v,alt,c){return '<div><span>'+t+'</span><b'+(c?' class="'+c+'"':'')+'>'+v+'</b><span>'+alt+'</span></div>';}
-        var ky=yy(K,n-1),cy=yy(C,n-1),kc=(K[n-1]/K[n-2]-1)*100;
-        document.getElementById('kr-kpi').innerHTML=k('Kâr endeksi, yıllık',yuz(ky),'son 12 ay, bir yıl öncesine göre',ky<0?'neg':'pos')+k('Ciro endeksi, yıllık',yuz(cy),'mali sektör hariç',cy<0?'neg':'pos')+k('Kâr endeksi, çeyreklik',yuz(kc),'bir önceki çeyreğe göre',kc<0?'neg':'pos')+k('Kâr endeksi',f(K[n-1],0),'2016 sonu = 100');
-        var b=d.bist[L],kat=K[n-1]/K[ib];
-        document.getElementById('kr-ana-not').textContent='2021 sonundan '+donAd(L)+' sonuna: kâr endeksi '+f(kat,1)+' katına çıktı'+(b?', BIST 100 Getiri Endeksi '+f(b/d.bist['2021/4'],2)+' katına':'')+'. İkisi de nominal.';
-        var z=0;for(var i=4;i<n;i++){if(yy(K,i)>yy(K,z||4))z=i;}
-        document.getElementById('kr-yil-not').textContent='Her yılın sonu bir önceki yıl sonuyla karşılaştırılır; en sağdaki açık renkli sütunlar '+donAd(L)+' içindir. 2023 değişimi iki ayrı muhasebe düzenini karşılaştırır; 2024 ise aynı düzen içinde ölçülmüştür.';
+        var ky=yy(K,N),cy=yy(C,N),kc=(K[N]/K[N-1]-1)*100,ty=(T[L]/T[D[N-4]]-1)*100;
+        document.getElementById('kr-kpi').innerHTML=k('Kâr endeksi, reel yıllık',yuz(ky),'nominal '+yuz(yy(kn,N))+' · enflasyon %'+f(ty,1),ky<0?'neg':'pos')+k('Ciro endeksi, reel yıllık',yuz(cy),'nominal '+yuz(yy(cn,N))+' · mali sektör hariç',cy<0?'neg':'pos')+k('Kâr endeksi, reel çeyreklik',yuz(kc),'nominal '+yuz((kn[N]/kn[N-1]-1)*100),kc<0?'neg':'pos')+k('Reel kâr, 2021 sonuna göre',yuz((K[N]/K[ib]-1)*100,0),'nominal '+f(kn[N]/kn[ib],1)+' kat · fiyatlar '+f(T[L]/T['2021/4'],1)+' kat',K[N]<K[ib]?'neg':'pos');
+        var b=d.bist[L],br=b?b/d.bist['2021/4']/(T[L]/T['2021/4']):null;
+        document.getElementById('kr-ana-not').textContent='2021 sonundan '+donAd(L)+' sonuna fiyatlar '+f(T[L]/T['2021/4'],1)+' katına çıktı. Enflasyon düşüldüğünde kâr endeksi '+yuz((K[N]/K[ib]-1)*100,0)+(br?', BIST 100 Getiri Endeksi '+yuz((br-1)*100,0):'')+'. Nominal olarak kâr '+f(kn[N]/kn[ib],1)+', borsa '+(b?f(b/d.bist['2021/4'],2):'–')+' katına çıkmıştı.';
+        document.getElementById('kr-yil-not').textContent='Her yılın sonu bir önceki yıl sonuyla karşılaştırılır, enflasyon düşülmüştür; en sağdaki açık renkli sütunlar '+donAd(L)+' içindir. 2023 değişimi iki ayrı muhasebe düzenini karşılaştırır; 2024 ve sonrası aynı düzen içinde ölçülmüştür.';
         var AD=[['ana','Tüm şirketler',LACI],['sinai','Sınai',MAVI],['mali','Mali',MAVI],['hizmet','Hizmetler',MAVI],['tekno','Teknoloji',MAVI]];
-        var R=AD.map(function(a){var A=d.kar[a[0]],Z=d.ciro[a[0]];var mi=0;A.forEach(function(v,i){if(v>A[mi])mi=i;});return {ad:a[1],c:a[2],k:yy(A,n-1),z:Z?yy(Z,n-1):null,zv:mi===n-1?null:(A[n-1]/A[mi]-1)*100,zd:D[mi]};});
+        var R=AD.map(function(a){var A=reel(d.kar[a[0]]),Z=d.ciro[a[0]]?reel(d.ciro[a[0]]):null,mi=0;A.forEach(function(v,i){if(v!=null&&v>A[mi])mi=i;});
+          return {ad:a[1],c:a[2],k:yy(A,N),kn:yy(d.kar[a[0]],N),z:Z?yy(Z,N):null,zv:mi===N?null:(A[N]/A[mi]-1)*100,zd:D[mi]};});
         var mx=Math.max.apply(null,R.map(function(r){return Math.abs(r.k);}));
-        document.getElementById('kr-bars').innerHTML=R.map(function(r){return '<div class="r"><span>'+r.ad+'</span><div class="t"><i style="width:'+(Math.abs(r.k)/mx*100).toFixed(1)+'%;background:'+(r.k<0?SARI:r.c)+'"></i></div><div class="v">Kâr <b>'+yuz(r.k,0)+'</b>'+(r.z!=null?' · Ciro <b>'+yuz(r.z,0)+'</b>':' · ciro endeksi yok')+'<br>'+(r.zv==null?'Kâr endeksi tarihî zirvesinde':Math.abs(r.zv)<1?'Kâr endeksi tarihî zirvesinin hemen altında':'Kâr endeksi zirvesinin (<span style="white-space:nowrap">'+r.zd+'Ç</span>) <b>%'+f(Math.abs(r.zv),0)+'</b> altında')+'</div></div>';}).join('');
-        document.getElementById('kr-sek-not').textContent=donAd(L)+': son 12 ayın kârı, bir yıl önceki son 12 aya göre. Yüksek artışlar düşük bazdan kaynaklanabilir; bu yüzden her sektörün kendi zirvesine uzaklığı da verilmiştir. Sarı çubuk düşüşü gösterir.';
+        document.getElementById('kr-bars').innerHTML=R.map(function(r){return '<div class="r"><span>'+r.ad+'</span><div class="t"><i style="width:'+(Math.abs(r.k)/mx*100).toFixed(1)+'%;background:'+(r.k<0?SARI:r.c)+'"></i></div><div class="v">Reel kâr <b>'+yuz(r.k,0)+'</b> (nominal '+yuz(r.kn,0)+')'+(r.z!=null?' · Reel ciro <b>'+yuz(r.z,0)+'</b>':'')+'<br>'+(r.zv==null?'Reel kâr endeksi zirvesinde':Math.abs(r.zv)<1?'Reel kâr endeksi zirvesinin hemen altında':'Reel zirvesinin (<span style="white-space:nowrap">'+r.zd+'Ç</span>) <b>%'+f(Math.abs(r.zv),0)+'</b> altında')+'</div></div>';}).join('');
+        document.getElementById('kr-sek-not').textContent=donAd(L)+': son 12 ayın kârı, bir yıl önceki son 12 aya göre, enflasyon düşülerek. Yüksek artışlar düşük bazdan kaynaklanabilir; bu yüzden her sektörün kendi reel zirvesine uzaklığı da verilmiştir. Zirveler 2022–2023\'e, yani enflasyon muhasebesi öncesine denk gelir; o dönemin kârları olduğundan yüksek ölçülmüş olabilir. Sarı çubuk düşüşü gösterir.';
         document.getElementById('kr-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.split('-').reverse().join('.')+'.':'';
         draw();
       }).catch(function(){document.getElementById('kr-kpi').innerHTML='<div><span>Endeks verisi şu anda yüklenemedi.</span></div>';});

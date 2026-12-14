@@ -199,8 +199,10 @@ Endeksi'nin o çeyreğin son işlem günü kapanışını `bist` alanına ekleme
 (historicalData, period "m"; mart/haziran/eylül/aralık mumunun kapanışı). Örnek: `"2026/4": 22166.66`.
 Eklenmezse grafikte BIST çizgisi son çeyrekte eksik kalır, sayfa bozulmaz.
 
-Okuma uyarısı sayfada durmalı: endeks nominaldir; 2023 yıl sonundan itibaren TMS 29 uygulanır ve MKK geçmişi
-yeniden hesaplamaz. Reel (TÜFE'ye bölünmüş) seri eklenmez. Çerçeve Tankut Taner Çelik'in yazısından alınmıştır (sayfada atıf var).
+Sayfadaki bütün rakamlar reeldir: nominal endeks çeyrek sonu TÜFE'ye bölünür (`tufe` alanı; betik yeni çeyreği
+`veriler/enflasyon.json`daki aylık değişimlerle kendisi zincirler, elle iş yok). Nominal değerler yalnızca alt satırda
+karşılaştırma için verilir. Okuma uyarısı sayfada durmalı: 2023 yıl sonundan itibaren TMS 29 uygulanır, MKK geçmişi
+yeniden hesaplamaz ve TÜFE'ye bölmek öncesi ile sonrası arasındaki ölçüm farkını gidermez. Çerçeve Tankut Taner Çelik'in yazısından alınmıştır (sayfada atıf var).
 
 Merkez bankası faiz kararları: FED, TCMB, Avrupa Merkez Bankası (ECB), İngiltere Merkez Bankası (BoE) ve Japonya
 Merkez Bankası (BoJ) faiz kararı günleri takvimde mutlaka bulunur (etiket: FED "ABD", TCMB "Türkiye", diğerleri
