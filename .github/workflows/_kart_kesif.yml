@@ -1,0 +1,18 @@
+name: kart-kesif
+on:
+  push:
+    branches: [kart-adet]
+    paths: ['scripts/kart_cek.py', '.github/workflows/_kart_kesif.yml']
+permissions:
+  contents: write
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python3 scripts/kart_cek.py
+      - run: |
+          git config user.name "kesif-bot"; git config user.email "actions@users.noreply.github.com"
+          git add scripts/data && git commit -q -m "kart veri" && git push -q
