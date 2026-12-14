@@ -1,0 +1,10 @@
+name: kesif
+on:
+  push:
+    branches: [kesif-kar]
+jobs:
+  k:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/_kesif.py
