@@ -76,6 +76,26 @@
     #haftalik .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
     :root[data-theme="dark"] #hf-kpi.kpi div,:root[data-theme="dark"] #haftalik .chart{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.35)}
     @media (max-width:640px){#hf-kpi.kpi b{font-size:1.2rem}#hf-kpi.kpi div{padding:.85rem .9rem}#haftalik .chart{padding:1rem 1rem .6rem}}
+    /* şirket kârları sekmesi */
+    #karlar .hf-top{background:none;border:none;padding:0}
+    #karlar .hf-top .hf-et{margin:0 0 .7rem}
+    #kr-kpi.kpi{gap:.8rem;grid-template-columns:repeat(4,1fr)}
+    #kr-kpi.kpi div{background:var(--panel);border:none;border-radius:1.1rem;padding:1rem 1.1rem;box-shadow:0 1px 2px rgba(14,28,54,.05),0 10px 28px rgba(14,28,54,.07)}
+    #kr-kpi.kpi div>span:first-child{font-size:.8rem;color:var(--muted)}
+    #kr-kpi.kpi div>span:last-child{font-size:.76rem;color:var(--muted)}
+    #kr-kpi.kpi b{font-size:1.45rem;font-weight:600;letter-spacing:-.01em;margin:.15rem 0;color:var(--ink)}
+    #kr-kpi.kpi b.neg{color:var(--down)}#kr-kpi.kpi b.pos{color:var(--up)}
+    #karlar .chart{border:none;border-radius:1.25rem;padding:1.25rem 1.25rem .75rem;margin:1.1rem 0;box-shadow:0 1px 2px rgba(14,28,54,.05),0 14px 36px rgba(14,28,54,.08)}
+    #karlar .chart figcaption{font-weight:600;font-size:1rem}
+    #karlar .chart .lg i{border-radius:50%;width:9px;height:9px}
+    #karlar .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
+    #karlar .chart .hf-n{font-family:var(--sans);font-size:.8rem;color:var(--muted);margin:.2rem 0 .5rem}
+    #karlar .kr-uyari{font-family:var(--sans);font-size:.86rem;line-height:1.5;color:var(--ink);background:var(--hf-son);border-radius:.9rem;padding:.8rem 1rem;margin:1.1rem 0}
+    #karlar .kr-uyari b{font-weight:700}
+    #karlar .yt-bars .t{background:none;overflow:visible}
+    #karlar .yt-bars .t i{border-radius:.4rem;min-width:3px}
+    :root[data-theme="dark"] #kr-kpi.kpi div,:root[data-theme="dark"] #karlar .chart{box-shadow:0 0 0 1px rgba(255,255,255,.06),0 14px 36px rgba(0,0,0,.35)}
+    @media (max-width:640px){#kr-kpi.kpi{grid-template-columns:repeat(2,1fr);gap:.8rem .6rem}#kr-kpi.kpi b{font-size:1.2rem}#kr-kpi.kpi div{padding:.85rem .9rem}#karlar .chart{padding:1rem 1rem .6rem}}
     /* yatırımcı sayısı sekmesi */
     #yatirimci .hf-top{background:none;border:none;padding:0}
     #yatirimci .hf-top .hf-et{margin:0 0 .7rem}
@@ -285,7 +305,7 @@
 
     <div class="mk-oz" id="mk-oz" aria-label="Öne çıkan göstergeler"></div>
 
-    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg><span class="tl">Dünya piyasaları</span><span class="ts">Dünya</span></button><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="tl">Haftalık TCMB</span><span class="ts">TCMB</span></button><button type="button" role="tab" data-t="yatirimci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.900 1.900 6.500 5.500M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.800c2 .700 3.200 2.400 3.500 5.200"/></svg><span class="tl">Yatırımcı sayıları</span><span class="ts">Yatırımcı</span></button><button type="button" role="tab" data-t="fonlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.500A9 9 0 0 1 20.500 9H15z"/></svg><span class="tl">Fonlar</span><span class="ts">Fonlar</span></button><button type="button" role="tab" data-t="enflasyon" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/><path d="M3 21h18"/></svg><span class="tl">Enflasyon</span><span class="ts">Enflasyon</span></button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg><span class="tl">Kart harcamaları</span><span class="ts">Kart</span></button></nav>
+    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg><span class="tl">Dünya piyasaları</span><span class="ts">Dünya</span></button><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="tl">Haftalık TCMB</span><span class="ts">TCMB</span></button><button type="button" role="tab" data-t="yatirimci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.900 1.900 6.500 5.500M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.800c2 .700 3.200 2.400 3.500 5.200"/></svg><span class="tl">Yatırımcı sayıları</span><span class="ts">Yatırımcı</span></button><button type="button" role="tab" data-t="karlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20v-6M11 20V9M16 20v-9M21 20V5"/></svg><span class="tl">Şirket kârları</span><span class="ts">Kârlar</span></button><button type="button" role="tab" data-t="fonlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.500A9 9 0 0 1 20.500 9H15z"/></svg><span class="tl">Fonlar</span><span class="ts">Fonlar</span></button><button type="button" role="tab" data-t="enflasyon" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/><path d="M3 21h18"/></svg><span class="tl">Enflasyon</span><span class="ts">Enflasyon</span></button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg><span class="tl">Kart harcamaları</span><span class="ts">Kart</span></button></nav>
 
     <section class="grp" id="haftalik">
       <div class="gh-row"><h2 class="gh">Haftalık TCMB verileri</h2></div>
@@ -310,6 +330,17 @@
       <figure class="chart" id="yt-kars"><figcaption>Hangi varlıkta kaç yatırımcı var?</figcaption><p class="hf-n" id="yt-kars-not"></p><div class="yt-bars" id="yt-bars"></div></figure>
       <figure class="chart" id="yt-yy"><figcaption>Yerli ve yabancı: sayı az, pay büyük</figcaption><p class="hf-n" id="yt-yy-not"></p><div class="yt-bars" id="yt-yyb"></div></figure>
       <p class="calc-note">Bakiyeli yatırımcı: hesabında ilgili varlıktan bakiye bulunan tekil yatırımcı. Bir kişi birden fazla varlıkta sayılabildiği için varlıkların toplamı, toplam yatırımcı sayısından büyüktür. Yerli/yabancı dağılımındaki portföy değeri, Borsa İstanbul'da işlem görebilir (halka açık) payları kapsar. Kaynak: MKK Veri Analiz Platformu (vap.org.tr).<span id="yt-guncel"></span></p>
+    </section>
+
+    <section class="grp" id="karlar">
+      <div class="gh-row"><h2 class="gh">Şirket kârları</h2></div>
+      <div class="hf-top"><p class="hf-et">MKK Kâr ve Ciro Endeksi · <span id="kr-don"></span></p><div class="kpi" id="kr-kpi"></div></div>
+      <p class="kr-uyari"><b>Okurken dikkat:</b> Endeks nominaldir, enflasyondan arındırılmamıştır. Ayrıca 2023 yıl sonundan itibaren şirketler enflasyon muhasebesi (TMS 29) uyguluyor; MKK geçmiş değerleri yeniden hesaplamadığı için 2023 sonu öncesi ile sonrası aynı ölçüyle ölçülmüş değildir. Bankalar ve farklı muhasebe düzenlemelerine tabi şirketler bu geçişin dışındadır. Grafiklerdeki kesikli çizgi geçişi gösterir.</p>
+      <figure class="chart" id="kr-ana"><figcaption>Şirket kârları ve borsa getirisi, 2021 sonu = 100</figcaption><p class="hf-n" id="kr-ana-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <figure class="chart" id="kr-yil"><figcaption>Kâr ve ciro endeksinin yıllık değişimi, %</figcaption><p class="hf-n" id="kr-yil-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <figure class="chart" id="kr-sek"><figcaption>Sektörlere göre kâr: son bir yılda ne değişti?</figcaption><p class="hf-n" id="kr-sek-not"></p><div class="yt-bars" id="kr-bars"></div></figure>
+      <p class="calc-note">MKK Kâr Endeksi, Borsa İstanbul şirketlerinin KAP'ta yayımladığı finansal tablolardan hesaplanır: her çeyrekte geriye dönük son 12 ayın net kârları toplanır (konsolide tablolarda ana ortaklık payı), 2016 sonu 100 kabul edilir. Ciro Endeksi aynı yöntemle hasılattan hesaplanır ve mali sektörü içermez. Endeksler yılda dört kez güncellenir. BIST 100 Getiri Endeksi çeyrek sonu kapanışlarıyla gösterilmiştir. Burada yer alan bilgiler yatırım tavsiyesi değildir. Kaynak: MKK Veri Analiz Platformu (vap.org.tr), Borsa İstanbul.<span id="kr-guncel"></span></p>
+      <p class="calc-note">Bu sayfa hazırlanırken Tankut Taner Çelik'in <a href="https://medium.com/@dzctzbt/borsa-i%CC%87stanbulun-karlar%C4%B1-ger%C3%A7ekten-ne-kadar-d%C3%BC%C5%9Ft%C3%BC-b239ff341452" target="_blank" rel="noopener">"Borsa İstanbul'un kârları gerçekten ne kadar düştü?"</a> başlıklı yazısı esas alınmıştır.</p>
     </section>
 
                     <section class="grp" id="enflasyon">
@@ -693,6 +724,74 @@
       var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
     })();
 
+    /* ---- şirket kârları (MKK Kâr ve Ciro Endeksi) ---- */
+    (function(){
+      var NS='http://www.w3.org/2000/svg',J=null,MAVI='#1A5FFF',SARI='#F2A20C',LACI='#0E3A8C',GRI='#B8C2D6';
+      function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
+      function f(v,d,sg){var s=Math.abs(v).toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});return (v<0?'−':(sg?'+':''))+s;}
+      function yuz(v,d){return (v<0?'−':'+')+'%'+f(Math.abs(v),d==null?1:d);}
+      function donAd(d){var p=d.split('/');return p[0]+' '+p[1]+'. çeyrek';}
+      function nice(mn,mx,n){var r=mx-mn||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),e=r/n/st;st*=e>=5?10:e>=2?5:e>=1?2:1;var a=Math.floor(mn/st)*st,b=Math.ceil(mx/st)*st,t=[];for(var v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t;}
+      function yy(A,i){return i>=4&&A[i-4]?(A[i]/A[i-4]-1)*100:null;}
+      function cerceve(id,n,ys,label,fy){
+        var box=document.querySelector('#'+id+' .plot');box.innerHTML='';
+        var w=box.clientWidth||680,mob=w<520,h=mob?240:290,m={t:22,r:mob?12:16,b:26,l:mob?36:44};
+        var svg=el('svg',{viewBox:'0 0 '+w+' '+h,height:h,role:'img','aria-label':label});box.appendChild(svg);
+        var x0=m.l,x1=w-m.r,bw=(x1-x0)/n,X=function(i){return x0+bw*(i+.5);},lo=ys[0],hi=ys[ys.length-1],Y=function(v){return m.t+(hi-v)/(hi-lo)*(h-m.t-m.b);};
+        ys.forEach(function(v){svg.appendChild(el('line',{x1:x0,x2:x1,y1:Y(v),y2:Y(v),stroke:v===0?'var(--muted)':'var(--rule)','stroke-width':1,'stroke-dasharray':v===0?'':'2 4'}));svg.appendChild(el('text',{x:x0-6,y:Y(v)+4,'text-anchor':'end'},fy(v)));});
+        return {svg:svg,X:X,Y:Y,bw:bw,h:h,m:m,mob:mob,w:w};
+      }
+      function gecis(p,x,sag){p.svg.appendChild(el('line',{x1:x,x2:x,y1:p.m.t-4,y2:p.h-p.m.b,stroke:'var(--muted)','stroke-width':1.2,'stroke-dasharray':'5 4'}));
+        p.svg.appendChild(el('text',{x:x+(sag?5:-5),y:p.m.t+6,'text-anchor':sag?'start':'end',style:'font-weight:700;fill:var(--ink)'},p.mob?'Enf. muhasebesi':'Enflasyon muhasebesi'));}
+      function draw(){
+        if(!J||document.getElementById('karlar').hidden)return;
+        var D=J.donem,K=J.kar.ana,C=J.ciro.ana,B=J.bist,i0=D.indexOf('2018/4'),ib=D.indexOf('2021/4'),n=D.length-i0;
+        /* 1) kâr endeksi ve BIST 100 getiri, 2021 sonu = 100 */
+        var kr=[],bs=[];for(var i=i0;i<D.length;i++){kr.push(K[i]/K[ib]*100);bs.push(B[D[i]]!=null?B[D[i]]/B['2021/4']*100:null);}
+        var mx=Math.max.apply(null,kr.concat(bs.filter(function(v){return v!=null;})));
+        var p=cerceve('kr-ana',n,nice(0,mx,5),'MKK Kâr Endeksi ve BIST 100 Getiri Endeksi, 2021 sonu 100',function(v){return f(v,0);});
+        for(i=0;i<n;i++){var d=D[i0+i];if(d.slice(5)==='4'&&(!p.mob||(+d.slice(0,4))%2===0))p.svg.appendChild(el('text',{x:p.X(i),y:p.h-8,'text-anchor':'middle'},d.slice(0,4)));}
+        gecis(p,p.X(D.indexOf('2023/4')-i0));
+        function cizgi(V,c,wd){var pts=[];V.forEach(function(v,i){if(v!=null)pts.push(p.X(i)+','+p.Y(v));});p.svg.appendChild(el('polyline',{points:pts.join(' '),fill:'none',stroke:c,'stroke-width':wd,'stroke-linejoin':'round','stroke-linecap':'round'}));}
+        cizgi(bs,SARI,2.2);cizgi(kr,MAVI,2.6);
+        var sb=-1;bs.forEach(function(v,i){if(v!=null)sb=i;});
+        [[kr,n-1,MAVI],[bs,sb,SARI]].forEach(function(r){if(r[1]<0)return;var v=r[0][r[1]];p.svg.appendChild(el('circle',{cx:p.X(r[1]),cy:p.Y(v),r:4.2,fill:r[2],stroke:'var(--panel)','stroke-width':1.2}));
+          p.svg.appendChild(el('text',{x:p.X(r[1])-7,y:p.Y(v)-8,'text-anchor':'end',style:'font-weight:700;fill:var(--ink)'},f(v,0)));});
+        document.querySelector('#kr-ana .lg').innerHTML='<span><i class="ln" style="background:'+MAVI+'"></i>MKK Kâr Endeksi</span><span><i class="ln" style="background:'+SARI+'"></i>BIST 100 Getiri Endeksi</span>';
+        /* 2) yıllık değişim: yıl sonları + son çeyrek */
+        var S=[];for(i=4;i<D.length;i++){if(D[i].slice(5)==='4'||i===D.length-1)S.push({d:D[i],k:yy(K,i),c:yy(C,i),son:D[i].slice(5)!=='4'});}
+        var V=[];S.forEach(function(r){V.push(r.k,r.c);});
+        var q=cerceve('kr-yil',S.length,nice(Math.min.apply(null,V.concat([0])),Math.max.apply(null,V),5),'MKK Kâr ve Ciro Endeksi yıllık değişim',function(v){return String(v).replace('-','−');});
+        var bw=Math.max(4,q.bw*.34);
+        S.forEach(function(r,i){[[r.k,MAVI,-1],[r.c,GRI,1]].forEach(function(z){var v=z[0],y0=q.Y(Math.max(v,0)),y1=q.Y(Math.min(v,0)),x=q.X(i)+z[2]*(bw/2+1);
+            q.svg.appendChild(el('rect',{x:x-bw/2,y:y0,width:bw,height:Math.max(1,y1-y0),fill:z[1],rx:2.5,opacity:r.son?.6:1}));
+            if(z[2]<0&&(!q.mob||Math.abs(v)>60||i===S.length-1))q.svg.appendChild(el('text',{x:x,y:v<0?y1+12:y0-5,'text-anchor':'middle',style:'font-weight:700;fill:var(--ink)'+(q.mob?';font-size:9.5px':'')},f(v,0)));});
+          q.svg.appendChild(el('text',{x:q.X(i),y:q.h-8,'text-anchor':'middle'},r.son?(q.mob?r.d.slice(5)+'Ç':r.d+'Ç'):(q.mob?"'"+r.d.slice(2,4):r.d.slice(0,4))));});
+        var ig=-1;S.forEach(function(r,i){if(r.d==='2023/4')ig=i;});if(ig>=0)gecis(q,q.X(ig)-q.bw/2,true);
+        document.querySelector('#kr-yil .lg').innerHTML='<span><i style="background:'+MAVI+'"></i>Kâr endeksi</span><span><i style="background:'+GRI+'"></i>Ciro endeksi</span>';
+      }
+      window.KRdraw=draw;
+      fetch('/veriler/mkk-endeks.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
+        J=d;var D=d.donem,n=D.length,K=d.kar.ana,C=d.ciro.ana,L=D[n-1],ib=D.indexOf('2021/4');
+        document.getElementById('kr-don').textContent=donAd(L);
+        function k(t,v,alt,c){return '<div><span>'+t+'</span><b'+(c?' class="'+c+'"':'')+'>'+v+'</b><span>'+alt+'</span></div>';}
+        var ky=yy(K,n-1),cy=yy(C,n-1),kc=(K[n-1]/K[n-2]-1)*100;
+        document.getElementById('kr-kpi').innerHTML=k('Kâr endeksi, yıllık',yuz(ky),'son 12 ay, bir yıl öncesine göre',ky<0?'neg':'pos')+k('Ciro endeksi, yıllık',yuz(cy),'mali sektör hariç',cy<0?'neg':'pos')+k('Kâr endeksi, çeyreklik',yuz(kc),'bir önceki çeyreğe göre',kc<0?'neg':'pos')+k('Kâr endeksi',f(K[n-1],0),'2016 sonu = 100');
+        var b=d.bist[L],kat=K[n-1]/K[ib];
+        document.getElementById('kr-ana-not').textContent='2021 sonundan '+donAd(L)+' sonuna: kâr endeksi '+f(kat,1)+' katına çıktı'+(b?', BIST 100 Getiri Endeksi '+f(b/d.bist['2021/4'],2)+' katına':'')+'. İkisi de nominal.';
+        var z=0;for(var i=4;i<n;i++){if(yy(K,i)>yy(K,z||4))z=i;}
+        document.getElementById('kr-yil-not').textContent='Her yılın sonu bir önceki yıl sonuyla karşılaştırılır; en sağdaki açık renkli sütunlar '+donAd(L)+' içindir. 2023 değişimi iki ayrı muhasebe düzenini karşılaştırır; 2024 ise aynı düzen içinde ölçülmüştür.';
+        var AD=[['ana','Tüm şirketler',LACI],['sinai','Sınai',MAVI],['mali','Mali',MAVI],['hizmet','Hizmetler',MAVI],['tekno','Teknoloji',MAVI]];
+        var R=AD.map(function(a){var A=d.kar[a[0]],Z=d.ciro[a[0]];return {ad:a[1],c:a[2],k:yy(A,n-1),z:Z?yy(Z,n-1):null};});
+        var mx=Math.max.apply(null,R.map(function(r){return Math.abs(r.k);}));
+        document.getElementById('kr-bars').innerHTML=R.map(function(r){return '<div class="r"><span>'+r.ad+'</span><div class="t"><i style="width:'+(Math.abs(r.k)/mx*100).toFixed(1)+'%;background:'+(r.k<0?SARI:r.c)+'"></i></div><div class="v">Kâr <b>'+yuz(r.k,0)+'</b>'+(r.z!=null?' · Ciro <b>'+yuz(r.z,0)+'</b>':' · ciro endeksi yok')+'</div></div>';}).join('');
+        document.getElementById('kr-sek-not').textContent=donAd(L)+': son 12 ayın kârı, bir yıl önceki son 12 aya göre. Sarı çubuk düşüşü gösterir.';
+        document.getElementById('kr-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.split('-').reverse().join('.')+'.':'';
+        draw();
+      }).catch(function(){document.getElementById('kr-kpi').innerHTML='<div><span>Endeks verisi şu anda yüklenemedi.</span></div>';});
+      var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,150);});
+    })();
+
     /* ---- enflasyon (TÜFE + beklentiler) ---- */
     (function(){
       var AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'],AYU=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
@@ -823,6 +922,7 @@
       CH.forEach(function(c){if(document.getElementById(t).contains(document.getElementById(c[0])))draw(c[0],c[1]);});
       if(t==='haftalik'&&window.HFdraw)HFdraw();
       if(t==='yatirimci'&&window.YTdraw)YTdraw();
+      if(t==='karlar'&&window.KRdraw)KRdraw();
       if(t==='enflasyon'&&window.ENdraw)ENdraw();
       if(t==='fonlar'&&window.FNdraw)FNdraw();
       if(t==='kart'&&window.KTdraw)KTdraw();

@@ -187,3 +187,17 @@ dışındaki her şey (yatırımcı konferansları, zirveler, liderler görüşm
 tarihleri gibi) takvime doğrudan EKLENMEZ. Önce kullanıcıya tarih, başlık ve kaynakla önerilir; onay verirse
 eklenip yayına alınır. Haftalık görev de böyle bir gelişme bulursa eklemez, özet mesajında "Önerilenler"
 başlığıyla sıralar.
+
+## Şirket kârları sekmesi (MKK Kâr ve Ciro Endeksi)
+
+Makro sayfasının "Şirket kârları" sekmesi `veriler/mkk-endeks.json` dosyasını okur. `scripts/vap_endeks.py` MKK VAP'taki
+"KAP Nominal Endeks" ve "KAP Ciro Endeks" panolarından çeker; `.github/workflows/vap-endeks.yml` pazartesi ve perşembe
+çalıştırır. MKK yeni çeyreği yayımlayınca dosya kendiliğinden güncellenir.
+
+Elle yapılacak tek şey: yeni çeyrek geldiğinde (`donem` listesinin son elemanı `bist` içinde yoksa) BIST 100 Getiri
+Endeksi'nin o çeyreğin son işlem günü kapanışını `bist` alanına eklemek. ForInvest kodu `XU100_CFNNTLTL`
+(historicalData, period "m"; mart/haziran/eylül/aralık mumunun kapanışı). Örnek: `"2026/4": 22166.66`.
+Eklenmezse grafikte BIST çizgisi son çeyrekte eksik kalır, sayfa bozulmaz.
+
+Okuma uyarısı sayfada durmalı: endeks nominaldir; 2023 yıl sonundan itibaren TMS 29 uygulanır ve MKK geçmişi
+yeniden hesaplamaz. Reel (TÜFE'ye bölünmüş) seri eklenmez. Çerçeve Tankut Taner Çelik'in yazısından alınmıştır (sayfada atıf var).

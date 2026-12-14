@@ -1,0 +1,17 @@
+name: MKK kâr ve ciro endeksi
+on:
+  schedule:
+    - cron: '23 7 * * 1,4'    # pazartesi ve perşembe 10.23 TR (endeks yılda dört kez yenilenir)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/vap_endeks.py
+      - run: |
+          git config user.name "vap-bot"; git config user.email "actions@users.noreply.github.com"
+          git add veriler/mkk-endeks.json
+          git diff --cached --quiet || (git commit -q -m "MKK kâr ve ciro endeksi güncellendi" && git pull -q --rebase origin main && git push -q)
