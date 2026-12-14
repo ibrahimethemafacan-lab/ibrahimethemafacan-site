@@ -782,10 +782,10 @@
         var z=0;for(var i=4;i<n;i++){if(yy(K,i)>yy(K,z||4))z=i;}
         document.getElementById('kr-yil-not').textContent='Her yılın sonu bir önceki yıl sonuyla karşılaştırılır; en sağdaki açık renkli sütunlar '+donAd(L)+' içindir. 2023 değişimi iki ayrı muhasebe düzenini karşılaştırır; 2024 ise aynı düzen içinde ölçülmüştür.';
         var AD=[['ana','Tüm şirketler',LACI],['sinai','Sınai',MAVI],['mali','Mali',MAVI],['hizmet','Hizmetler',MAVI],['tekno','Teknoloji',MAVI]];
-        var R=AD.map(function(a){var A=d.kar[a[0]],Z=d.ciro[a[0]];return {ad:a[1],c:a[2],k:yy(A,n-1),z:Z?yy(Z,n-1):null};});
+        var R=AD.map(function(a){var A=d.kar[a[0]],Z=d.ciro[a[0]];var mi=0;A.forEach(function(v,i){if(v>A[mi])mi=i;});return {ad:a[1],c:a[2],k:yy(A,n-1),z:Z?yy(Z,n-1):null,zv:mi===n-1?null:(A[n-1]/A[mi]-1)*100,zd:D[mi]};});
         var mx=Math.max.apply(null,R.map(function(r){return Math.abs(r.k);}));
-        document.getElementById('kr-bars').innerHTML=R.map(function(r){return '<div class="r"><span>'+r.ad+'</span><div class="t"><i style="width:'+(Math.abs(r.k)/mx*100).toFixed(1)+'%;background:'+(r.k<0?SARI:r.c)+'"></i></div><div class="v">Kâr <b>'+yuz(r.k,0)+'</b>'+(r.z!=null?' · Ciro <b>'+yuz(r.z,0)+'</b>':' · ciro endeksi yok')+'</div></div>';}).join('');
-        document.getElementById('kr-sek-not').textContent=donAd(L)+': son 12 ayın kârı, bir yıl önceki son 12 aya göre. Sarı çubuk düşüşü gösterir.';
+        document.getElementById('kr-bars').innerHTML=R.map(function(r){return '<div class="r"><span>'+r.ad+'</span><div class="t"><i style="width:'+(Math.abs(r.k)/mx*100).toFixed(1)+'%;background:'+(r.k<0?SARI:r.c)+'"></i></div><div class="v">Kâr <b>'+yuz(r.k,0)+'</b>'+(r.z!=null?' · Ciro <b>'+yuz(r.z,0)+'</b>':' · ciro endeksi yok')+'<br>'+(r.zv==null?'Kâr endeksi tarihî zirvesinde':Math.abs(r.zv)<1?'Kâr endeksi tarihî zirvesinin hemen altında':'Kâr endeksi zirvesinin (<span style="white-space:nowrap">'+r.zd+'Ç</span>) <b>%'+f(Math.abs(r.zv),0)+'</b> altında')+'</div></div>';}).join('');
+        document.getElementById('kr-sek-not').textContent=donAd(L)+': son 12 ayın kârı, bir yıl önceki son 12 aya göre. Yüksek artışlar düşük bazdan kaynaklanabilir; bu yüzden her sektörün kendi zirvesine uzaklığı da verilmiştir. Sarı çubuk düşüşü gösterir.';
         document.getElementById('kr-guncel').textContent=d.guncel?' Veri çekimi: '+d.guncel.split('-').reverse().join('.')+'.':'';
         draw();
       }).catch(function(){document.getElementById('kr-kpi').innerHTML='<div><span>Endeks verisi şu anda yüklenemedi.</span></div>';});
