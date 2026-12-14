@@ -2,11 +2,15 @@ name: kesif
 on:
   push:
     branches: [kesif-kar]
+    paths: ['scripts/_kesif.py', '.github/workflows/_kesif.yml']
+permissions:
+  contents: write
 jobs:
   k:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/_kesif.py
-      - uses: actions/upload-artifact@v4
-        with: {name: kesif, path: kesif.json}
+      - run: |
+          git config user.name "kesif-bot"; git config user.email "actions@users.noreply.github.com"
+          git add kesif.json && git commit -q -m "kesif veri" && git push -q
