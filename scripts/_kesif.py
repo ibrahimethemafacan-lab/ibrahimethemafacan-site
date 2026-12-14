@@ -5,7 +5,7 @@ op=urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar
 H={'Content-Type':'application/json','Accept':'application/json','User-Agent':UA}
 def call(m,p,body=None,h={}):
     r=urllib.request.Request(B+p,data=None if body is None else json.dumps(body).encode(),headers={**H,**h},method=m)
-    x=op.open(r,timeout=120); t=x.read().decode('utf-8','ignore'); return dict(x.headers),(json.loads(t) if t.strip()[:1] in '{[' else t)
+    x=op.open(r,timeout=120); t=x.read().decode('utf-8','ignore'); return dict(x.headers),(json.loads(t) if t.strip()[:1] in ('{','[') else t)
 hd,_=call('POST','/auth/login',{'loginMode':1,'username':'public','password':''})
 A={'X-MSTR-AuthToken':hd.get('X-MSTR-AuthToken') or hd.get('x-mstr-authtoken'),'X-MSTR-ProjectID':PRJ}
 out={}
