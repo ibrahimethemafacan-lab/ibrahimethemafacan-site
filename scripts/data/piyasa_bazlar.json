@@ -1,7 +1,7 @@
 {
  "_not": "Getiriler ve Dünya piyasaları hesaplarının sabitleri. piyasa_guncelle.py okur ve günceller.",
  "son_tarih": "11 Aralık 2026",
- "og_v": 31,
+ "og_v": 32,
  "getiriler": {
   "_not": "2025 sonu kapanışları (ytd tabanı) ve 2018 başından 2025 sonuna kümülatif getiri (%). bist/bist30: 2026 temettü düzeltme çarpanı ayrıca.",
   "y0": {
@@ -31,7 +31,7 @@
   "mevduat_ytd": 51.2,
   "tufe_ratio": 1.28937,
   "tufe_ay": "Kasım 2026",
-  "konut_cum": 2800,
+  "konut_cum": 2859,
   "mevduat": {
    "_not": "3 aya kadar vadeli TL mevduat, her vade sonunda yenilenir (TP.TRY.MT02, vade başındaki haftanın faizi). ytd = baz_carpan × (1 + faiz/100 × gün/365); baz_carpan vade başındaki yılbaşından birikmiş çarpan.",
    "vade_basi": "2026-10-02",
