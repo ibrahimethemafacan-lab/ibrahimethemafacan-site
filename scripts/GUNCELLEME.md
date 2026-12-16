@@ -144,6 +144,10 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 - `geri`: geri alım bildirimindeki tablonun yeni satırları. Her işlem günü için günün toplam adedi ve ağırlıklı ortalama fiyatı tek kayıt
   (aynı günde birden çok fiyat satırı varsa toplayıp ağırlıklı ortalamasını al). `d` işlem tarihidir, bildirim tarihi değil.
   Bildirim programın bütün geçmişini tekrar listeler; yalnızca tabloda olmayan günleri ver. Şirketin beyan ettiği toplam adet ile tablodaki toplamı karşılaştır.
+  **Tabloda olan bir günün adedi KAP bildirimiyle tutmuyorsa kullanıcıya sormadan KAP'a göre düzelt** (kullanıcı onayı, 17 Aralık 2026; OZGYO 07.12 örneği:
+  796.113 → 500.000). Düzeltme: `hisseler/geri-alim.json` içinde o hissenin `b` kaydındaki `x` satırında adet ve fiyatı (x[1], x[2], x[3]) KAP'taki günlük toplam ve
+  ağırlıklı ortalamayla değiştir, sonra `scripts/geri_alim_ekle.py` içindeki `hesap_b(rec, sermaye)` ile özetleri yeniden hesapla. Yalnızca günlük satırlar düzeltilir;
+  tarihi belli olmayan aylık satırlardaki ("2026-04" gibi) farklar düzeltilmez, özet mesajında sorulur. Yapılan her düzeltmeyi (eski → yeni) özet mesajında yaz.
   Bağlı ortaklığın ana şirket payını geri alım programı kapsamında alması da `geri` sayılır (KLRHO örneği).
 - `ortak`: şirketin ortağı, yöneticisi, ana ortağı ya da grup şirketinin ALIMI. `kisi` gerçek alıcıdır; bildirimi şirket ortağı adına yaptıysa alıcı ortaktır, şirket değil.
   Fiyatı bildirimdeki gibi ver ("5,95-5,99" ya da ağırlıklı ortalama varsa onu).
