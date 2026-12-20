@@ -61,6 +61,9 @@ Planlı Claude görevi (perşembe 15:50) şunları yapar:
 2. Net rezerv ve swap hariç net rezerv EVDS'de yok. Bloomberg HT / AA Finans haberinden ("TCMB rezervleri" haberi, perşembe 14:30 sonrası) al:
    `D.nres.n = [yeni, önceki]`, `D.nres.s = [yeni, önceki]`, `D.nres.nd`'yi sil (ya da `d` ile eşitle). Kaynağı kullanıcıya bildir.
 3. Test, commit, push, özet mesajı.
+Aynı iş akışı `scripts/enflasyon_json.py` ile `veriler/enflasyon.json`'u da yeniler (Enflasyon sekmesi): TÜFE, 12 ay sonrası beklentiler (pk, rs, hh) ve
+`pb` = Piyasa Katılımcıları Anketi'nde o ay için beklenen aylık TÜFE (`TP.PKAUO.S01.A.U`). `sonraki` = TÜFE'si henüz açıklanmamış ilk ayın `pb`'si;
+"Aylık enflasyon: beklenen ve gerçekleşen" grafiğinde kesikli çerçeveli sütun olarak görünür.
 
 ## 6. Fon Tarama — `scripts/fontar_build.py` (cuma; veri çekimi ayrı bir alt ajanla)
 **DURDURULDU (17 Kasım 2026):** Borsa İstanbul fon verisi paylaşımının dağıtım lisansına tabi olduğunu bildirdi. Sayfa "yakında" yer tutucusu; ana sayfa ve Araçlar kartları "yakında". Lisans alınana kadar bu bölümü ÇALIŞTIRMA, `scripts/data/fontar_funds.json` depoda tutulmaz. Aşağıdaki adımlar yeniden açılış için saklanıyor.
