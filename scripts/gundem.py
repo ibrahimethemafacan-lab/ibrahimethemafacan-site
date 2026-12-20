@@ -9,7 +9,8 @@ Tek veri kaynağı: gundem/akis.json (en yeni en üstte). Her öğe:
 İkinci kaynak: gundem/takvim.json (önümüzdeki gelişmeler). Her öğe:
   {"tarih": "2027-01-21", "saat": "14:00", "baslik": "…", "etiket": "Türkiye", "not": "…", "url": "…", "onemli": true}
   "liste": false verilirse kayıt yalnızca takvim ızgarasında görünür, listede görünmez (çok günlü tatillerin 2. ve 3. günleri).
-  Tarihi geçen takvim kayıtları sayfada kendiliğinden gizlenir; sonucu akis.json'a kısa haber olarak eklenir.
+  Tarihi geçen kayıtlar takvimde gri noktayla kalır; ne olduğu "sonuc" alanına tek kısa cümleyle yazılır
+  (gün açılınca başlığın altında görünür). Listede (Önümüzde) yalnızca tarihi gelmemiş kayıtlar görünür.
 
 Çalıştırınca:
   1) index.html içindeki Piyasa Gündemi bölümünü (önümüzdeki gelişmeler + son yazı + mini takvim) yeniden yazar,
@@ -56,7 +57,7 @@ CSS = """<style>
     .tk-cal .cal-lg span::before{background:#9AA5B8} .tk-cal .cal-lg span.g::before{background:var(--accent)} .tk-cal .cal-lg span.y::before{background:#E0A100}
     #tk-gun{margin-top:.9rem;padding-top:.8rem;border-top:1px solid var(--rule);font-family:var(--sans)}
     #tk-gun .tk-gh{margin:0 0 .4rem;font-size:.8rem;font-weight:800;display:flex;justify-content:space-between} #tk-gun .tk-gh a{color:var(--accent);cursor:pointer}
-    #tk-gun ul{margin:0;padding-left:1.1rem;font-size:.86rem;line-height:1.4} #tk-gun li{margin:.3rem 0} #tk-gun small{color:var(--muted);font-weight:700}
+    #tk-gun ul{margin:0;padding-left:1.1rem;font-size:.86rem;line-height:1.4} #tk-gun li{margin:.3rem 0} #tk-gun small{color:var(--muted);font-weight:700} #tk-gun .tk-sn{display:block;color:var(--muted);margin-top:.15rem}
     .yzl{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1rem;margin-top:.6rem}
     .yz{display:block;padding:1.1rem 1.2rem;border:1px solid var(--rule);border-radius:14px;background:var(--panel);text-decoration:none;color:var(--ink);font-family:var(--sans)}
     .yz small{color:var(--muted);font-size:.74rem;font-weight:700} .yz b{display:block;font-size:1.05rem;margin:.35rem 0 .3rem;line-height:1.3}
@@ -89,7 +90,7 @@ JS_ORTAK = ('var AY=' + json.dumps(AYLAR, ensure_ascii=False) + ',AYK=' + json.d
             'if(n)L=L.slice(0,n);var h="",son=null,pm;pm=BS.slice(0,7);L.forEach(function(e){var g=grup(e.tarih),m=e.tarih.slice(0,7);if(!n){for(var k=ayIleri(pm);k<m;k=ayIleri(k)){if(son)h+="</ul>";son=null;h+=\'<h3 class="tk-g">\'+AY[+k.slice(5,7)-1]+" "+k.slice(0,4)+\'</h3><p class="tk-bos">Henüz kayıt yok.</p>\';}pm=m;}if(!n&&g!==son){if(son)h+="</ul>";h+=\'<h3 class="tk-g">\'+g+\'</h3><ul class="tk-l">\';son=g;}h+=satir(e);});'
             'if(!n&&son)h+="</ul>";return h||\'<p class="tk-bos">Yakın tarihli kayıt yok.</p>\';}'
             # takvim ızgarası
-            'function takvimKur(R,T,A,sec){var G={};T.forEach(function(e){(G[e.tarih]=G[e.tarih]||[]).push({t:e.tarih>=BS?"g":"o",b:e.baslik,a:e.saat||"",u:e.url||""});});'
+            'function takvimKur(R,T,A,sec){var G={};T.forEach(function(e){var p=e.tarih<BS;(G[e.tarih]=G[e.tarih]||[]).push({t:p?"o":"g",b:e.baslik,a:p?"":(e.saat||""),u:e.url||"",s:p?(e.sonuc||""):""});});'
             'A.forEach(function(x){(G[x.tarih]=G[x.tarih]||[]).push({t:x.tur==="yazi"?"y":"o",b:x.baslik,a:"",u:x.url||""});});'
             'var aylar=Object.keys(G).map(function(d){return d.slice(0,7);}).concat([BS.slice(0,7)]).filter(function(v,i,a){return a.indexOf(v)===i;}).sort(),ay=BS.slice(0,7),gun=null;'
             '(function(){var t=[],k=aylar[0],z=aylar[aylar.length-1];for(;k<=z;k=ayIleri(k))t.push(k);aylar=t;})();'
@@ -104,7 +105,7 @@ JS_ORTAK = ('var AY=' + json.dumps(AYLAR, ensure_ascii=False) + ',AYK=' + json.d
             'var Gr=R.querySelector(".cal-g");Gr.innerHTML=h;Gr.querySelectorAll("button.var").forEach(function(b){b.onclick=function(){var d=b.dataset.d;'
             'if(!sec){location.href="/gundem/#"+d;return;}gun=gun===d?null:d;ciz();};});'
             'var K=R.querySelector("#tk-gun");if(K){if(!gun){K.hidden=true;}else{K.hidden=false;K.innerHTML=\'<p class="tk-gh">\'+trT(gun)+\'<a id="tk-x">Kapat</a></p><ul>\'+G[gun].map(function(x){'
-            'return "<li>"+(x.a?"<small>"+x.a+"</small> ":"")+(x.u?\'<a href="\'+x.u+\'">\'+esc(x.b)+"</a>":esc(x.b))+"</li>";}).join("")+"</ul>";'
+            'return "<li>"+(x.a?"<small>"+x.a+"</small> ":"")+(x.u?\'<a href="\'+x.u+\'">\'+esc(x.b)+"</a>":esc(x.b))+(x.s?\'<span class="tk-sn">\'+esc(x.s)+"</span>":"")+"</li>";}).join("")+"</ul>";'
             'R.querySelector("#tk-x").onclick=function(){gun=null;ciz();};}}}'
             'R.querySelector(".cp").onclick=function(){var i=aylar.indexOf(ay);if(i>0){ay=aylar[i-1];ciz();}};'
             'R.querySelector(".cn").onclick=function(){var i=aylar.indexOf(ay);if(i<aylar.length-1){ay=aylar[i+1];ciz();}};ciz();}')

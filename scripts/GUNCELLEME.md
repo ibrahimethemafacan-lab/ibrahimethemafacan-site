@@ -176,7 +176,10 @@ Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
 - Bildirimi yapan şirket ile payı alınan şirket farklı olabilir: Sarkuysan'ın (SARKY) bildirdiği alımlar Demisaş (DMSAS) paylarıdır, DMSAS'a ortak alımı olarak yazılır. Kayıt eklemeden önce işlem fiyatını hissenin o günkü fiyatıyla karşılaştır; çok uzaksa bildirimde hangi şirketin payının alındığına bak.
 
 ## Gündem takvimi (haftalık)
-- `gundem/takvim.json`: önümüzdeki gelişmeler (veri açıklamaları, toplantılar, önemli tarihler). Tarihi geçen kayıtlar sayfada kendiliğinden gizlenir; dosyadan silinmeleri şart değil ama birikince temizlenir.
+- `gundem/takvim.json`: önümüzdeki gelişmeler (veri açıklamaları, toplantılar, önemli tarihler). Tarihi geçen kayıtlar listeden (Önümüzde) düşer ama takvimde gri noktayla kalır; dosyadan SİLİNMEZ.
+- Geçmiş kayıtların sonucu: tarihi geçen her kayda (liste:false olanlar dahil, çok günlü etkinlikte aynı cümle) `"sonuc"` alanı eklenir: ne olduğunu anlatan TEK kısa cümle (~15–25 kelime), rakamla ve beklentiyle kıyasla. Örnekler:
+  "Beklendiği gibi 25 baz puan artırıldı; mevduat faizi %2,75 oldu." · "ÜFE aylık %0,1 düştü (beklenti −%0,2), yıllık artış %5,7 oldu."
+  Kaynak: haber siteleri (WebSearch), merkez bankası açıklamaları; TCMB haftalık için makro sayfasındaki rakamlar. Takvimde güne dokununca başlığın altında görünür.
 - Kaynak: Matriks ve ForInvest ekonomik takvimleri (TR + ABD, yüksek önem). En az 4–6 hafta ilerisi dolu tutulur.
 - Geride kalan gelişmeler `gundem/akis.json` içinde `tur: kisa` kayıtlarıdır; her birinde tek satırlık `baslik` zorunlu.
 - Değişiklikten sonra: `python3 scripts/gundem.py`
