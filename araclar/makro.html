@@ -359,7 +359,7 @@
       </article>
       <div class="hf-top"><p class="hf-et">Son açıklanan ay · <span id="en-donem"></span></p><div class="kpi" id="en-kpi"></div></div>
       <figure class="chart" id="en-yil"><figcaption>Gerçekleşen yıllık enflasyon (TÜFE), %</figcaption><p class="hf-n" id="en-yil-not"></p><div class="plot"></div></figure>
-      <figure class="chart" id="en-ay"><figcaption>Aylık enflasyon: beklenen ve gerçekleşen, %</figcaption><p class="hf-n" id="en-ay-not"></p><div class="plot"></div><div class="lg"><span><i style="background:#7FA6FF;opacity:.5;border-radius:3px"></i>Beklenti (Piyasa Katılımcıları Anketi)</span><span><i style="background:#1A5FFF;border-radius:3px"></i>Gerçekleşen</span></div></figure>
+      <figure class="chart" id="en-ay"><figcaption>Aylık enflasyon: beklenen ve gerçekleşen, %</figcaption><p class="hf-n" id="en-ay-not"></p><div class="plot"></div><div class="lg"><span><i style="background:#7FA6FF;opacity:.5;border-radius:3px"></i>Beklenti (Bloomberg HT anketi)</span><span><i style="background:#1A5FFF;border-radius:3px"></i>Gerçekleşen</span></div></figure>
       <figure class="chart" id="en-bek"><figcaption>12 ay sonrası enflasyon beklentileri, %</figcaption><p class="hf-n" id="en-bek-not"></p><div class="lg"></div><div class="plot"></div></figure>
       <figure class="chart" id="en-tcmb"><figcaption>TCMB'nin ara hedefleri ve tahminleri</figcaption>
         <div class="twrap"><table class="kt"><thead><tr><th>Dönem</th><th>Ara hedef</th><th>TCMB tahmini</th></tr></thead><tbody></tbody></table></div>
@@ -850,9 +850,9 @@
         if(y0){[[y0.tahmin,'TCMB tahmini'],[y0.hedef,'Ara hedef']].forEach(function(a){p.svg.appendChild(el('line',{x1:p.X(0)-p.bw/2,x2:p.x1,y1:p.Y(a[0]),y2:p.Y(a[0]),stroke:'var(--muted)','stroke-width':1.2,'stroke-dasharray':'5 4'}));it.push({y:p.Y(a[0]),ad:a[1],v:p1(a[0]),c:'var(--muted)'});});}
         line(p,A,'y',C.y,2.6);etiket(p,it);p.svg.appendChild(p.ov);
         /* 2) aylık */
-        var B=A.slice(-13),SN=J.sonraki;if(SN&&SN.a>L.a)B=B.concat([{a:SN.a,pb:SN.pb,ileri:1}]);
+        var BH=J.bht||{},B=A.slice(-13).map(function(r){var o={};for(var k in r)o[k]=r[k];o.pb=BH[r.a];return o;});Object.keys(BH).sort().forEach(function(a){if(a>L.a)B.push({a:a,pb:BH[a],ileri:1});});
         var M=[];B.forEach(function(r){if(r.m!=null)M.push(r.m);if(r.pb!=null)M.push(r.pb);});
-        p=plot('en-ay',B,nice(Math.min(0,Math.min.apply(null,M)),Math.max.apply(null,M)+.3,4),{label:'Aylık tüketici enflasyonu ve piyasa beklentisi',tip:function(r){
+        p=plot('en-ay',B,nice(Math.min(0,Math.min.apply(null,M)),Math.max.apply(null,M)+.3,4),{label:'Aylık tüketici enflasyonu ve Bloomberg HT anketi beklentisi',tip:function(r){
           if(r.ileri)return row(BK,'Beklenti',p1(r.pb))+'<div style="color:var(--muted)">Henüz açıklanmadı</div>';
           return row(C.rs,'Gerçekleşen',p1(r.m))+(r.pb!=null?row(BK,'Beklenti',p1(r.pb)):'')+row(C.y,'Yıllık',p1(r.y));}});
         var bo=Math.max(8,p.bw*.8),bi=Math.max(4,p.bw*.44),nl=B.length-1-(B[B.length-1].ileri?1:0);
@@ -879,9 +879,9 @@
         function k(t,v,alt){return '<div><span>'+t+'</span><b>'+v+'</b><span>'+alt+'</span></div>';}
         document.getElementById('en-kpi').innerHTML=k('Yıllık enflasyon',p1(L.y),'önceki ay '+p1(P.y))+k('Aylık enflasyon',p1(L.m),'önceki ay '+p1(P.m))+k('Hanehalkı beklentisi',p1(hh.hh),'12 ay sonrası · '+ayAd(hh.a))+k('Piyasa beklentisi',p1(pk.pk),'12 ay sonrası · '+ayAd(pk.a));
         document.getElementById('en-yil-not').textContent=ayAd(L.a,1)+'\''+['da','de','de','te','te','te','da','de','de','da'][+L.a.slice(3,4)]+' yıllık enflasyon '+p1(L.y)+(G?'; bir yıl önce '+p1(G.y)+' idi':'')+(d.ytd!=null?'. Yıl başından bu yana fiyatlar '+p1(d.ytd)+' arttı':'')+'.';
-        var o3=(A[n-1].m+A[n-2].m+A[n-3].m)/3,K=A.slice(-12).filter(function(r){return r.pb!=null;}),ust=K.filter(function(r){return r.m>r.pb+.05;}).length,SN=d.sonraki;
+        var BH=d.bht||{},LB=BH[L.a],K=A.slice(-12).filter(function(r){return BH[r.a]!=null;}),ust=K.filter(function(r){return r.m>BH[r.a]+.05;}).length,SN=Object.keys(BH).sort().filter(function(a){return a>L.a;})[0];
         var AYDA=['Ocak\'ta','Şubat\'ta','Mart\'ta','Nisan\'da','Mayıs\'ta','Haziran\'da','Temmuz\'da','Ağustos\'ta','Eylül\'de','Ekim\'de','Kasım\'da','Aralık\'ta'];
-        document.getElementById('en-ay-not').textContent='Açık geniş sütun piyasanın o ay için beklentisi, içteki sütun gerçekleşen. '+(L.pb!=null?AYDA[+L.a.split('-')[1]-1]+' '+p1(L.pb)+' bekleniyordu, '+p1(L.m)+' oldu'+(K.length?'; son '+K.length+' ayda '+ust+' kez beklentinin üzerinde geldi':'')+'. ':'')+(SN&&SN.a>L.a?AYU[+SN.a.split('-')[1]-1]+' için beklenti '+p1(SN.pb)+'.':'');
+        document.getElementById('en-ay-not').textContent='Açık geniş sütun Bloomberg HT anketinde ekonomistlerin o ay için medyan beklentisi, içteki sütun gerçekleşen. '+(LB!=null?AYDA[+L.a.split('-')[1]-1]+' '+p1(LB)+' bekleniyordu, '+p1(L.m)+' oldu'+(K.length?'; son '+K.length+' ayda '+ust+' kez beklentinin üzerinde geldi':'')+'. ':'')+(SN?AYU[+SN.split('-')[1]-1]+' için beklenti '+p1(BH[SN])+'.':'');
         document.getElementById('en-bek-not').textContent=ayAd(hh.a,1)+' anketlerinde 12 ay sonrası için hanehalkı '+p1(hh.hh)+', reel sektör '+p1(rs.rs)+', piyasa katılımcıları '+p1(pk.pk)+' enflasyon bekliyor. Noktalı çizgi gerçekleşen yıllık enflasyondur.';
         document.querySelector('#en-bek .lg').innerHTML=[['Hanehalkı',C.hh],['Reel sektör',C.rs],['Piyasa katılımcıları',C.pk],['Gerçekleşen (yıllık)',C.y]].map(function(l){return '<span><i class="ln" style="background:'+l[1]+'"></i>'+l[0]+'</span>';}).join('');
         if(T){document.querySelector('#en-tcmb tbody').innerHTML=T.yillar.map(function(r){return '<tr><td>'+r.y+' sonu</td><td>'+p1(r.hedef)+'</td><td>'+p1(r.tahmin)+'</td></tr>';}).join('')+'<tr><td>Orta vade</td><td>'+p1(T.orta)+'</td><td>–</td></tr>';
