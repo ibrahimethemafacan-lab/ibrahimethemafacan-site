@@ -89,7 +89,7 @@ JS_ORTAK = ('var AY=' + json.dumps(AYLAR, ensure_ascii=False) + ',AYK=' + json.d
             'if(n)L=L.slice(0,n);var h="",son=null,pm;pm=BS.slice(0,7);L.forEach(function(e){var g=grup(e.tarih),m=e.tarih.slice(0,7);if(!n){for(var k=ayIleri(pm);k<m;k=ayIleri(k)){if(son)h+="</ul>";son=null;h+=\'<h3 class="tk-g">\'+AY[+k.slice(5,7)-1]+" "+k.slice(0,4)+\'</h3><p class="tk-bos">Henüz kayıt yok.</p>\';}pm=m;}if(!n&&g!==son){if(son)h+="</ul>";h+=\'<h3 class="tk-g">\'+g+\'</h3><ul class="tk-l">\';son=g;}h+=satir(e);});'
             'if(!n&&son)h+="</ul>";return h||\'<p class="tk-bos">Yakın tarihli kayıt yok.</p>\';}'
             # takvim ızgarası
-            'function takvimKur(R,T,A,sec){var G={};T.forEach(function(e){if(e.tarih>=BS)(G[e.tarih]=G[e.tarih]||[]).push({t:"g",b:e.baslik,a:e.saat||"",u:e.url||""});});'
+            'function takvimKur(R,T,A,sec){var G={};T.forEach(function(e){(G[e.tarih]=G[e.tarih]||[]).push({t:e.tarih>=BS?"g":"o",b:e.baslik,a:e.saat||"",u:e.url||""});});'
             'A.forEach(function(x){(G[x.tarih]=G[x.tarih]||[]).push({t:x.tur==="yazi"?"y":"o",b:x.baslik,a:"",u:x.url||""});});'
             'var aylar=Object.keys(G).map(function(d){return d.slice(0,7);}).concat([BS.slice(0,7)]).filter(function(v,i,a){return a.indexOf(v)===i;}).sort(),ay=BS.slice(0,7),gun=null;'
             '(function(){var t=[],k=aylar[0],z=aylar[aylar.length-1];for(;k<=z;k=ayIleri(k))t.push(k);aylar=t;})();'
