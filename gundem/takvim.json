@@ -16,6 +16,13 @@
   },
   {
     "tarih": "2026-12-15",
+    "saat": "16:30",
+    "baslik": "ABD üretici enflasyonu (Kasım)",
+    "etiket": "ABD",
+    "sonuc": "ÜFE aylık %0,1 düştü (beklenti −%0,2), yıllık artış %5,7 oldu; çekirdek ÜFE aylık %0,4 ile beklentiyi aştı."
+  },
+  {
+    "tarih": "2026-12-15",
     "baslik": "Miami'de G20 Liderler Zirvesi",
     "etiket": "Dünya",
     "not": "14–15 Aralık · Ev sahibi ABD",
@@ -28,13 +35,6 @@
     "etiket": "Dünya",
     "not": "G20 zirvesi kapsamında · İki liderin bu yılki dördüncü görüşmesi",
     "sonuc": "Görüşme yaklaşık 2,5 saat sürdü; 10 Ocak'ta dolacak ticaret ateşkesinin uzatılıp uzatılmayacağı açıklanmadı."
-  },
-  {
-    "tarih": "2026-12-15",
-    "saat": "16:30",
-    "baslik": "ABD üretici enflasyonu (Kasım)",
-    "etiket": "ABD",
-    "sonuc": "ÜFE aylık %0,1 düştü (beklenti −%0,2), yıllık artış %5,7 oldu; çekirdek ÜFE aylık %0,4 ile beklentiyi aştı."
   },
   {
     "tarih": "2026-12-16",
@@ -84,6 +84,13 @@
     "baslik": "Kapasite kullanım oranı ve tüketici güveni (Aralık)",
     "etiket": "Türkiye",
     "not": "Önceki: %74,1 ve 86,8"
+  },
+  {
+    "tarih": "2026-12-21",
+    "baslik": "Yılın son Kabine toplantısı",
+    "etiket": "Türkiye",
+    "not": "Gündem: 2027 asgari ücreti, emekli zammı ve refah payı, F-35 ve S-400 dosyası, G20 sonuçları, Terörsüz Türkiye. Toplantı sonrası Erdoğan'ın açıklama yapması bekleniyor.",
+    "onemli": true
   },
   {
     "tarih": "2026-12-23",
@@ -196,17 +203,17 @@
   },
   {
     "tarih": "2027-01-14",
-    "baslik": "BofA Securities Türkiye Konferansı (New York)",
-    "etiket": "Konferans",
-    "not": "13–14 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
-    "liste": false
-  },
-  {
-    "tarih": "2027-01-14",
     "saat": "14:30",
     "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
     "etiket": "Türkiye",
     "url": "/araclar/makro.html#haftalik"
+  },
+  {
+    "tarih": "2027-01-14",
+    "baslik": "BofA Securities Türkiye Konferansı (New York)",
+    "etiket": "Konferans",
+    "not": "13–14 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
+    "liste": false
   },
   {
     "tarih": "2027-01-18",

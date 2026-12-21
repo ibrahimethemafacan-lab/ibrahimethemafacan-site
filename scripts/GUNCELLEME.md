@@ -181,6 +181,9 @@ Bekleyenler: GRTHO (%950 bedelsiz), ARMGD (%1.510 bedelsiz).
 
 ## Gündem takvimi (haftalık)
 - `gundem/takvim.json`: önümüzdeki gelişmeler (veri açıklamaları, toplantılar, önemli tarihler). Tarihi geçen kayıtlar listeden (Önümüzde) düşer ama takvimde gri noktayla kalır; dosyadan SİLİNMEZ.
+- Kabine toplantıları: Cumhurbaşkanlığı Kabinesi toplantıları ÖNERMEDEN doğrudan eklenir (kullanıcı istedi). Tarih genelde birkaç gün önce
+  haberlerde duyurulur; baslik "Kabine toplantısı" (yılın son/ilk ise belirt), etiket "Türkiye", onemli true, saat yazma (resmi saat yoksa),
+  not: haberlerdeki ana gündem maddeleri tek cümlede ve "Toplantı sonrası Erdoğan'ın açıklaması bekleniyor".
 - Geçmiş kayıtların sonucu: tarihi geçen her kayda (liste:false olanlar dahil, çok günlü etkinlikte aynı cümle) `"sonuc"` alanı eklenir: ne olduğunu anlatan TEK kısa cümle (~15–25 kelime), rakamla ve beklentiyle kıyasla. Örnekler:
   "Beklendiği gibi 25 baz puan artırıldı; mevduat faizi %2,75 oldu." · "ÜFE aylık %0,1 düştü (beklenti −%0,2), yıllık artış %5,7 oldu."
   Kaynak: haber siteleri (WebSearch), merkez bankası açıklamaları; TCMB haftalık için makro sayfasındaki rakamlar. Takvimde güne dokununca başlığın altında görünür.
