@@ -83,14 +83,16 @@
     "saat": "10:00",
     "baslik": "Kapasite kullanım oranı ve tüketici güveni (Aralık)",
     "etiket": "Türkiye",
-    "not": "Önceki: %74,1 ve 86,8"
+    "not": "Önceki: %74,1 ve 86,8",
+    "sonuc": "Mevsimsellikten arındırılmış kapasite kullanım oranı 0,8 puan düşerek %73,3'e, tüketici güven endeksi ise %1,4 azalarak 85,6'ya geriledi."
   },
   {
     "tarih": "2026-12-21",
     "baslik": "Yılın son Kabine toplantısı",
     "etiket": "Türkiye",
     "not": "Gündem: 2027 asgari ücreti, emekli zammı ve refah payı, F-35 ve S-400 dosyası, G20 sonuçları, Terörsüz Türkiye. Toplantı sonrası Erdoğan'ın açıklama yapması bekleniyor.",
-    "onemli": true
+    "onemli": true,
+    "sonuc": "Erdoğan, evlilik kredisinin ocaktan itibaren 18–25 yaş için 300 bin, 26–29 yaş için 250 bin liraya çıkacağını duyurdu; asgari ücret ve emekli zammı açıklanmadı."
   },
   {
     "tarih": "2026-12-23",
