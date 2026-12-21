@@ -183,6 +183,13 @@
     "not": "Önceki yıllık: %2,6"
   },
   {
+    "tarih": "2027-01-08",
+    "saat": "16:30",
+    "baslik": "ABD tarım dışı istihdam (Aralık)",
+    "etiket": "ABD",
+    "not": "Önceki işsizlik oranı: %4,0"
+  },
+  {
     "tarih": "2027-01-11",
     "baslik": "BofA Securities Türkiye Konferansı (Londra)",
     "etiket": "Konferans",
@@ -194,6 +201,13 @@
     "etiket": "Konferans",
     "not": "11–12 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
     "liste": false
+  },
+  {
+    "tarih": "2027-01-13",
+    "saat": "16:30",
+    "baslik": "ABD tüketici enflasyonu (Aralık)",
+    "etiket": "ABD",
+    "onemli": true
   },
   {
     "tarih": "2027-01-13",
@@ -210,10 +224,22 @@
   },
   {
     "tarih": "2027-01-14",
+    "saat": "16:30",
+    "baslik": "ABD üretici enflasyonu (Aralık)",
+    "etiket": "ABD"
+  },
+  {
+    "tarih": "2027-01-14",
     "baslik": "BofA Securities Türkiye Konferansı (New York)",
     "etiket": "Konferans",
     "not": "13–14 Ocak · Türk şirketleri yabancı kurumsal yatırımcılarla görüşür",
     "liste": false
+  },
+  {
+    "tarih": "2027-01-15",
+    "saat": "16:30",
+    "baslik": "ABD perakende satışları (Aralık)",
+    "etiket": "ABD"
   },
   {
     "tarih": "2027-01-18",
@@ -235,6 +261,56 @@
     "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
     "etiket": "Türkiye",
     "url": "/araclar/makro.html#haftalik"
+  },
+  {
+    "tarih": "2027-01-22",
+    "baslik": "Japonya Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Politika faizi: %1,50",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-01-27",
+    "saat": "22:00",
+    "baslik": "FED faiz kararı",
+    "etiket": "ABD",
+    "not": "Politika faizi: %4,00–4,25",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-01-28",
+    "saat": "14:30",
+    "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
+    "etiket": "Türkiye",
+    "url": "/araclar/makro.html#haftalik"
+  },
+  {
+    "tarih": "2027-01-28",
+    "saat": "16:30",
+    "baslik": "ABD büyümesi (4. çeyrek, öncü)",
+    "etiket": "ABD"
+  },
+  {
+    "tarih": "2027-01-28",
+    "saat": "16:30",
+    "baslik": "ABD PCE enflasyonu (Aralık)",
+    "etiket": "ABD"
+  },
+  {
+    "tarih": "2027-02-04",
+    "saat": "15:00",
+    "baslik": "İngiltere Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Politika faizi: %4,00",
+    "onemli": true
+  },
+  {
+    "tarih": "2027-02-04",
+    "saat": "16:15",
+    "baslik": "Avrupa Merkez Bankası faiz kararı",
+    "etiket": "Dünya",
+    "not": "Mevduat faizi: %2,75",
+    "onemli": true
   },
   {
     "tarih": "2027-03-03",
