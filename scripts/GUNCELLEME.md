@@ -19,7 +19,7 @@ Depo: `ibrahimethemafacan-lab/ibrahimethemafacan-site`, dal `main`, yerel kopya 
 - Veri kaynağı araçları: Matriks MCP `historicalData` (günlük kapanış), Fintables MCP `veri_sorgula` (fonlar, BTC), TCMB EVDS MCP `get_series_data`.
   EVDS "Too Many Requests" verirse 90 sn bekle, tek tek dene.
 
-## 1. Haftalık piyasa güncellemesi (cuma akşamı) — `scripts/piyasa_guncelle.py`
+## 1. Haftalık piyasa güncellemesi (cumartesi 09:10, cuma kapanışıyla; cuma akşamı çalıştırma: ABD 00:00 TSİ'de kapanır) — `scripts/piyasa_guncelle.py`
 Günceller: `araclar/getiriler.html` (2026 satırları, dipnotlar, tarihler, OG sürümü), `img/og-getiriler.png`,
 ana sayfa yarış kartı, `araclar/makro.html` Dünya sekmesi (DN_, US10, notlar). Ay değişimini kendisi yapar.
 Dünya sekmesinde Bitcoin ve Ethereum da var: kapanis.json içinde `BTC` ve `ETH` (dolar; Matriks `BTC_USDT_BIN`, `ETH_USDT_BIN`) zorunlu.
@@ -110,7 +110,7 @@ Otomatik betik bunlara dokunmaz. EVDS'de "Bitiş" tarihi sayfadaki son aydan yen
 - Altın ETF akımları — `var ETF=[…]` aylık milyar $ (World Gold Council, Goldhub "Gold ETF Flows: <ay>", ayın ilk haftası); metinler "toplam altın varlığı <Ay> sonunda <ton> ton", "Ocak–<Ay> toplamı".
 - Paylaşım görseli `scripts/og/makro.html` (enflasyon beklentisi, tüketici güveni, cari denge) → render → `img/`; sayfadaki `og-makro.png?v=` sürümünü artır.
 
-## Muhteşem Yedili (`araclar/nasdaq.html`, `var D`) — cuma, piyasa güncellemesiyle birlikte
+## Muhteşem Yedili (`araclar/nasdaq.html`, `var D`) — cumartesi, piyasa güncellemesiyle birlikte
 Matriks `historicalData` barSource=nbbo, günlük: NVDA, AAPL, MSFT, GOOGL, AMZN, META, TSLA, QQQ için önceki güncelleme günü ve yeni günün kapanışı.
 Her seride 2026* değeri: usd = (1+eski usd)×(yeni/eski kapanış)−1; tl = (1+usd)×(USDTRY/42,9557)−1; cu ve ct = (1+2025 kümülatifi)×(1+usd ya da tl)−1.
 "Muhteşem Yedili (eşit ağırlık)" = yedi hissenin usd ve tl ortalaması. Sayfadaki tarih metinleri, `scripts/og/nasdaq.html` değerleri, görsel ve `og-nasdaq.png?v=`.
