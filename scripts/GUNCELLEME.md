@@ -87,6 +87,9 @@ ticari gayrimenkul `bie_tgfe` (üç aylık), satışlar `bie_akonutsat1..4` (TÜ
 (sayfa yapısı: üst lede, `<h2 class="gh">` bölümleri, Kaynak notunda dönem cümleleri). Yeni veri yoksa dokunma, kısa "yeni veri yok" mesajı yeterli.
 Her kontrolde "Bitiş" değişmemiş olsa da şunlara bak: (a) il tablosu (`D.il`): TCMB son çeyreğin m² fiyat (`TP.BIRIMFIYAT.*`) ve kiralarını (`TP.BK.*`) aylık yayınla birlikte revize ediyor;
 (b) konut kredisi stoku (`D.kredi`: v milyar TL, y yıllık %): `TP.HPBITABLO6.3` son haftası, bir yıl önceki aynı haftaya göre; (c) "Aynı dönemde enflasyon" cümlesi: TP.TUKFIY2025.GENEL son ay / 10.285467 (Aralık 2017) − 1.
+"Yeni kiralar" bölümü (`D.ykke`): Yeni Kiracı Kira Endeksi `bie_ykke` (aylık, KFE ile aynı gün; TP.YKKE.TR, TR10 İstanbul, TR51 Ankara, TR31 İzmir). Yeni ay gelince: `ay`, `tr`, `ist`, `enf` dizilerine
+yeni ayı ekle, en eskisini düş (25 ay kalsın; yıllık % = endeks / 12 ay önceki − 1, 1 ondalık; `enf` = veriler/enflasyon.json `y`); `il` satırlarında m aylık, y yıllık, r reel = (1+y)/(1+enflasyon)−1 (endeksten, yuvarlamadan);
+son 12 ayı EVDS'den yeniden çekip revizyonları işle; `#t-ykke` başlığındaki ay adını ve üst açıklamadaki "Fiyat ve yeni kira endeksleri <Ay>" ifadesini değiştir. O ayın TÜFE'si henüz yoksa bekle.
 
 ## 8. Gündem kısa haberi
 `gundem/akis.json` en başa `{"tarih","tur":"kisa","etiket","metin"(HTML), "ek"(isteğe bağlı HTML)}` ekle, `python3 scripts/gundem.py`, commit.
