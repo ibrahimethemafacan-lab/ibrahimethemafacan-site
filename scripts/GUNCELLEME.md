@@ -62,7 +62,7 @@ Planlı Claude görevi (perşembe 15:50) şunları yapar:
    `D.nres.n = [yeni, önceki]`, `D.nres.s = [yeni, önceki]`, `D.nres.nd`'yi sil (ya da `d` ile eşitle). Kaynağı kullanıcıya bildir.
 3. Test, commit, push, özet mesajı.
 Aynı iş akışı `scripts/enflasyon_json.py` ile `veriler/enflasyon.json`'u da yeniler (Enflasyon sekmesi): TÜFE, 12 ay sonrası beklentiler (pk, rs, hh) ve
-`bht` = Bloomberg HT enflasyon anketinin aylık TÜFE medyan beklentisi ({"YYYY-AA": %}); elle girilir, betik korur. Her ayın 3'ündeki TÜFE
+`bek` = anketler TÜFE'den önce yayımlandığında son anket ayı ({"a":"YYYY-AA",pk,rs,hh}; betik üretir, sayfa KPI ve grafikte son nokta olarak gösterir; o ayın TÜFE'si gelince betik değerleri `ay` satırına taşır ve `bek`'i kaldırır; TÜFE günü dosya elle düzenlenirse aynısını yap). `bht` = Bloomberg HT enflasyon anketinin aylık TÜFE medyan beklentisi ({"YYYY-AA": %}); elle girilir, betik korur. Her ayın 3'ündeki TÜFE
 görevi açıklanan ayın değerini Bloomberg HT'nin "<Ay> ayı enflasyon anketi" haberinden ("…kurumun medyan beklentisi … aylık yüzde X") ekler.
 "Aylık enflasyon: beklenen ve gerçekleşen" grafiği bunu kullanır; TÜFE'si açıklanmamış bir ayın değeri girilirse kesikli çerçeveli sütun olarak görünür.
 

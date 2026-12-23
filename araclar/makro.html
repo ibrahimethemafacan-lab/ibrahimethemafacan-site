@@ -862,11 +862,11 @@
           p.svg.appendChild(el('text',{x:x,y:top-5,'text-anchor':'middle',style:'font-weight:700;fill:'+(r.ileri?'var(--muted)':'var(--ink)')+(p.mob?';font-size:9.5px;letter-spacing:-.02em':'')},f(r.ileri?r.pb:r.m,1)));});
         p.svg.appendChild(p.ov);
         /* 3) beklentiler */
-        var all=[];A.forEach(function(r){['y','hh','rs','pk'].forEach(function(k){if(r[k]!=null)all.push(r[k]);});});
-        p=plot('en-bek',A,nice(Math.min.apply(null,all)-2,Math.max.apply(null,all)+2,5),{r:112,rm:92,label:'12 ay sonrası enflasyon beklentileri ve gerçekleşen enflasyon',tip:function(r){return row(C.hh,'Hanehalkı',r.hh!=null?p1(r.hh):'–')+row(C.rs,'Reel sektör',r.rs!=null?p1(r.rs):'–')+row(C.pk,'Piyasa',r.pk!=null?p1(r.pk):'–')+row(C.y,'Gerçekleşen',p1(r.y));}});
-        [['hh',C.hh],['rs',C.rs],['pk',C.pk]].forEach(function(s){line(p,A,s[0],s[1]);});
+        var B=(J.bek&&J.bek.a>L.a)?A.concat([{a:J.bek.a,y:null,hh:J.bek.hh,rs:J.bek.rs,pk:J.bek.pk}]):A;var all=[];B.forEach(function(r){['y','hh','rs','pk'].forEach(function(k){if(r[k]!=null)all.push(r[k]);});});
+        p=plot('en-bek',B,nice(Math.min.apply(null,all)-2,Math.max.apply(null,all)+2,5),{r:112,rm:92,label:'12 ay sonrası enflasyon beklentileri ve gerçekleşen enflasyon',tip:function(r){return row(C.hh,'Hanehalkı',r.hh!=null?p1(r.hh):'–')+row(C.rs,'Reel sektör',r.rs!=null?p1(r.rs):'–')+row(C.pk,'Piyasa',r.pk!=null?p1(r.pk):'–')+row(C.y,'Gerçekleşen',r.y!=null?p1(r.y):'–');}});
+        [['hh',C.hh],['rs',C.rs],['pk',C.pk]].forEach(function(s){line(p,B,s[0],s[1]);});
         var pts=A.map(function(r,i){return p.X(i)+','+p.Y(r.y);}).join(' ');p.svg.appendChild(el('polyline',{points:pts,fill:'none',stroke:C.y,'stroke-width':2,'stroke-dasharray':'2 5','stroke-linecap':'round'}));
-        function son(k){for(var i=n-1;i>=0;i--)if(A[i][k]!=null)return A[i][k];}
+        function son(k){for(var i=B.length-1;i>=0;i--)if(B[i][k]!=null)return B[i][k];}
         etiket(p,[{y:p.Y(son('hh')),ad:'Hanehalkı',v:p1(son('hh')),c:C.hh},{y:p.Y(son('rs')),ad:'Reel sektör',v:p1(son('rs')),c:C.rs},{y:p.Y(L.y),ad:'Gerçekleşen',v:p1(L.y),c:C.y},{y:p.Y(son('pk')),ad:'Piyasa',v:p1(son('pk')),c:C.pk}]);
         p.svg.appendChild(p.ov);
       }
@@ -874,7 +874,7 @@
       fetch('/veriler/enflasyon.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(d){
         J=d;var A=d.ay,n=A.length,L=A[n-1],P=A[n-2],T=d.tcmb,G=A[n-13];
         function son(k){for(var i=n-1;i>=0;i--)if(A[i][k]!=null)return A[i];}
-        var hh=son('hh'),pk=son('pk'),rs=son('rs');
+        var hh=son('hh'),pk=son('pk'),rs=son('rs');if(d.bek){if(d.bek.hh!=null)hh=d.bek;if(d.bek.pk!=null)pk=d.bek;if(d.bek.rs!=null)rs=d.bek;}
         document.getElementById('en-donem').textContent=ayAd(L.a,1);
         function k(t,v,alt){return '<div><span>'+t+'</span><b>'+v+'</b><span>'+alt+'</span></div>';}
         document.getElementById('en-kpi').innerHTML=k('Yıllık enflasyon',p1(L.y),'önceki ay '+p1(P.y))+k('Aylık enflasyon',p1(L.m),'önceki ay '+p1(P.m))+k('Hanehalkı beklentisi',p1(hh.hh),'12 ay sonrası · '+ayAd(hh.a))+k('Piyasa beklentisi',p1(pk.pk),'12 ay sonrası · '+ayAd(pk.a));
@@ -1011,7 +1011,7 @@
         if(h){var L=h.w[h.w.length-1];K.push(['TCMB brüt rezervi',f(L.rt/1000,1)+' mlr $','','haftalik','Haftalık TCMB'],['Yabancı hisse, son hafta',(L.h<0?'−':'+')+f(L.h,0)+' mn $',L.h<0?'neg':'pos','haftalik','Haftalık TCMB']);}
         if(y){var g=y.gun[y.gun.length-1];K.push(['Pay senedi yatırımcısı',f(g.pay/1e6,2)+' mn','','yatirimci','Yatırımcı sayıları']);}
         if(y){K.push(['Fon büyüklüğü',f(g.fon_pd/1000,2)+' trl TL','','fonlar','Fonlar']);}
-        if(e){var E=e.ay[e.ay.length-1],H=null;e.ay.forEach(function(r){if(r.hh!=null)H=r;});K.push(['Yıllık enflasyon','%'+f(E.y,1),'','enflasyon','Enflasyon']);if(H)K.push(['Hanehalkı beklentisi','%'+f(H.hh,1),'','enflasyon','Enflasyon']);}
+        if(e){var E=e.ay[e.ay.length-1],H=null;e.ay.forEach(function(r){if(r.hh!=null)H=r;});if(e.bek&&e.bek.hh!=null)H=e.bek;K.push(['Yıllık enflasyon','%'+f(E.y,1),'','enflasyon','Enflasyon']);if(H)K.push(['Hanehalkı beklentisi','%'+f(H.hh,1),'','enflasyon','Enflasyon']);}
         var kutu=document.getElementById('mk-oz');if(!K.length){kutu.hidden=true;return;}
         kutu.innerHTML=K.map(function(k){return '<button type="button" data-git="'+k[3]+'"><span>'+k[0]+'</span><b'+(k[2]?' class="'+k[2]+'"':'')+'>'+k[1]+'</b><em>'+k[4]+' →</em></button>';}).join('');
         kutu.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){git(b.dataset.git);});});

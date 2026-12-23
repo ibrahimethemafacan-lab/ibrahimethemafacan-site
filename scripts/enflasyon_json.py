@@ -40,7 +40,16 @@ def kur(D):
         out.append(r)
     son = aylar[-1]
     ytd = round((T[son] / T[(son[0] - 1, 12)] - 1) * 100, 2) if (son[0] - 1, 12) in T else None
-    return out, ytd
+    # anketler TÜFE'den önce gelir: son TÜFE ayından ileri anket ayı varsa 'bek' olarak ayrıca verilir
+    ileri = sorted({a for k in B for a in B[k] if a > son})
+    bek = None
+    if ileri:
+        a = ileri[-1]
+        bek = {'a': '%d-%02d' % a}
+        for k in B:
+            if a in B[k]:
+                bek[k] = round(B[k][a], 2)
+    return out, ytd, bek
 
 
 def main():
@@ -53,9 +62,11 @@ def main():
     for k in S:
         if not D[k]:
             print('seri boş:', S[k]); sys.exit(3)
-    ay, ytd = kur(D)
+    ay, ytd, bek = kur(D)
     eski = json.load(open(OUT, encoding='utf-8')) if os.path.exists(OUT) else {}
     J = {'ay': ay, 'ytd': ytd, 'tcmb': eski.get('tcmb'), 'bht': eski.get('bht')}
+    if bek:
+        J['bek'] = bek
     if {k: v for k, v in eski.items() if k != 'guncel'} == J:
         print('GUNCEL', ay[-1]['a']); return
     J['guncel'] = bugun.strftime('%d-%m-%Y')
