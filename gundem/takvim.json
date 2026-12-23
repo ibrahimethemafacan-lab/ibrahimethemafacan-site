@@ -99,14 +99,16 @@
     "saat": "16:30",
     "baslik": "ABD PCE enflasyonu (Kasım)",
     "etiket": "ABD",
-    "not": "Önceki yıllık: %3,8"
+    "not": "Önceki yıllık: %3,8",
+    "sonuc": "PCE aylık %0,1, yıllık %3,8 arttı (beklenti %3,7); çekirdek yıllık artış %3,4'e çıkarak beklentiyi (%3,3) aştı."
   },
   {
     "tarih": "2026-12-23",
     "saat": "16:30",
     "baslik": "ABD büyümesi (3. çeyrek, nihai)",
     "etiket": "ABD",
-    "not": "Önceki tahmin: yıllıklandırılmış %2,2"
+    "not": "Önceki tahmin: yıllıklandırılmış %2,2",
+    "sonuc": "Büyüme beklendiği gibi yıllıklandırılmış %4,3'te sabit kaldı; 2023'ün üçüncü çeyreğinden bu yana en hızlı tempo."
   },
   {
     "tarih": "2026-12-24",
