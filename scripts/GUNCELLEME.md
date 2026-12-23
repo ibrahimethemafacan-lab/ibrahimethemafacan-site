@@ -85,6 +85,8 @@ Kaynaklar ve EVDS grupları: KFE `bie_kfe` (aylık, ay sonuna doğru), yeni/ikin
 ticari gayrimenkul `bie_tgfe` (üç aylık), satışlar `bie_akonutsat1..4` (TÜİK, ayın 15-20'si), inşaat `bie_inyprh2`/`bie_inypkl2` (üç aylık).
 `list_datagroups(20 veya 50, keywords)` ile "Bitiş" tarihine bak; sayfadaki son dönemden yeniyse veriyi çekip sayfadaki ilgili diziyi ve açıklama metinlerini güncelle
 (sayfa yapısı: üst lede, `<h2 class="gh">` bölümleri, Kaynak notunda dönem cümleleri). Yeni veri yoksa dokunma, kısa "yeni veri yok" mesajı yeterli.
+Her kontrolde "Bitiş" değişmemiş olsa da şunlara bak: (a) il tablosu (`D.il`): TCMB son çeyreğin m² fiyat (`TP.BIRIMFIYAT.*`) ve kiralarını (`TP.BK.*`) aylık yayınla birlikte revize ediyor;
+(b) konut kredisi stoku (`D.kredi`: v milyar TL, y yıllık %): `TP.HPBITABLO6.3` son haftası, bir yıl önceki aynı haftaya göre; (c) "Aynı dönemde enflasyon" cümlesi: TP.TUKFIY2025.GENEL son ay / 10.285467 (Aralık 2017) − 1.
 
 ## 8. Gündem kısa haberi
 `gundem/akis.json` en başa `{"tarih","tur":"kisa","etiket","metin"(HTML), "ek"(isteğe bağlı HTML)}` ekle, `python3 scripts/gundem.py`, commit.
