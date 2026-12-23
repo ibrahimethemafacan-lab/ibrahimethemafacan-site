@@ -90,6 +90,8 @@ Her kontrolde "Bitiş" değişmemiş olsa da şunlara bak: (a) il tablosu (`D.il
 "Yeni kiralar" bölümü (`D.ykke`): Yeni Kiracı Kira Endeksi `bie_ykke` (aylık, KFE ile aynı gün; TP.YKKE.TR, TR10 İstanbul, TR51 Ankara, TR31 İzmir). Yeni ay gelince: `ay`, `tr`, `ist`, `enf` dizilerine
 yeni ayı ekle, en eskisini düş (25 ay kalsın; yıllık % = endeks / 12 ay önceki − 1, 1 ondalık; `enf` = veriler/enflasyon.json `y`); `il` satırlarında m aylık, y yıllık, r reel = (1+y)/(1+enflasyon)−1 (endeksten, yuvarlamadan);
 son 12 ayı EVDS'den yeniden çekip revizyonları işle; `#t-ykke` başlığındaki ay adını ve üst açıklamadaki "Fiyat ve yeni kira endeksleri <Ay>" ifadesini değiştir. O ayın TÜFE'si henüz yoksa bekle.
+"Aylık konut satışı" grafiği (`D.aysat`): TÜİK satışlarıyla aynı gün (ayın 15-20'si) güncellenir. `ay`, `t` toplam, `ip` ipotekli, `il` ilk el, `ik` ikinci el = TP.AKONUTSAT1/2/3/4.KTRTOPLAM (Türkiye, adet).
+Yeni ayı ekle, en eskisini düş (25 ay kalsın: 13'ü gösterilir, 12'si yıllık değişim için); her ay il+ik=t olmalı ve 2026 aylarının toplamı `D.sat` son satırıyla tutmalı.
 
 ## 8. Gündem kısa haberi
 `gundem/akis.json` en başa `{"tarih","tur":"kisa","etiket","metin"(HTML), "ek"(isteğe bağlı HTML)}` ekle, `python3 scripts/gundem.py`, commit.
