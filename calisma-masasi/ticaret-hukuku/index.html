@@ -480,7 +480,7 @@ function split(t){
 }
 function build(si){
   if(pref.mode==="podcast"&&typeof P!=="undefined"&&P[si+1]){
-    items=[];if(typeof AUD!=="undefined"&&AUD[si+1])P[si+1].forEach((par,k)=>items.push({el:-1,raw:par,say:par,src:"audio/b"+(si+1)+"-"+(k+1)+".mp3"}));else P[si+1].forEach(par=>split(par).forEach(r=>items.push({el:-1,raw:r,say:speakable(r)})));
+    items=[];if(typeof AUD!=="undefined"&&AUD[si+1])P[si+1].forEach((par,k)=>items.push({el:-1,raw:par,say:par,src:"ses/b"+(si+1)+"-"+(k+1)+".mp3"}));else P[si+1].forEach(par=>split(par).forEach(r=>items.push({el:-1,raw:r,say:speakable(r)})));
     qSi=si;idx=0;return;
   }
   const box=document.createElement("div");box.innerHTML=S[si].notlar;
@@ -536,7 +536,7 @@ function speak(){
   if(items[idx].src){if(synth)synth.cancel();const tok={};utt=tok;AU.src=items[idx].src;AU.playbackRate=pref.rate;
     AU.onended=()=>{if(utt!==tok||!playing)return;idx++;if(idx>=items.length){stop(true);$("pNow").textContent="Bölüm tamamlandı. Şimdi bu bölümün sorularını çözebilirsin.";return}ui();speak()};
     AU.onerror=()=>{if(utt!==tok)return;playing=false;ui();const w=$("pWarn");w.hidden=false;w.textContent="Ses dosyası yüklenemedi; bağlantını kontrol edip tekrar dene."};
-    AU.play().catch(()=>{});ui();return}
+    AU.play().catch(()=>{});if(items[idx+1]&&items[idx+1].src){const n=new Audio();n.preload="auto";n.src=items[idx+1].src;AU._sonraki=n}ui();return}
   AU.pause();
   synth.cancel();
   const u=new SpeechSynthesisUtterance(items[idx].say);
