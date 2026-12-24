@@ -137,6 +137,9 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 3. **Genel açıklama başlığını da tara.** Bazı şirketler ortak alımını "Özel Durum Açıklaması (Genel)" başlığıyla duyurur
    (DOFRB, GLRMK, MOGAN, PAHOL, PSGYO, MOPAS, CEMAS böyle yaptı). Aynı tarih filtresiyle `kap_bildirim_konu = "Özel Durum Açıklaması (Genel)"` ve şu sorguları ayrı ayrı çalıştır:
    `"Pay Alım Bildirimi"`, `"satın aldığını"`, `"alış işlemi"`, `"pay alımı"`, `"alım işlemi"`, `"satın almıştır"`. Pay alımı olanları oku.
+   **Dikkat (24 Aralık 2026):** Fintables 22 Aralık 2026'dan beri şirket bildirimlerinde bu konuyu `"Özel Durum Açıklaması"` olarak kaydediyor
+   ("(Genel)" eki yok; eski ad yalnızca fon bildirimlerinde kaldı). Filtreyi `kap_bildirim_konu IN ["Özel Durum Açıklaması", "Özel Durum Açıklaması (Genel)"]`
+   diye yaz; sorgular hiç sonuç vermiyorsa konu adını sorgusuz bir listeyle doğrula (BORSK'un 22-23 Aralık alımları bu yüzden bir gün geç eklendi).
 4. Karşı kontrol: Matriks MCP `newsAndEvents` ile `includeStockTrading` (son günler) ve `includeShareBuyback` (start/end; çıktı büyükse dosyaya düşer, Python ile oku).
    Fintables'ta görmediğin bir işlem Matriks'te varsa KAP bildirimini bulup doğrula.
 5. Bulduklarını bir JSON listesine yaz (biçim betiğin başında) ve çalıştır:
