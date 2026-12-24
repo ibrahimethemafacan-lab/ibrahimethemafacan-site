@@ -115,14 +115,16 @@
     "saat": "14:30",
     "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
     "etiket": "Türkiye",
-    "url": "/araclar/makro.html#haftalik"
+    "url": "/araclar/makro.html#haftalik",
+    "sonuc": "Yabancılar 68 milyon $'lık hisse aldı, DİBS'ten 16 milyon $ çıktı; brüt rezerv 143,3 milyar $'a geriledi."
   },
   {
     "tarih": "2026-12-24",
     "saat": "21:00",
     "baslik": "Noel arifesi: ABD borsalarında yarım gün",
     "etiket": "ABD",
-    "not": "Kapanış TSİ 21:00; hafta boyunca işlem hacmi düşük olur"
+    "not": "Kapanış TSİ 21:00; hafta boyunca işlem hacmi düşük olur",
+    "sonuc": "Kısaltılmış seansta S&P 500 %0,71 yükselişle 7.430,93'e, Dow Jones %0,86 artışla 50.539'a çıktı; Nasdaq %0,63 kazandı."
   },
   {
     "tarih": "2026-12-25",
