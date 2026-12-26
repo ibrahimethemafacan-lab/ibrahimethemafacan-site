@@ -93,7 +93,7 @@
     <article class="prose wide">
       <p class="calc-note"><a href="/araclar/getiriler.html">← Yatırım araçlarının getirileri</a></p>
       <h1>Muhteşem Yedili ve NASDAQ-100</h1>
-      <p>Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta ve Tesla: NASDAQ-100'ün yaklaşık %40'ını tek başına oluşturan "Muhteşem Yedili" hisseleri 2018'den bu yana ne kazandırdı, endeksi ne kadar geçti? Getiriler temettü dahildir; 2026 satırı 24 Aralık 2026'ya kadardır.</p>
+      <p>Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta ve Tesla: NASDAQ-100'ün yaklaşık %40'ını tek başına oluşturan "Muhteşem Yedili" hisseleri 2018'den bu yana ne kazandırdı, endeksi ne kadar geçti? Getiriler temettü dahildir; 2026 satırı 25 Aralık 2026'ya kadardır (ABD borsaları 25 Aralık'ta kapalıydı; hisse fiyatları 24 Aralık kapanışıdır).</p>
     </article>
 
     <div class="kpi" id="kpi"></div>
@@ -120,7 +120,7 @@
 
     <article class="prose">
       <h2>Notlar</h2>
-      <p>Getiriler temettülerin yeniden yatırıldığı toplam getiridir. NASDAQ-100 için endeksi izleyen QQQ fonu kullanılmıştır; fonun yıllık yönetim ücreti getiriye dahildir. Muhteşem Yedili (eşit ağırlık), yedi hisseye her yılbaşında eşit tutar yatırıldığı varsayılarak hesaplanmıştır. TL bazında getiri, dolar getirisinin dolar/TL kurundaki yıllık değişimle birleştirilmesiyle bulunur. 2026 satırı 24 Aralık 2026 kapanışına kadardır. Kaynak: ChartRow ve TotalRealReturns (fiyat ve temettü verileri, iki kaynak karşılaştırılmıştır), TCMB (dolar/TL).</p>
+      <p>Getiriler temettülerin yeniden yatırıldığı toplam getiridir. NASDAQ-100 için endeksi izleyen QQQ fonu kullanılmıştır; fonun yıllık yönetim ücreti getiriye dahildir. Muhteşem Yedili (eşit ağırlık), yedi hisseye her yılbaşında eşit tutar yatırıldığı varsayılarak hesaplanmıştır. TL bazında getiri, dolar getirisinin dolar/TL kurundaki yıllık değişimle birleştirilmesiyle bulunur. 2026 satırı 25 Aralık 2026 kapanışına kadardır; ABD borsaları 25 Aralık'ta kapalı olduğundan hisse fiyatları 24 Aralık, dolar/TL kuru 25 Aralık kapanışıdır. Kaynak: ChartRow ve TotalRealReturns (fiyat ve temettü verileri, iki kaynak karşılaştırılmıştır), TCMB (dolar/TL).</p>
       <p class="calc-note">Bu sayfadaki veriler yapay zekâ destekli bir araçla derlenmiştir; hata olabilir. Yatırım tavsiyesi değildir.</p>
     </article>
   </main>
@@ -153,8 +153,8 @@
       var k=cur, ck=cur==='usd'?'cu':'ct', lbl=cur==='usd'?'Dolar bazında, temettü dahil.':'TL bazında, temettü dahil.';
       race('r-cum',function(s){return s[ck][s[ck].length-1];});
       race('r-ytd',function(s){return s[k][s[k].length-1];});
-      document.getElementById('s-cum').textContent=lbl+' 2017 sonundan 24 Aralık 2026\'ya.';
-      document.getElementById('s-ytd').textContent=lbl+' 2025 sonundan 24 Aralık 2026\'ya.';
+      document.getElementById('s-cum').textContent=lbl+' 2017 sonundan 25 Aralık 2026\'ya.';
+      document.getElementById('s-ytd').textContent=lbl+' 2025 sonundan 25 Aralık 2026\'ya.';
       document.getElementById('s-tbl').textContent=lbl+' Son sütun 2018\'den bu yana toplam getiridir.';
       var t=document.getElementById('t');
       t.querySelector('thead').innerHTML='<tr><th>Hisse</th>'+D.y.map(function(y){return '<th>'+y+'</th>';}).join('')+'<th>Toplam</th></tr>';

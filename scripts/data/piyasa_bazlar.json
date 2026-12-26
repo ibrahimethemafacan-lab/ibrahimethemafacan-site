@@ -1,7 +1,7 @@
 {
  "_not": "Getiriler ve Dünya piyasaları hesaplarının sabitleri. piyasa_guncelle.py okur ve günceller.",
- "son_tarih": "24 Aralık 2026",
- "og_v": 37,
+ "son_tarih": "25 Aralık 2026",
+ "og_v": 38,
  "getiriler": {
   "_not": "2025 sonu kapanışları (ytd tabanı) ve 2018 başından 2025 sonuna kümülatif getiri (%). bist/bist30: 2026 temettü düzeltme çarpanı ayrıca.",
   "y0": {
@@ -28,7 +28,7 @@
    "bist": 1.006,
    "bist30": 1.16
   },
-  "mevduat_ytd": 53.4,
+  "mevduat_ytd": 53.6,
   "tufe_ratio": 1.28937,
   "tufe_ay": "Kasım 2026",
   "konut_cum": 2859,
@@ -195,22 +195,22 @@
   "eski_ay": "Kasım"
  },
  "son_kapanis": {
-  "GLDGR": 6034.2588,
+  "GLDGR": 6028.1563,
   "XAGTRY": 2197.5752,
-  "USDTRY": 51.6188,
-  "XU100": 11094.44,
-  "XU030": 14071.11,
-  "NDX": 28003.51,
-  "BTC": 48593.35,
-  "ETH": 1545.81,
+  "USDTRY": 51.6175,
+  "XU100": 11073.5098,
+  "XU030": 14020.5303,
+  "NDX": 28003.5098,
+  "BTC": 49400.12,
+  "ETH": 1573.74,
   "SPX500": 7430.93,
   "DJIC": 50539.15,
   "DAX": 26305.62,
   "UKX": 10938.0,
   "PX1": 8382.2,
-  "NIKX": 60615.39,
-  "KOSPI": 5246.43,
-  "SHCOMP": 3583.72,
+  "NIKX": 60245.0391,
+  "KOSPI": 5246.4302,
+  "SHCOMP": 3557.74,
   "XAUUSD": 3632.335,
   "XAGUSD": 42.5743,
   "BRENT": 88.225,
@@ -220,6 +220,6 @@
   "GBPUSD": 1.2804,
   "USDJPY": 161.862,
   "USDKRW": 1333.85,
-  "USDCNY": 6.6817
+  "USDCNY": 6.6809
  }
 }

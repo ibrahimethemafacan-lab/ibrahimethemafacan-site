@@ -15,6 +15,8 @@ kapanis.json örneği (hepsi gün sonu kapanışı; Matriks kodları):
   "mevduat_ytd": 45.3,                 # isteğe bağlı: TCMB faiz verisiyle yeniden hesaplanan yılbaşından getiri
   "mevduat_not": "faiz verisi ... haftasına kadar",   # isteğe bağlı
   "tufe_ratio": 1.27507, "tufe_ay": "Ekim 2026",      # isteğe bağlı: yeni TÜFE geldiğinde
+  "abd_tarih": "24 Aralık 2026",       # isteğe bağlı: ABD borsası o gün kapalıysa son ABD işlem günü (zirve grafiği etiketi)
+  "tatil_notu": "ABD ... kapalıydı; ... kullanılmıştır.",  # isteğe bağlı: Dünya sekmesi notuna eklenen tek cümle; sonraki çalıştırma siler
   "zirve": {"EIDO": [10.07, 19.29], "EWY": [137.01, 220.89], ..., "FTSE Mısır": [19429.48, 22112.61]}
       # 52 hafta grafiği: [son fiyat, 52 haftalık zirve]; Matriks foreignMarkets(marketType=snapshot) price/yearHigh;
       # kodlar: EIDO EWY ARGT TUR EWZ ECH EWT EMXC EPHE EZA EEM EPU FXI KSA QAT EWM THD + "FTSE Mısır" (WIEGY haftalık historicalData lastPrice/highestPrice)
@@ -177,13 +179,18 @@ def main():
         for r in ZV['r']:
             z = K['zirve'].get(r[1])
             if z: r[2], r[3] = round(float(z[0]), 2), round(float(z[1]), 2); guncel += 1
-        ZV['d'] = tarih
+        abd_tarih = K.get('abd_tarih', tarih)  # ABD borsası o gün kapalıysa son ABD işlem günü
+        ZV['d'] = abd_tarih
         m = m[:zm.start(1)] + json.dumps(ZV, ensure_ascii=False, separators=(',', ':')) + m[zm.end(1):]
-        m = re.sub(r'Fiyatlar \d+ \S+ 20\d\d ABD kapanışı', 'Fiyatlar %s ABD kapanışı' % tarih, m, count=1)
+        m = re.sub(r'Fiyatlar \d+ \S+ 20\d\d ABD kapanışı', 'Fiyatlar %s ABD kapanışı' % abd_tarih, m, count=1)
         print('zirve: %d/%d seri güncellendi' % (guncel, len(ZV['r'])))
     else:
         print('UYARI: kapanis.json içinde "zirve" yok; 52 hafta grafiği eski tarihte kaldı')
     m = re.sub(r'Değerler \d+ \S+ 2026 itibarıyladır;', 'Değerler %s itibarıyladır;' % tarih, m, count=1)
+    # Tatil notu: önceki çalıştırmanın notu her seferinde silinir, kapanis.json'da "tatil_notu" varsa yenisi yazılır
+    m = re.sub(r' <span class="tatil-not">[^<]*</span>', '', m)
+    if K.get('tatil_notu'):
+        m = re.sub(r'(Değerler %s itibarıyladır;[^<]*?\.)' % re.escape(tarih), lambda _m: _m.group(1) + ' <span class="tatil-not">%s</span>' % K['tatil_notu'], m, count=1)
     m = re.sub(r"ayında \(\d+ \S+'[ae] kadar\)", "ayında (%s %s'%s kadar)" % (gun, ay, EK_A[ay]), m, count=1)
     m = re.sub(r"\(\S+: \d+ \S+\), %", "(%s: %s %s), %%" % (W['ay'], gun, ay), m, count=1)
     if yeni_ay:

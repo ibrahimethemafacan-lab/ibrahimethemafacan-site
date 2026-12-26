@@ -34,6 +34,9 @@ Dünya sekmesinde Bitcoin ve Ethereum da var: kapanis.json içinde `BTC` ve `ETH
    Mısır: `historicalData` symbol WIEGY, interval weekly, startDate 1 yıl önce → `"FTSE Mısır": [summary.lastPrice, summary.highestPrice]`.
 2. `scripts/data/piyasa_bazlar.json` içindeki `mevduat_ytd`'yi gerekirse yenile (bkz. §3), TÜFE değiştiyse `tufe_ratio` ve `tufe_ay` (bkz. §4).
 3. JSON yaz (örnek üstbilgide, dosyadaki docstring) ve `python3 scripts/piyasa_guncelle.py kapanis.json` çalıştır.
+   Cuma günü ABD/Avrupa borsaları tatilse (BIST açıkken): o piyasalar için son işlem gününün kapanışını kullan, JSON'a `"abd_tarih": "<son ABD işlem günü>"`
+   (zirve grafiği etiketi) ve `"tatil_notu": "<tek cümle: hangi piyasalar kapalıydı, hangi günün kapanışı kullanıldı>"` ekle; betik notu Dünya sekmesine
+   yazar ve bir sonraki çalıştırmada kendisi siler. Matriks FX/emtia (USDTRY dahil) tatil günü bar üretmeyebilir; USDTRY için ForInvest `historicalData` ("USDTRY", period 1440) günlük barı kullan.
    Çıktıdaki ytd değerlerini sağduyuyla kontrol et (bir haftada %20'den fazla sıçrama varsa veri hatasıdır).
 4. OG görselini `img/og-getiriler.png` olarak Read ile aç, bak. Test, commit ("Verileri <tarih> kapanışına güncelle"), push.
 
@@ -122,6 +125,9 @@ Otomatik betik bunlara dokunmaz. EVDS'de "Bitiş" tarihi sayfadaki son aydan yen
 Matriks `historicalData` barSource=nbbo, günlük: NVDA, AAPL, MSFT, GOOGL, AMZN, META, TSLA, QQQ için önceki güncelleme günü ve yeni günün kapanışı.
 Her seride 2026* değeri: usd = (1+eski usd)×(yeni/eski kapanış)−1; tl = (1+usd)×(USDTRY/42,9557)−1; cu ve ct = (1+2025 kümülatifi)×(1+usd ya da tl)−1.
 "Muhteşem Yedili (eşit ağırlık)" = yedi hissenin usd ve tl ortalaması. Sayfadaki tarih metinleri, `scripts/og/nasdaq.html` değerleri, görsel ve `og-nasdaq.png?v=`.
+ABD borsası cuma tatilse (BIST açıkken): hisse fiyatları son ABD işlem gününün kapanışı, kur cumanın kapanışıdır; sayfadaki tarih yine cuma yazılır ve iki açıklama
+metnine "ABD borsaları <gün>'de kapalıydı; hisse fiyatları <önceki gün> kapanışıdır" parantezi eklenir (25 Aralık 2026 örneği). Bir sonraki güncellemede bu parantez
+silinir ve "önceki güncelleme günü" olarak parantezdeki ABD işlem günü alınır. Rakamlar değişmediyse (yalnızca kur %0,1'den az oynadıysa) görsel yeniden üretilmez.
 
 ## Geri alımlar ve ortak alımları (her gün 10:00 ve 20:00) — `scripts/geri_alim_ekle.py`
 Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın amacı pay fiyatını destekleyen hamleleri göstermek:
