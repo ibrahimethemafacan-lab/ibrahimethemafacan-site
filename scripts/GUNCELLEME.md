@@ -241,3 +241,9 @@ Merkez Bankası (BoJ) faiz kararı günleri takvimde mutlaka bulunur (etiket: FE
 Reuters anketi, piyasa fiyatlaması) alınır; ekonomistlerle piyasa ayrışıyorsa ikisi de yazılır. Beklenti henüz
 oluşmadıysa yalnızca mevcut faiz yazılır, toplantı haftasında not güncellenir. BoJ sabit saatte açıklamaz; saat yazılmaz.
 Bu kayıtlar olağan takvim sayılır, öneri beklemeden eklenir.
+
+## Bekçi (prompt'suz denetim) — `scripts/bekci.py`, `.github/workflows/bekci.yml`
+Günde üç kez (10:10, 16:20, 21:40) çalışır: veri dosyalarının son tarihini beklenen tarihle karşılaştırır, `veriler/durum.json` yazar
+(sayfa: `/yonetim/`, noindex), GitHub işiyle güncellenen veri eskidiyse o işi yeniden tetikler (TCMB haftalık, MKK yatırımcı),
+sorun varsa `bekci` etiketli kayıt (issue) açar, düzelince kapatır. Yeni bir veri/sayfa eklenince `KONTROLLER` listesine bir işlev ekle.
+Deneme: `python3 scripts/bekci.py --yerel --simdi "2027-01-08 09:00"`. Tatiller gündem takvimindeki "Borsa İstanbul kapalı" maddelerinden okunur.
