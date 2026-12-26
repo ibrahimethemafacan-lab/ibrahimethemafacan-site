@@ -24,6 +24,10 @@ jobs:
         env:
           EVDS_KEY: ${{ secrets.EVDS_KEY }}
         run: python3 scripts/tcmb_haftalik_json.py | tee sonuc2.txt
+      - name: Kredi faizleri ve takip oranları
+        env:
+          EVDS_KEY: ${{ secrets.EVDS_KEY }}
+        run: python3 scripts/krediler_json.py || true
       - name: Enflasyon ve beklentiler
         env:
           EVDS_KEY: ${{ secrets.EVDS_KEY }}
@@ -32,7 +36,7 @@ jobs:
         run: |
           git config user.name "tcmb-bot"
           git config user.email "noreply@ibrahimethemafacan.com"
-          git add araclar/makro.html veriler/tcmb-haftalik.json veriler/enflasyon.json
+          git add araclar/makro.html veriler/tcmb-haftalik.json veriler/enflasyon.json veriler/krediler.json
           git diff --cached --quiet && exit 0
           git commit -m "Makro: TCMB haftalık veriler (otomatik) — $(head -1 sonuc.txt) / $(head -1 sonuc2.txt)"
           git pull --rebase origin main

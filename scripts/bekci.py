@@ -100,6 +100,13 @@ def k_tcmb():
                  'Perşembe 14:30 açıklanır; GitHub işi günceller.', 'tcmb-haftalik.yml')
 
 
+def k_kredi():
+    # TCMB haftalık verileriyle aynı takvim: perşembe açıklanır, bir önceki cumanın haftası
+    son = gun(oku('veriler/krediler.json')['d'][-1])
+    r = k_tcmb()
+    return sonuc('Krediler (faizler, takip oranları)', son, gun(r['beklenen']), 'Perşembe 14:30 açıklanır; GitHub işi günceller.', 'tcmb-haftalik.yml')
+
+
 def k_vap():
     son = gun(oku('veriler/vap-yatirimci.json')['guncel'])
     return sonuc('MKK yatırımcı sayıları', son, BUGUN - timedelta(days=1), 'Her gün iki kez GitHub işi günceller.', 'vap-yatirimci.yml')
@@ -140,7 +147,7 @@ def k_enflasyon():
     return r
 
 
-KONTROLLER = [k_piyasa, k_tcmb, k_vap, k_geri_alim, k_gundem, k_enflasyon]
+KONTROLLER = [k_piyasa, k_tcmb, k_kredi, k_vap, k_geri_alim, k_gundem, k_enflasyon]
 
 
 # --- GitHub ve site ---------------------------------------------------------------------------

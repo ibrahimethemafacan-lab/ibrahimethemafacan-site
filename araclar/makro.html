@@ -51,6 +51,13 @@
     .tabs .ti{width:16px;height:16px;flex:none}
     @media (min-width:700px){.tabs{flex-wrap:wrap}}
     .tabs button[aria-selected="true"]{background:var(--accent);color:var(--on-accent)}
+    .kz-top{background:none;border:none;padding:0}
+    .kz-kpi.kpi{margin:0;gap:.8rem;grid-template-columns:repeat(4,1fr)}
+    .kz-kpi.kpi b{font-size:1.45rem;font-weight:600;letter-spacing:-.01em;margin:.15rem 0}
+    .kz-kpi.kpi b i{font-style:normal;font-size:.78rem;font-weight:700;margin-left:.3rem;vertical-align:.15em}
+    .kz-kpi.kpi b i.up{color:var(--down)}.kz-kpi.kpi b i.dn{color:var(--up)}
+    #krediler .chart .lg i.ln{border-radius:2px;width:16px;height:3px}
+    @media (max-width:640px){.kz-kpi.kpi{grid-template-columns:repeat(2,1fr);gap:.8rem .6rem}.kz-kpi.kpi b{font-size:1.2rem}}
     .hf-top{background:var(--panel);border:1px solid var(--rule);border-radius:.8rem;padding:.9rem 1rem 1rem;margin:1rem 0 1.25rem;font-family:var(--sans)}
     .hf-top .hf-et{font-size:.8rem;font-weight:700;color:var(--accent);margin:0 0 .6rem}
     .hf-top .hf-et span{color:var(--navy);font-weight:700}
@@ -314,7 +321,7 @@
 
     <div class="mk-oz" id="mk-oz" aria-label="Öne çıkan göstergeler"></div>
 
-    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg><span class="tl">Dünya piyasaları</span><span class="ts">Dünya</span></button><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="tl">Haftalık TCMB</span><span class="ts">TCMB</span></button><button type="button" role="tab" data-t="yatirimci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.900 1.900 6.500 5.500M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.800c2 .700 3.200 2.400 3.500 5.200"/></svg><span class="tl">Yatırımcı sayıları</span><span class="ts">Yatırımcı</span></button><button type="button" role="tab" data-t="karlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20v-6M11 20V9M16 20v-9M21 20V5"/></svg><span class="tl">Şirket kârları</span><span class="ts">Kârlar</span></button><button type="button" role="tab" data-t="fonlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.500A9 9 0 0 1 20.500 9H15z"/></svg><span class="tl">Fonlar</span><span class="ts">Fonlar</span></button><button type="button" role="tab" data-t="enflasyon" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/><path d="M3 21h18"/></svg><span class="tl">Enflasyon</span><span class="ts">Enflasyon</span></button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg><span class="tl">Kart harcamaları</span><span class="ts">Kart</span></button></nav>
+    <nav class="tabs" role="tablist" aria-label="Bölümler"><button type="button" role="tab" data-t="dunya" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5 7.5h14M5 16.5h14"/></svg><span class="tl">Dünya piyasaları</span><span class="ts">Dünya</span></button><button type="button" role="tab" data-t="haftalik" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="tl">Haftalık TCMB</span><span class="ts">TCMB</span></button><button type="button" role="tab" data-t="yatirimci" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.900 1.900 6.500 5.500M16 4.800a3.500 3.500 0 0 1 0 6.400M18 14.800c2 .700 3.200 2.400 3.500 5.200"/></svg><span class="tl">Yatırımcı sayıları</span><span class="ts">Yatırımcı</span></button><button type="button" role="tab" data-t="karlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20v-6M11 20V9M16 20v-9M21 20V5"/></svg><span class="tl">Şirket kârları</span><span class="ts">Kârlar</span></button><button type="button" role="tab" data-t="fonlar" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.500A9 9 0 0 1 20.500 9H15z"/></svg><span class="tl">Fonlar</span><span class="ts">Fonlar</span></button><button type="button" role="tab" data-t="enflasyon" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 3 8-9"/><path d="M15 6h5v5"/><path d="M3 21h18"/></svg><span class="tl">Enflasyon</span><span class="ts">Enflasyon</span></button><button type="button" role="tab" data-t="kart" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3 10h18M7 15h4"/></svg><span class="tl">Kart harcamaları</span><span class="ts">Kart</span></button><button type="button" role="tab" data-t="krediler" aria-selected="false"><svg class="ti" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.6"/><circle cx="17" cy="17" r="2.6"/></svg><span class="tl">Krediler</span><span class="ts">Kredi</span></button></nav>
 
     <section class="grp" id="haftalik">
       <div class="gh-row"><h2 class="gh">Haftalık TCMB verileri</h2></div>
@@ -395,6 +402,19 @@
       <p class="calc-note">Büyüklükteki değişim net para girişi değildir; fon fiyatlarındaki değişimi de içerir. Aylık seri ay sonu değerleridir ve bir ay gecikmeyle açıklanır; günlük özetteki toplam büyüklük ise son işlem gününe aittir, bu yüzden iki rakam farklıdır. TEFAS'ta işlem görmeyen fonlar (serbest, girişim sermayesi, gayrimenkul) da dahildir; emeklilik fonları dahil değildir. Kaynak: MKK Veri Analiz Platformu (vap.org.tr).<span id="fn-guncel"></span></p>
     </section>
 
+    <section class="grp" id="krediler">
+      <div class="gh-row"><h2 class="gh">Krediler</h2></div>
+      <article class="prose wide"><p>Bankaların yeni açtığı kredilere uyguladığı ortalama faizler ve ödenmeyen kredilerin payı. TCMB'nin her perşembe 14.30'da açıkladığı haftalık verilerdir; açıklandıktan kısa süre sonra kendiliğinden güncellenir.</p></article>
+      <div class="hf-top kz-top"><p class="hf-et">Yeni açılan kredilerde yıllık faiz · <span id="kz-hafta"></span></p><div class="kpi kz-kpi" id="kz-kpi"></div></div>
+      <figure class="chart" id="kz-faiz"><figcaption>Yeni açılan TL kredilerde ağırlıklı ortalama yıllık faiz, %</figcaption><p class="hf-n" id="kz-faiz-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <article class="prose wide"><h3>Takipteki krediler: ödenmeyenlerin payı</h3><p>Ödemesi 90 günden fazla geciken kredi "takipteki alacak" sayılır. Aşağıdaki oran, her kredi türünde takipteki tutarın o türdeki toplam krediye bölünmesiyle bulunur. Oranın yükselmesi, borcunu ödeyemeyenlerin arttığını gösterir.</p></article>
+      <div class="hf-top kz-top"><p class="hf-et">Takipteki kredilerin oranı · <span id="kz-hafta2"></span></p><div class="kpi kz-kpi" id="kz-kpi2"></div></div>
+      <figure class="chart" id="kz-takip"><figcaption>Takipteki kredilerin toplam krediye oranı, %</figcaption><p class="hf-n" id="kz-takip-not"></p><div class="lg"></div><div class="plot"></div></figure>
+      <details class="tbl"><summary>Tablo olarak göster</summary>
+      <div class="twrap"><table class="kt" id="t-kz"><thead><tr><th>Kredi türü</th><th>Kredi, milyar TL</th><th>Takipteki, milyar TL</th><th>Oran, %</th><th>Bir yıl önce, %</th></tr></thead><tbody></tbody></table></div>
+      </details>
+      <p class="calc-note">Faizler, bankaların o hafta yeni açtığı TL kredilerin tutarla ağırlıklandırılmış ortalamasıdır; masraf ve vergiler dahil değildir, bu yüzden bankada karşılaşılan toplam maliyet daha yüksektir. Takip oranı = takipteki tutar / (canlı kredi + takipteki tutar). Ticari satırı ticari ve diğer kredilerin toplamıdır; kurumsal kredi kartlarını da içerir. Katılım bankaları dahil, yurt içi şubeler. Kaynak: TCMB EVDS (haftalık para ve banka istatistikleri).<span id="kz-guncel"></span></p>
+    </section>
         <section class="grp" id="dunya">
       <div class="gh-row"><svg class="gh-art" viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle cx="26" cy="30" r="20" fill="#E6F0FE" stroke="#0E3A8C" stroke-width="2.5"/><ellipse cx="26" cy="30" rx="9" ry="20" stroke="#0E3A8C" stroke-width="1.8"/><line x1="6" y1="30" x2="46" y2="30" stroke="#0E3A8C" stroke-width="1.8"/><path d="M9 20 H43 M9 40 H43" stroke="#A9C6FF" stroke-width="1.8"/>
 <polyline points="30,54 40,44 47,48 60,30" stroke="#1A5FFF" stroke-width="3"/><polyline points="53,30 60,30 60,37" stroke="#1A5FFF" stroke-width="3"/><circle cx="14" cy="56" r="5" fill="#E8B43A" stroke="#0E3A8C" stroke-width="1.8"/></svg><h2 class="gh">Dünya piyasaları</h2></div>
@@ -988,11 +1008,57 @@
     })();
     /* ---- sekmeler ---- */
     var TB=document.querySelectorAll('.tabs button');
+    (function(){
+      var NS='http://www.w3.org/2000/svg',KZ=null,MAVI='#1A5FFF',SARI='#F2A20C',YESIL='#12936B',MOR='#8A5CF6',AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+      function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e;}
+      function f(v,d){return v.toLocaleString('tr-TR',{minimumFractionDigits:d,maximumFractionDigits:d});}
+      function nice(mn,mx,n){var r=mx-mn||1,st=Math.pow(10,Math.floor(Math.log10(r/n))),e=r/n/st;st*=e>=5?10:e>=2?5:e>=1?2:1;var a=Math.floor(mn/st)*st,b=Math.ceil(mx/st)*st,t=[];for(var v=a;v<=b+st/2;v+=st)t.push(+v.toFixed(6));return t;}
+      function hafta(d){var p=d.split('-'),b=new Date(+p[2],+p[1]-1,+p[0]),a=new Date(b);a.setDate(b.getDate()-6);return a.getDate()+(a.getMonth()!==b.getMonth()?' '+AY[a.getMonth()]:'')+'–'+b.getDate()+' '+AY[b.getMonth()]+' '+p[2];}
+      function grafik(id,seri,ond,etiket){
+        var box=document.querySelector('#'+id+' .plot');box.innerHTML='';
+        var D=KZ.d,n=D.length,w=box.clientWidth||680,mob=w<520,h=mob?250:300,m={t:16,r:mob?44:52,b:26,l:mob?30:38};
+        var hep=[];seri.forEach(function(s){s.v.forEach(function(v){if(v!=null)hep.push(v);});});
+        var ys=nice(Math.min.apply(null,hep.concat(ond?[0]:[])),Math.max.apply(null,hep),5),lo=ys[0],hi=ys[ys.length-1];
+        var svg=el('svg',{viewBox:'0 0 '+w+' '+h,height:h,role:'img','aria-label':etiket});box.appendChild(svg);
+        var X=function(i){return m.l+(w-m.l-m.r)*i/(n-1);},Y=function(v){return m.t+(hi-v)/(hi-lo)*(h-m.t-m.b);};
+        ys.forEach(function(v){svg.appendChild(el('line',{x1:m.l,x2:w-m.r,y1:Y(v),y2:Y(v),stroke:'var(--rule)','stroke-width':1,'stroke-dasharray':'2 4'}));svg.appendChild(el('text',{x:m.l-6,y:Y(v)+4,'text-anchor':'end'},f(v,0)));});
+        D.forEach(function(d,i){var p=d.split('-');if(+p[0]<=7&&(p[1]==='01'||p[1]==='07')){if(mob&&p[1]==='07'&&i<8)return;svg.appendChild(el('text',{x:X(i),y:h-8,'text-anchor':i<4?'start':'middle'},AY[+p[1]-1]+" '"+p[2].slice(2)));svg.appendChild(el('line',{x1:X(i),x2:X(i),y1:h-m.b,y2:h-m.b+4,stroke:'var(--muted)','stroke-width':1}));}});
+        var uc=[];
+        seri.forEach(function(s){var pts=[];s.v.forEach(function(v,i){if(v!=null)pts.push(X(i).toFixed(1)+','+Y(v).toFixed(1));});
+          svg.appendChild(el('polyline',{points:pts.join(' '),fill:'none',stroke:s.c,'stroke-width':s.k?2.6:2,'stroke-linejoin':'round','stroke-linecap':'round'}));
+          var v=s.v[n-1];svg.appendChild(el('circle',{cx:X(n-1),cy:Y(v),r:3.6,fill:s.c,stroke:'var(--panel)','stroke-width':1.2}));uc.push({y:Y(v),v:v,c:s.c});});
+        uc.sort(function(a,b){return a.y-b.y;});for(var i=1;i<uc.length;i++)if(uc[i].y-uc[i-1].y<13)uc[i].y=uc[i-1].y+13;
+        for(i=uc.length-1;i>=0;i--){if(uc[i].y>h-m.b)uc[i].y=h-m.b;if(i<uc.length-1&&uc[i+1].y-uc[i].y<13)uc[i].y=uc[i+1].y-13;}
+        uc.forEach(function(u){svg.appendChild(el('text',{x:X(n-1)+8,y:u.y+4,style:'font-weight:700;fill:'+u.c},f(u.v,ond?2:1)));});
+        document.querySelector('#'+id+' .lg').innerHTML=seri.map(function(s){return '<span><i class="ln" style="background:'+s.c+'"></i>'+s.n+'</span>';}).join('');
+      }
+      function kpi(ad,v,o,d,birim){var fark=v-o,c=Math.abs(fark)<.005?'':(fark>0?'up':'dn');
+        return '<div><span>'+ad+'</span><b>%'+f(v,d)+(c?'<i class="'+c+'">'+(fark>0?'▲':'▼')+' '+f(Math.abs(fark),d)+'</i>':'')+'</b><span>bir yıl önce %'+f(o,d)+'</span></div>';}
+      function draw(){
+        var n=KZ.d.length,L=n-1,Y1=n-53,F=KZ.f,T=KZ.t;
+        document.getElementById('kz-hafta').textContent=document.getElementById('kz-hafta2').textContent=hafta(KZ.d[L])+' haftası';
+        document.getElementById('kz-kpi').innerHTML=kpi('Konut kredisi',F.kon[L],F.kon[Y1],2)+kpi('İhtiyaç kredisi',F.iht[L],F.iht[Y1],2)+kpi('Taşıt kredisi',F.tas[L],F.tas[Y1],2)+kpi('Ticari kredi',F.tic[L],F.tic[Y1],2);
+        document.getElementById('kz-kpi2').innerHTML=kpi('Bireysel kredi kartı',T.kart[L],T.kart[Y1],2)+kpi('İhtiyaç kredisi',T.iht[L],T.iht[Y1],2)+kpi('Ticari krediler',T.tic[L],T.tic[Y1],2)+kpi('Konut kredisi',T.kon[L],T.kon[Y1],2);
+        grafik('kz-faiz',[{n:'İhtiyaç',v:F.iht,c:SARI},{n:'Ticari',v:F.tic,c:MOR},{n:'Taşıt',v:F.tas,c:YESIL},{n:'Konut',v:F.kon,c:MAVI,k:1}],false,'Kredi faizleri');
+        grafik('kz-takip',[{n:'İhtiyaç',v:T.iht,c:SARI},{n:'Bireysel kredi kartı',v:T.kart,c:MAVI,k:1},{n:'Ticari',v:T.tic,c:MOR},{n:'Taşıt',v:T.tas,c:YESIL}],true,'Takipteki kredilerin oranı');
+        var en=function(o){var k='',m=-1;for(var a in o){var d=o[a][L]-o[a][Y1];if(d>m){m=d;k=a;}}return [k,m];},AD={kart:'bireysel kredi kartlarında',iht:'ihtiyaç kredilerinde',kon:'konut kredilerinde',tas:'taşıt kredilerinde',tic:'ticari kredilerde'};
+        document.getElementById('kz-faiz-not').textContent='Bir yıl önceye göre konut kredisi faizi '+f(Math.abs(F.kon[L]-F.kon[Y1]),2)+' puan '+(F.kon[L]>F.kon[Y1]?'yükseldi':'geriledi')+', ihtiyaç kredisi faizi '+f(Math.abs(F.iht[L]-F.iht[Y1]),2)+' puan '+(F.iht[L]>F.iht[Y1]?'yükseldi':'geriledi')+'.';
+        var e=en(T);document.getElementById('kz-takip-not').textContent='Son bir yılda takip oranı en çok '+AD[e[0]]+' arttı: %'+f(T[e[0]][Y1],2)+' seviyesinden %'+f(T[e[0]][L],2)+' seviyesine.';
+        document.querySelector('#t-kz tbody').innerHTML=[['Bireysel kredi kartı','kart'],['İhtiyaç kredisi','iht'],['Konut kredisi','kon'],['Taşıt kredisi','tas'],['Ticari ve diğer krediler','tic']].map(function(r){var k=r[1];
+          return '<tr><td>'+r[0]+'</td><td>'+f(KZ.st[k],0)+'</td><td>'+f(KZ.tt[k],1)+'</td><td>'+f(T[k][L],2)+'</td><td>'+f(T[k][Y1],2)+'</td></tr>';}).join('');
+      }
+      window.KZdraw=function(){if(KZ)draw();};
+      fetch('/veriler/krediler.json',{cache:'no-cache'}).then(function(r){return r.json();}).then(function(J){KZ=J;
+        var g=J.guncel.split('-');document.getElementById('kz-guncel').textContent=' Son güncelleme: '+g[0]+'.'+g[1]+'.'+g[2]+'.';
+        var s=document.getElementById('krediler');if(s&&!s.hidden)draw();}).catch(function(){});
+      var zt;window.addEventListener('resize',function(){clearTimeout(zt);zt=setTimeout(function(){var s=document.getElementById('krediler');if(KZ&&s&&!s.hidden)draw();},150);});
+    })();
     function sel(t,push){TB.forEach(function(b){b.setAttribute('aria-selected',b.dataset.t===t);});document.querySelectorAll('section.grp').forEach(function(s){s.hidden=s.id!==t;});
       CH.forEach(function(c){if(document.getElementById(t).contains(document.getElementById(c[0])))draw(c[0],c[1]);});
       if(t==='haftalik'&&window.HFdraw)HFdraw();
       if(t==='yatirimci'&&window.YTdraw)YTdraw();
       if(t==='karlar'&&window.KRdraw)KRdraw();
+      if(t==='krediler'&&window.KZdraw)KZdraw();
       if(t==='enflasyon'&&window.ENdraw)ENdraw();
       if(t==='fonlar'&&window.FNdraw)FNdraw();
       if(t==='kart'&&window.KTdraw)KTdraw();

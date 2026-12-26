@@ -247,3 +247,7 @@ Günde üç kez (10:10, 16:20, 21:40) çalışır: veri dosyalarının son tarih
 (sayfa: `/yonetim/`, noindex), GitHub işiyle güncellenen veri eskidiyse o işi yeniden tetikler (TCMB haftalık, MKK yatırımcı),
 sorun varsa `bekci` etiketli kayıt (issue) açar, düzelince kapatır. Yeni bir veri/sayfa eklenince `KONTROLLER` listesine bir işlev ekle.
 Deneme: `python3 scripts/bekci.py --yerel --simdi "2027-01-08 09:00"`. Tatiller gündem takvimindeki "Borsa İstanbul kapalı" maddelerinden okunur.
+
+## Krediler sekmesi (`araclar/makro.html#krediler`) — otomatik
+Veri: `veriler/krediler.json` (son 130 hafta; faizler TP.KTF10/11/12/17, takip oranı = takipteki/(canlı+takipteki), TP.HPBITABLO6.*).
+`scripts/krediler_json.py` TCMB haftalık iş akışının içinde her perşembe çalışır; Bekçi izler. Elle yapılacak bir şey yok.
