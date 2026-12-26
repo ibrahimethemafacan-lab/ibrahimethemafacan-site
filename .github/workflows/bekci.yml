@@ -1,0 +1,37 @@
+name: Bekçi
+# Verilerin güncelliğini denetler, eskiyen otomatik işleri yeniden tetikler, sorun varsa kayıt (issue) açar.
+on:
+  schedule:
+    - cron: '10 7 * * *'     # her gün 10:10 TR
+    - cron: '20 13 * * *'    # her gün 16:20 TR (perşembe TCMB verisinden sonra)
+    - cron: '40 18 * * *'    # her gün 21:40 TR
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  actions: write
+concurrency:
+  group: bekci
+  cancel-in-progress: false
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            veriler
+            gundem/takvim.json
+            hisseler/geri-alim.json
+          sparse-checkout-cone-mode: false
+      - name: Denetle
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/bekci.py
+      - name: Durumu kaydet
+        run: |
+          git config user.name "bekci-bot"; git config user.email "actions@users.noreply.github.com"
+          git add veriler/durum.json
+          git diff --cached --quiet || (git commit -q -m "Bekçi: durum güncellendi" && git pull -q --rebase origin main && git push -q)
