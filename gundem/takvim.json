@@ -164,7 +164,7 @@
     "saat": "10:00",
     "baslik": "Aralık ayı enflasyonu (TÜFE ve Yİ-ÜFE)",
     "etiket": "Türkiye",
-    "not": "Kasım: aylık %1,11, yıllık %30,08",
+    "not": "Kasım: aylık %1,11, yıllık %30,08 · Beklenti: aylık %0,73, yıllık %29,87",
     "url": "/araclar/makro.html#enflasyon",
     "onemli": true
   },
@@ -214,6 +214,7 @@
     "saat": "16:30",
     "baslik": "ABD tüketici enflasyonu (Aralık)",
     "etiket": "ABD",
+    "not": "Kasım: aylık −%0,1, yıllık %3,7",
     "onemli": true
   },
   {
@@ -233,7 +234,8 @@
     "tarih": "2027-01-14",
     "saat": "16:30",
     "baslik": "ABD üretici enflasyonu (Aralık)",
-    "etiket": "ABD"
+    "etiket": "ABD",
+    "not": "Önceki: aylık −%0,1"
   },
   {
     "tarih": "2027-01-14",
@@ -246,13 +248,21 @@
     "tarih": "2027-01-15",
     "saat": "16:30",
     "baslik": "ABD perakende satışları (Aralık)",
-    "etiket": "ABD"
+    "etiket": "ABD",
+    "not": "Önceki: aylık %0,0"
   },
   {
     "tarih": "2027-01-18",
     "baslik": "Martin Luther King Günü: ABD borsaları kapalı",
     "etiket": "ABD",
     "onemli": true
+  },
+  {
+    "tarih": "2027-01-21",
+    "saat": "10:00",
+    "baslik": "Tüketici güveni (Ocak)",
+    "etiket": "Türkiye",
+    "not": "Önceki: 85,6"
   },
   {
     "tarih": "2027-01-21",
@@ -302,6 +312,13 @@
     "saat": "16:30",
     "baslik": "ABD PCE enflasyonu (Aralık)",
     "etiket": "ABD"
+  },
+  {
+    "tarih": "2027-02-04",
+    "saat": "14:30",
+    "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
+    "etiket": "Türkiye",
+    "url": "/araclar/makro.html#haftalik"
   },
   {
     "tarih": "2027-02-04",
