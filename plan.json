@@ -1,1 +1,22 @@
-[["okuma-turkce", "turkce_1"], ["okuma-genelkultur", "genelkultur_1"], ["okuma-mevzuat", "mevzuat_1"], ["okuma-mevzuat", "mevzuat_2"], ["okuma-genel-beslenme", "genel_beslenme_1"], ["okuma-genel-beslenme", "genel_beslenme_2"], ["okuma-genel-beslenme", "genel_beslenme_3"], ["okuma-genel-beslenme", "genel_beslenme_4"], ["okuma-genel-beslenme", "genel_beslenme_5"], ["okuma-genel-beslenme", "genel_beslenme_6"], ["okuma-genel-beslenme", "genel_beslenme_7"], ["okuma-genel-beslenme", "genel_beslenme_8"], ["okuma-biyokimya", "biyokimya_1"], ["okuma-biyokimya", "biyokimya_2"], ["okuma-biyokimya", "biyokimya_3"], ["okuma-biyokimya", "biyokimya_4"], ["okuma-biyokimya", "biyokimya_5"], ["okuma-biyokimya", "biyokimya_6"], ["okuma-biyokimya", "biyokimya_7"], ["okuma-biyokimya", "biyokimya_8"], ["okuma-biyokimya", "biyokimya_9"], ["okuma-biyokimya", "biyokimya_10"], ["okuma-biyokimya", "biyokimya_11"], ["okuma-diyet-tedavisi", "diyet_tedavisi_1"], ["okuma-diyet-tedavisi", "diyet_tedavisi_2"], ["okuma-diyet-tedavisi", "diyet_tedavisi_3"], ["okuma-diyet-tedavisi", "diyet_tedavisi_4"], ["okuma-diyet-tedavisi", "diyet_tedavisi_5"], ["okuma-diyet-tedavisi", "diyet_tedavisi_6"], ["okuma-diyet-tedavisi", "diyet_tedavisi_7"], ["okuma-diyet-tedavisi", "diyet_tedavisi_8"], ["okuma-diyet-tedavisi", "diyet_tedavisi_9"], ["okuma-diyet-tedavisi", "diyet_tedavisi_10"], ["okuma-diyet-tedavisi", "diyet_tedavisi_11"], ["okuma-diyet-tedavisi", "diyet_tedavisi_12"], ["okuma-diyet-tedavisi", "diyet_tedavisi_13"], ["okuma-diyet-tedavisi", "diyet_tedavisi_14"], ["okuma-diyet-tedavisi", "diyet_tedavisi_15"], ["okuma-diyet-tedavisi", "diyet_tedavisi_16"], ["okuma-diyet-tedavisi", "diyet_tedavisi_17"], ["okuma-diyet-tedavisi", "diyet_tedavisi_18"], ["okuma-anne-cocuk", "anne_cocuk_1"], ["okuma-anne-cocuk", "anne_cocuk_2"], ["okuma-anne-cocuk", "anne_cocuk_3"], ["okuma-anne-cocuk", "anne_cocuk_4"], ["okuma-anne-cocuk", "anne_cocuk_5"], ["okuma-anne-cocuk", "anne_cocuk_6"], ["okuma-anne-cocuk", "anne_cocuk_7"], ["okuma-anne-cocuk", "anne_cocuk_8"], ["okuma-anne-cocuk", "anne_cocuk_9"], ["okuma-sporcu", "sporcu_1"], ["okuma-sporcu", "sporcu_2"], ["okuma-sporcu", "sporcu_3"], ["okuma-yasli", "yasli_1"], ["okuma-yasli", "yasli_2"], ["okuma-yasli", "yasli_3"], ["okuma-yasli", "yasli_4"], ["okuma-yasli", "yasli_5"], ["okuma-toplu-beslenme", "toplu_beslenme_1"], ["okuma-toplu-beslenme", "toplu_beslenme_2"], ["okuma-toplu-beslenme", "toplu_beslenme_3"], ["okuma-toplu-beslenme", "toplu_beslenme_4"], ["okuma-toplum-epidemiyoloji", "toplum_epidemiyoloji_1"], ["okuma-toplum-epidemiyoloji", "toplum_epidemiyoloji_2"], ["okuma-toplum-epidemiyoloji", "toplum_epidemiyoloji_3"], ["okuma-fonksiyonel", "fonksiyonel_1"], ["okuma-fonksiyonel", "fonksiyonel_2"], ["okuma-fonksiyonel", "fonksiyonel_3"]]
+[
+[
+"idari-yargilama-hukuku",
+"kur"
+],
+[
+"idari-yargilama-hukuku",
+"uyu"
+],
+[
+"idari-yargilama-hukuku",
+"ipt"
+],
+[
+"idari-yargilama-hukuku",
+"sur"
+],
+[
+"idari-yargilama-hukuku",
+"ky"
+]
+]
