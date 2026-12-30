@@ -1,0 +1,166 @@
+{
+ "tip": "tek",
+ "b": {
+  "gir": [
+   "Şimdi bu bölümün çıkmış soru tekrarı. Kitabın işaretlediği iki yer var. Tanımlar ve şahsilik.",
+   "Tanımlar. Vatandaş kimdir? Fiili işlediği sırada Türk vatandaşı olan kişi. Çocuk kimdir? Henüz 18 yaşını doldurmamış kişi. Kamu görevlisi kimdir? Kamusal faaliyetin yürütülmesine atama veya seçilme yoluyla ya da herhangi bir surette sürekli, süreli veya geçici olarak katılan kişi. Geçici katılan da kamu görevlisidir, şık buradan gelir. Yargı görevi yapan deyimine kimler girer? Yüksek mahkemeler ile adli ve idari mahkemelerin üye ve hâkimleri, Cumhuriyet savcısı ve avukat. Avukatı unutma. Gece vakti nedir? Güneşin batmasından 1 saat sonra başlar, doğmasından 1 saat önce biter.",
+   "Şahsilik. Kimse başkasının fiilinden dolayı sorumlu tutulamaz. Tüzel kişi hakkında ceza yaptırımı uygulanamaz ama güvenlik tedbiri uygulanabilir. Bu tedbirler iznin iptali ve müsaderedir ve yalnızca özel hukuk tüzel kişilerine uygulanır."
+  ],
+  "zam": [
+   "Şimdi çıkmış soru tekrarı. Zaman bakımından uygulama 4 kez çıktı.",
+   "Aleyhe kanun geçmişe uygulanmaz. Lehe kanun geçmişe uygulanır, infaz aşamasında bile. Fiil sonradan suç olmaktan çıkarsa, hükmedilen cezanın infazı ve kanuni neticeleri kendiliğinden kalkar. Lehe kanun nasıl bulunur? Eski ve yeni kanun olaya ayrı ayrı, bütün hükümleriyle uygulanır ve sonuçlar karşılaştırılır. İkisinden parça parça alınıp karma uygulama yapılamaz.",
+   "Yer bakımından. Yurt dışında işlense bile fail vatandaş da olsa yabancı da olsa Türk kanununun uygulandığı suçlar, yani 13. madde, 3 kez çıktı. Soykırım, insanlığa karşı suçlar, göçmen kaçakçılığı, insan ticareti, işkence, çevrenin kasten kirletilmesi, uyuşturucu imal ve ticareti, parada sahtecilik ve devlete karşı suçların bir kısmı. Bu listeyi tanıman yeter.",
+   "Mahsup da 3 kez çıktı. Yabancı ülkede gözaltında, gözlem altında, tutuklulukta veya hükümlülükte geçen süre, aynı suçtan Türkiyede verilecek cezadan mahsup edilir.",
+   "Görev suçları. Yabancı ülkede Türkiye namına memuriyet veya görev üstlenip bundan dolayı suç işleyen kişi, orada mahkûm olmuş olsa bile Türkiyede yeniden yargılanır.",
+   "Yabancı kanunun göz önünde bulundurulması. Yurt dışında işlenen suçta verilecek ceza, o ülke kanunundaki cezanın üst sınırını aşamaz. İki istisna var. Suç Türkiyenin güvenliğine karşı veya zararına ise ya da Türk vatandaşına yahut Türk kanunlarına göre kurulmuş özel hukuk tüzel kişisine karşı işlenmişse bu sınır uygulanmaz.",
+   "İkame yargı ne demek? Yabancının yurt dışında yabancıya karşı işlediği suç için, suçluyu geri ver ya da kendin yargıla düşüncesi."
+  ],
+  "iad": [
+   "Şimdi çıkmış soru tekrarı. Suçluların iadesi, bütün ceza genelin en çok sorulan konularından biri. Kitapta 15 kez işaretli. Bu yüzden iade edilemeyen hâlleri say say bitir.",
+   "Bir. Türk vatandaşı iade edilmez. İstisnası, Uluslararası Ceza Divanına taraf olmanın gerektirdiği yükümlülükler.",
+   "İki. Düşünce suçu, siyasi suç ve siyasi suçla bağlantılı suç.",
+   "Üç. Sırf askerî suç.",
+   "Dört. Türkiyenin güvenliğine karşı ya da Türkiyenin, bir Türk vatandaşının veya Türk tüzel kişisinin zararına işlenen suç.",
+   "Beş. Türkiyenin yargılama yetkisine giren suç.",
+   "Altı. Zamanaşımına veya affa uğramış suç.",
+   "Yedi. Aynı fiilden Türkiyede beraat veya mahkûmiyet kararı verilmiş olması.",
+   "Sekiz. Ölüm cezası veya insan onuruyla bağdaşmayan ceza gerektiren suç. Yalnız talep eden devlet, cezanın infaz edilmeyeceğine dair yeterli güvence verirse talep kabul edilebilir.",
+   "Dokuz. Kişinin ırkı, dini, vatandaşlığı, sosyal grubu veya siyasi görüşü yüzünden kovuşturulacağına ya da işkence göreceğine dair kuvvetli şüphe.",
+   "Şimdi iki eşik. Soruşturma ve kovuşturma için, her iki devletin hukukuna göre cezanın üst sınırı en az 1 yıl olmalı. Kesinleşmiş mahkûmiyette, hükmolunan ceza en az 4 ay olmalı. 1 yıl ve 4 ay. Bunları karıştırma.",
+   "Kişinin 18 yaşını doldurmamış olması, uzun zamandır Türkiyede bulunması veya evli olması ise zorunlu ret değil, takdire bağlı ret sebebidir.",
+   "İkinci konu dokunulmazlıklar. Yasama sorumsuzluğu mutlaktır. Oy, söz ve düşünceleri kapsar. Milletvekilliği bittikten sonra da sürer. Meclis kararıyla kaldırılamaz ve feragat edilemez. Şahsi cezasızlık nedenidir, hukuka uygunluk nedeni değildir. Bu yüzden suça katılan diğer kişiler cezalandırılabilir. Yasama dokunulmazlığı ise geçicidir. Üyelik süresince geçerlidir, Meclis kararıyla kaldırılabilir ve muhakeme engelidir. Ağır cezayı gerektiren suçüstü hâlinde geçerli değildir."
+  ],
+  "mad": [
+   "Şimdi çıkmış soru tekrarı. Hareket konusu 9 kez, fail konusu 4 kez çıktı.",
+   "Hareket, insanın iradi davranışıdır. Refleks, düşünce, hayvan hareketi ve doğa olayı hareket değildir. Ama hayvanı insan yönlendiriyorsa insan hareketi vardır. Hareketsiz suç olmaz.",
+   "Hareketin tekliği. Aynı neticeye yönelik hareketler arasında zaman aralığı kısaysa tek hareket sayılır. Bir kişiye dört el ateş ederek öldürme tek öldürmedir. Peş peşe hakaret tek hakarettir. Mağazadan televizyonu, buzdolabını ve çamaşır makinesini almak tek hırsızlıktır. Ama bugün dövdüğünü ertesi gün yeniden döverse iki yaralama vardır.",
+   "Seçimlik hareketli suç. Kanunun saydığı hareketlerden biri yeter. Hepsi yapılsa bile tek suç oluşur. Tamire bırakılan telefonu hem satan hem de teslim aldığını inkâr eden kişi, tek güveni kötüye kullanma suçundan sorumludur.",
+   "Fail. Yalnızca gerçek kişi fail olabilir. Özgü suçu yalnızca belirli sıfattaki kişi işleyebilir. Zimmet ve işkence özgü suçtur. Aynı fiili kamu görevlisi olmayan yaparsa işkence değil, eziyet olur. Kasten öldürme, hırsızlık ve dolandırıcılık özgü suç değildir. Görünüşte özgü suçta temel hâli herkes işleyebilir, yalnızca nitelikli hâli belli kişilerce işlenir.",
+   "Sırf hareket suçları. Hareketle birlikte tamamlanır. Hakaret, tehdit, konut dokunulmazlığının ihlali, yalan tanıklık ve iftira. Öldürme ve yaralama ise neticeli suçtur.",
+   "Ani suç ve kesintisiz suç. Kasten öldürme ani suçtur. Kişiyi hürriyetinden yoksun kılma, örgüt kurma, ruhsatsız silah bulundurma kesintisiz suçtur. Birden çok evlilik kesintisiz suç değildir. Çünkü fail neticeye kendi iradesiyle son veremez."
+  ],
+  "kas": [
+   "Şimdi çıkmış soru tekrarı. Taksirin türleri 12 kez çıktı. Soru neredeyse hep aynı. Olası kast mı, bilinçli taksir mi?",
+   "Ayıracın şu cümle olsun. Olası kastta fail, olursa olsun der. Neticeyi öngörür ve kabullenir. Bilinçli taksirde fail, olmaz inşallah der. Neticeyi öngörür ama istemez, gerçekleşmeyeceğine güvenir. Basit taksirde ise neticeyi öngörmemiştir ama dikkat etseydi öngörebilirdi.",
+   "Örnekler. Panik yaratmak için kalabalıkta bomba patlatan kişi, ölümlerden olası kastla sorumludur. Sirkte ortağının kafasındaki elmaya bıçak atıp ortağını vuran, bilinçli taksirle sorumludur. Fren yerine gaza basıp yayaya çarpan, basit taksirle sorumludur. Birini hedef alıp ateş eden kişinin mermisi, hedefin çok yakınında duran başkasına isabet ederse, o kişi bakımından olası kast vardır.",
+   "Cezaya etkisi. Olası kast cezayı indirir. Bilinçli taksir cezayı artırır. Fail neticenin kesin gerçekleşeceğini görerek devam ediyorsa olası değil, doğrudan kast vardır.",
+   "Taksirin unsurları. Taksirli hâl kanunda açıkça cezalandırılmış olmalı. Hareket iradi olmalı. Netice istenmemiş olmalı. Nedensellik bağı bulunmalı. Dikkat ve özen yükümlülüğü ihlal edilmeli. Netice öngörülebilir olmalı. Hırsızlık, mala zarar verme, dolandırıcılık, hakaret ve tehdidin taksirli hâli yoktur.",
+   "Neticesi sebebiyle ağırlaşmış suç. Fail yaralamak için vurdu, mağdur beyin kanamasından öldü. Ölümden sorumlu olması için en azından taksiri bulunmalı. O da yoksa yalnızca kasten yaralamadan sorumlu olur.",
+   "Kastın zamanı. Hareket sırasında var olması yeterlidir. Denize attığı kişiyi sonra pişman olup kurtaramayan fail, kasten öldürmeden sorumludur.",
+   "Taksirde kusur. Taksirli suçu birden fazla kişi işlerse herkes kendi kusurundan sorumludur, cezalar ayrı ayrı belirlenir. Kazada kendi çocuğunun ölümüne neden olan babada, basit taksirde ceza verilmez. Bilinçli taksirde ceza indirilebilir. Kasıtlı suçta bu hüküm hiç uygulanmaz."
+  ],
+  "kus": [
+   "Şimdi çıkmış soru tekrarı. Burada iyi dinle. Haksız tahrik 17 kez çıkmış. Ceza genelin birincisi.",
+   "Tanım. Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işlemek. Sonucu, cezanın indirilmesi. Kusurluluğu kaldırmaz, azaltır.",
+   "Şartlar. Tahrik eden bir fiil olacak. Bu fiil haksız olacak. Suç olması gerekmez, hukuka aykırı olması yeter. Fiil faile yönelmiş olmak zorunda değildir, yakınına hatta hiç tanımadığı birine yönelmiş olabilir. Suç, tahrik edene karşı işlenmeli. Çocuğunu döveni döven yararlanır, onun çocuğunu döven yararlanamaz.",
+   "Aranmayan iki şey var, sınav hep buraya basar. Derhal tepki aranmaz. Elem sürdükçe yıllar sonra da uygulanır. Oran da aranmaz. Hakaret edeni öldüren kişi de yararlanabilir.",
+   "Uygulanmayan yerler. Hukuka uygun fiile karşı haksız tahrik olmaz. Kendisini icraya vereni döven yararlanamaz. Töre saikiyle ve kan gütme saikiyle bir arada bulunmaz. Yaş küçüklüğü ve takdiri indirimle bir arada bulunabilir. Tahrik edenin akıl hastası veya çocuk olması fiilin haksızlığını kaldırmaz.",
+   "İkinci sırada 9 kez çıkan zorunluluk hâli var. Ağır ve muhakkak bir tehlike olacak. Kişi buna bilerek neden olmamış olacak. Başka türlü korunma imkânı bulunmayacak. Tehlikeye katlanma yükümlülüğü olmayacak. Asker, itfaiyeci ve gemi kaptanı yararlanamaz. Verilen zarar, tehdit eden zarardan fazla olamaz. Kaçmak mümkünse kaçmak gerekir. Hayvan saldırısına karşı koymak meşru savunma değil, zorunluluk hâlidir. Zarar gören hakkaniyete göre tazminat isteyebilir.",
+   "Yaş küçüklüğü. 12 yaşını doldurmamışsa ceza yok. 12 ile 15 arasında isnat yeteneği araştırılır. 15 ile 18 arasında ceza indirilir. Sağır ve dilsizde üçer yıl ekle. 15, 18, 21.",
+   "Akıl hastalığı. Tam ise ceza verilmez, güvenlik tedbiri uygulanır. Kısmi ise ağırlaştırılmış müebbet ve müebbette ceza indirilir, süreli hapiste indirilebilir ve ayrıca güvenlik tedbirine hükmolunur.",
+   "Alkol. İrade dışı alınmışsa ceza verilmez. İradi alınmışsa ceza verilir. Uykusuz yola çıkıp direksiyonda uyuyan şoför geçici nedenden yararlanamaz.",
+   "Tehdit altında suç işleyene ceza verilmez, tehdidi kullanan fail sayılır. Ama tehdit muhakkak ve ağır olmalı."
+  ],
+  "hat": [
+   "Şimdi çıkmış soru tekrarı. Hedefte sapma 7 kez çıktı.",
+   "Tek neticeli sapma. Ahmeti öldürmek için ateş etti, mermi Burağa isabet etti ve Burak öldü. Ahmet bakımından öldürmeye teşebbüs vardır. Burak bakımından dört ihtimal var. Göze almışsa olası kast. Öngörmüş ama istememişse bilinçli taksir. Öngörmemişse basit taksir. Öngörülemezse kaza ve tesadüf.",
+   "Çift neticeli sapma, 3 kez çıktı. Hem Ahmet hem Burak öldü. Ahmet bakımından kasten öldürme. Burak bakımından yine aynı dört ihtimal.",
+   "Hedefte sapmayı şahısta hatayla karıştırma. Şahısta hatada fail kişiyi başkası sanır, kastı kalkmaz. Sapmada fail kişiyi doğru bilir ama isabet başkasına olur.",
+   "Suçta sapma. Cam kırmak için attığı taş yoldan geçeni yaraladı. Mala zarar vermeye teşebbüs ve yaralama. Tersi olursa, yani adamı yaralamak için attığı taş camı kırarsa, yaralamaya teşebbüs vardır. Cam bakımından yalnızca olası kast varsa ceza verilir, çünkü taksirle mala zarar verme suç değildir.",
+   "Maddi unsurda hata, 5 kez. Kastı kaldırır, taksirli sorumluluk saklıdır. Tavşan sanıp avcıyı vuran, taksirle yaralamadan sorumludur. Başkasının bavulunu kendisinin sanıp alan kişiye ceza verilmez. Çünkü taksirle hırsızlık yoktur.",
+   "Haksız tahrikin koşullarında hata, 3 kez. Karısına saldıranı döveceğim diye ikiz kardeşini döven kişi, hatası kaçınılmazsa haksız tahrikten yararlanır. Meşru savunma ve zorunluluk hâlinin koşullarında da kural aynı. Kaçınılmaz hata yararlandırır.",
+   "Nitelikli hâlde hata. Kalıbı tek cümle. Hafifletici her durumda uygulanır, ağırlaştırıcı hiçbir durumda uygulanmaz. Babasını öldürdüğünü sanıp komşusunu öldürene ağırlaştırıcı uygulanmaz.",
+   "Hukuki hata. Kanunu bilmemek mazeret değildir. İstisnası kaçınılmaz haksızlık yanılgısıdır, o zaman ceza verilmez.",
+   "Nedensellik bağında sapma. Boğulsun diye nehre attığı kişi kafasını kayaya çarparak öldü. Sonuç değişmez, kasten öldürmedir."
+  ],
+  "huk": [
+   "Şimdi çıkmış soru tekrarı. Meşru savunma 15 kez çıktı. Şartlarını saldırı ve savunma diye ikiye ayır.",
+   "Saldırı. Haksız bir saldırı olacak. Suç olması gerekmez. Devam ediyor olacak ya da gerçekleşmesi veya tekrarı muhakkak olacak. Bitmiş saldırıya karşı meşru savunma olmaz. Saldırıyı insan yapacak. Köpek kendi başına saldırıyorsa zorunluluk hâlidir. Saldırı her türlü hakka yönelik olabilir, malvarlığı dâhil. Kendine de başkasına da yönelik olabilir. Yani üçüncü kişi lehine meşru savunma mümkündür.",
+   "Akıl hastasının, çocuğun veya diplomatın saldırısına karşı meşru savunma olur mu? Olur. Saldırının haksız olması yeter, saldıranın cezalandırılabilir olması gerekmez.",
+   "Savunma. Zorunlu olacak. Orantılı olacak. Saldırana yapılacak. Kaçma yükümlülüğü yoktur. Bu, zorunluluk hâlinden en önemli fark. Orada kaçabiliyorsan kaçman gerekir. Kullanılan araçların aynı olması da şart değildir.",
+   "Haksız tahrik altında saldırana karşı meşru savunma yapılabilir. Meşru savunma yapana karşı ise meşru savunma olmaz. Saldırıyı bilerek kışkırtan, yani planlayan kişi yararlanamaz.",
+   "Meşru savunmada verilecek karar beraattir. Fiil hukuka uygundur. Saldırı bittikten sonra öfkeyle karşılık verirse artık haksız tahrik konuşulur.",
+   "Sınırın aşılması. Kasten aşılırsa ceza indirilmez, koşulları varsa haksız tahrik düşünülür. Taksirle aşılırsa ve suçun taksirli hâli varsa, taksirli suçun cezası indirilerek verilir. Taksirli hâli yoksa ceza verilmez. Meşru savunmada mazur görülebilecek heyecan, korku veya telaşla aşılırsa hiç ceza verilmez. Bu son hüküm yalnızca meşru savunmaya özgüdür.",
+   "Kanun hükmünün yerine getirilmesi. İcra memurunun haczi, suçüstünde yakalama. Kanun hükmü burada geniş anlaşılır, yönetmelik ve mahkeme kararı da girer.",
+   "Sözde suç. Kişi suç işlediğini sanır ama fiil kanunda suç değildir. Düşmanının sanıp kendi arabasını parçalamak gibi. Ceza verilmez."
+  ],
+  "tes": [
+   "Şimdi çıkmış soru tekrarı. Gönüllü vazgeçme 7, teşebbüsün genel şartları 6, işlenemez suç 3 kez çıktı.",
+   "Teşebbüsün dört şartı. Kasıtlı bir suç olacak. Doğrudan doğruya icraya başlanacak. Hareketler elverişli olacak. Suç, failin elinde olmayan nedenlerle tamamlanamayacak. Sonuç, tamamlanmış suçun cezasının indirilmesi. İndirimin ölçüsü, meydana gelen zarar veya tehlikenin ağırlığı. Eksik ve tam teşebbüs ayrımı bugünkü kanunda yok. Taksirli suça teşebbüs olmaz. Kitaba göre olası kast da teşebbüse elverişli değildir.",
+   "Gönüllü vazgeçme. Fail kendi iradesiyle vazgeçer ya da neticeyi kendi çabasıyla önler. Teşebbüsten ceza verilmez. Ama o ana kadar tamamlanan kısım bir suç oluşturuyorsa yalnızca o suçtan ceza verilir. Hırsız eve girdi, vazgeçip çıktı. Hırsızlığa teşebbüsten ceza yok, konut dokunulmazlığının ihlalinden ceza var. Öldürmek için vurdu, pişman olup hastaneye götürdü ve mağdur kurtuldu. Öldürmeye teşebbüsten ceza yok, kasten yaralamadan ceza var. Mağdur hastanede ölürse? Netice önlenemedi, kasten öldürmeden tam ceza.",
+   "Polisin sesi, bekçinin düdüğü veya köpeğin havlaması üzerine vazgeçen yararlanamaz. İcra hareketleri bittikten sonra da vazgeçmek mümkündür. Suç tamamlandıktan sonra mümkün değildir.",
+   "İşlenemez suç. Hareket baştan elverişsizse ceza yok, güvenlik tedbiri de yok. Cesede ateş etmek. Zehir sanıp tebeşir tozu vermek. Ama az miktarda zehir vermek yetersizliktir ve teşebbüsten ceza verilir. Elini boş cebe sokan yankesici de, para öteki cepteyse hırsızlığa teşebbüsten cezalandırılır."
+  ],
+  "ist": [
+   "Şimdi çıkmış soru tekrarı. Faillik 13, azmettirme 11 kez çıktı.",
+   "Müşterek faillik. Failler suçun işlenişi üzerinde ortak hâkimiyet kurar. Biri kolundan tutar, öteki bıçaklar. İkisi de faildir.",
+   "Dolaylı faillik. Başkasını araç olarak kullanır. Araç olan kişi çoğu zaman suç işlediğinin farkında değildir ve ona ceza verilmez. Kusur yeteneği olmayanı, yani 12 yaşından küçüğü veya akıl hastasını araç olarak kullananın cezası artırılır.",
+   "Azmettirme. Suç işlemeyi hiç düşünmeyen kişiye karar verdirir. Azmettiren, işlenen suçun cezasıyla cezalandırılır. Üstsoy ve altsoy ilişkisinden doğan nüfuzu kullanırsa cezası artar. Çocuğu azmettirirse yine artar ve bunda üstsoy altsoy ilişkisi aranmaz. Azmettirenin kim olduğunu ortaya çıkaran suç ortağının cezası indirilebilir.",
+   "Merdiveni unutma. Hiç düşünmüyorsa azmettirme. Düşünüyor ama karar vermemişse teşvik. Karar vermişse kararı kuvvetlendirme. Teşvik ve kuvvetlendirme yardım etmedir ve ceza indirilir.",
+   "Yardım etme. Manevi olanlar teşvik, kararı kuvvetlendirme, sonradan yardım vaadi ve yol göstermedir. Maddi olanlar araç sağlama ile icrayı kolaylaştırmadır. Vaat suçtan önce yapılmalıdır, yerine getirilmemesi sorumluluğu kaldırmaz.",
+   "İştirak kastı. Taksirle iştirak olmaz. Önceden anlaşma şart değildir. Suç bittikten sonra iştirak olmaz, o zaman suçluyu kayırma gündeme gelir.",
+   "Bir suçun işlenmesi şartı. Fail icraya hiç başlamazsa azmettirene de ceza yok. Fail icraya başlayıp gönüllü vazgeçerse faile teşebbüsten ceza verilmez ama azmettiren teşebbüsten sorumlu olur.",
+   "Çok failli suça da iştirak mümkündür. Rüşvete aracılık eden üçüncü kişi iştirak etmiş olur.",
+   "İştirakte gönüllü vazgeçme. Yalnızca vazgeçen yararlanır. Suçu önlemesi şart değil, bütün gayretini göstermesi yeter. Gözcü polise zamanında haber verirse yararlanır. Haber vermeden giderse yararlanamaz.",
+   "Özgü suç. Kamu görevlisi olmayan kişi zimmete müşterek fail olamaz, ancak azmettiren veya yardım eden olur. İstisna işkence. Orada kamu görevlisi olmayan da kamu görevlisi gibi cezalandırılır."
+  ],
+  "ict": [
+   "Şimdi çıkmış soru tekrarı. Zincirleme suç 11 kez çıktı.",
+   "Birinci şekil. Aynı suç, aynı mağdur, değişik zamanlar, bir suç işleme kararı. Market çalışanı kasadan her gün biraz para alır. Tek ceza verilir, ceza artırılır. İkinci şekil. Aynı suç, birden çok kişiye karşı, tek fiille. Bir kurula topluca hakaret gibi. Yine tek ceza, artırılarak.",
+   "Uygulanmayan dört suç. Kasten öldürme. Kasten yaralama. İşkence. Yağma. Bir daha. Öldürme, yaralama, işkence, yağma. Bunlarda her biri için ayrı ceza verilir.",
+   "Tuzak. Zaman aralığı çok kısaysa zaten tek fiil vardır. Komşunun kömür torbalarını aynı anda birer birer taşımak zincirleme değil, tek hırsızlıktır. Zamanaşımı ve yetki son suça göre belirlenir.",
+   "Fikri içtima, 7 kez. Tek fiil, farklı suçlar. En ağır cezayı gerektiren suçtan ceza verilir. Zincirleme ile farkı burada. Zincirlemede suçlar aynıdır, fikri içtimada farklıdır.",
+   "Gerçek içtima, 6 kez. Kural budur. Kaç fiil varsa o kadar suç, kaç suç varsa o kadar ceza. Ruhsatsız silah alıp onunla adam öldüren, iki suçtan ayrı ayrı cezalandırılır. Otomobilin camını kırıp çantayı alan, hem mala zarar vermeden hem hırsızlıktan cezalandırılır.",
+   "Bileşik suç, 6 kez. Biri diğerinin unsuru veya ağırlaştırıcı nedenidir ve tek fiil sayılır. En temiz örneği yağma. Cebir veya tehdit artı hırsızlık. Faile yalnızca yağmadan ceza verilir. Bileşik gibi görünüp olmayanları da bil. Bina içinde hırsızlıkta konut dokunulmazlığının ihlalinden ayrıca ceza verilir. Bir suçu gizlemek için adam öldürende iki ayrı ceza vardır."
+  ],
+  "cez": [
+   "Şimdi çıkmış soru tekrarı. Erteleme 12, seçenek yaptırımlar 9 kez çıktı.",
+   "Erteleme. Sınır 2 yıl veya daha az hapis. Fiili işlediği sırada 18 yaşını doldurmamış veya 65 yaşını bitirmiş olanlarda 3 yıl. Kişi daha önce kasıtlı bir suçtan 3 aydan fazla hapse mahkûm olmamış olacak. Mahkemede tekrar suç işlemeyeceği kanaati oluşacak. Zararın giderilmesi zorunlu değil, mahkeme isterse koşul yapar.",
+   "Denetim süresi en az 1, en çok 3 yıldır ve mahkûm olunan cezadan az olamaz. Süre iyi hâlli geçerse ceza infaz edilmiş sayılır. Dikkat, mahkûmiyet ortadan kalkmaz. Adli para cezası, güvenlik tedbiri ve seçenek yaptırım ertelenemez. Yalnızca hapis ertelenir.",
+   "Seçenek yaptırımlar. Kısa süreli hapis için uygulanır, yani 1 yıl veya daha az. Kural olarak hâkimin takdirindedir. Üç hâlde zorunludur, ama kişinin daha önce hapse mahkûm edilmemiş olması şartıyla. Ceza 30 gün veya daha az ise. Fail suç tarihinde 18 yaşını doldurmamışsa. Fail 65 yaşını bitirmişse.",
+   "Kanun hapis ile adli para cezasını seçenek olarak öngörmüş ve hâkim hapsi seçmişse, bu hapis artık adli para cezasına çevrilemez. Taksirli suçta ceza uzun süreli olsa bile adli para cezasına çevrilebilir. Bilinçli taksirde bu olmaz. Çevirmeden sonra asıl mahkûmiyet, çevrilen adli para cezası veya tedbirdir.",
+   "Cezanın belirlenmesi. Sırayı say. Olası kast veya bilinçli taksir. Ağırlaştıran nitelikli hâller. Hafifleten nitelikli hâller. Teşebbüs. İştirak. Zincirleme suç. Haksız tahrik. Yaş küçüklüğü. Akıl hastalığı. İndirim gerektiren şahsi sebepler. En son takdiri indirim.",
+   "Adli para cezası. En az 5, aksine hüküm yoksa en çok 730 gün. Bir gün karşılığı 100 ile 500 lira arası. Mehil 1 yılı geçemez. Taksit süresi 2 yılı geçemez, taksit sayısı 4 ten az olamaz.",
+   "Koşullu salıverilme. Ağırlaştırılmış müebbette 30 yıl, müebbette 24 yıl, süreli hapiste kural olarak cezanın yarısı."
+  ],
+  "guv": [
+   "Şimdi çıkmış soru tekrarı. Tekerrür 15 kez çıktı. Ceza genelin en garanti sorularından.",
+   "Tekerrür için önceki cezanın kesinleşmiş olması yeter. İnfaz edilmiş olması gerekmez. Bu tek cümle defalarca soruldu.",
+   "Tekerrür cezayı artırır mı? Hayır. Cezayı değil, infaz rejimini ağırlaştırır.",
+   "Ne zaman uygulanmaz? Kasıtlı suç ile taksirli suç arasında uygulanmaz. Sırf askerî suç ile genel suç arasında uygulanmaz. Fiili işlediği sırada 18 yaşını doldurmamış olanın işlediği suç bakımından uygulanmaz. Suçların aynı türden olması gerekmez.",
+   "Süreler. Önceki ceza 5 yıldan fazla hapis ise infazdan itibaren 5 yıl. 5 yıl veya daha az hapis ya da adli para cezası ise infazdan itibaren 3 yıl.",
+   "Sonuçları. Sonraki suçta hapis ile adli para cezası seçimlikse hapis verilir. İnfazdan sonra en az 1 yıl denetimli serbestlik uygulanır. Koşullu salıverilmede süreli hapsin üçte ikisi, müebbette 33 yıl, ağırlaştırılmış müebbette 39 yıl geçirilir.",
+   "Neler tekerrüre esas olur? Özel affa uğrayan, ceza zamanaşımına uğrayan ve ertelenen mahkûmiyet esas olur. Genel affa uğrayan esas olmaz. Yabancı mahkeme hükmü kural olarak esas olmaz.",
+   "Müsadere, 6 kez. Kasıtlı suçta kullanılan, suça tahsis edilen veya suçtan meydana gelen eşya müsadere edilir. İyiniyetli üçüncü kişiye ait olmamalı. Genel af, önödeme, sanığın ölümü ve hükmün açıklanmasının geri bırakılması müsadereye engel değildir. Teşebbüs de engel değildir.",
+   "Hak yoksunluğu. Kasten işlenen suçtan hapis cezasına mahkûmiyetin kanuni sonucudur. Kamu görevi, seçme ve seçilme, velayet ve vesayet, tüzel kişi yöneticiliği, izne tabi meslek icrası.",
+   "Tüzel kişiler. İki tedbir vardır. İznin iptali ve müsadere. Yalnızca özel hukuk tüzel kişilerine uygulanır. İznin iptali için iznin verdiği yetkinin kötüye kullanılması ve suçun tüzel kişi yararına işlenmesi gerekir."
+  ],
+  "dus": [
+   "Şimdi çıkmış soru tekrarı. Dava zamanaşımı 15 kez çıktı.",
+   "Süreleri baştan sona. Ağırlaştırılmış müebbet 30 yıl. Müebbet 25 yıl. 20 yıldan aşağı olmayan hapis 20 yıl. 5 yıldan fazla ve 20 yıldan az hapis 15 yıl. 5 yıldan fazla olmayan hapis veya adli para cezası 8 yıl. Say bakalım. 30, 25, 20, 15, 8.",
+   "Yaş. 12 ile 15 arasında yarısı. 15 ile 18 arasında üçte ikisi.",
+   "Başlangıç. Tamamlanmış suçta suçun işlendiği gün. Teşebbüste son hareketin yapıldığı gün. Kesintisiz suçta kesintinin gerçekleştiği gün. Zincirleme suçta son suçun işlendiği gün. Çocuğa karşı üstsoyunun veya üzerinde nüfuzu olanın işlediği suçta, çocuğun 18 yaşını bitirdiği gün.",
+   "Durma ve kesilme. Durmada süre kaldığı yerden devam eder. İzin veya karar beklenmesi, bekletici sorun ve kaçaklık kararı durdurur. Kesilmede süre baştan başlar. Savcı huzurunda ifade alınması, sorguya çekilme, tutuklama kararı, iddianame düzenlenmesi ve sanıkların bir kısmı hakkında da olsa mahkûmiyet kararı keser. Kesilmede süre en fazla yarısı kadar uzar. 8 yıllık süre en çok 12 yıl olur.",
+   "Sanık zamanaşımından vazgeçebilir mi? Hayır. Kendiliğinden uygulanır. Soykırım, insanlığa karşı suçlar ve işkencede zamanaşımı işlemez.",
+   "Af, 8 kez çıktı. Genel af davayı düşürür, cezayı bütün neticeleriyle kaldırır, tekerrüre esas olmaz. Özel af davayı düşürmez, yalnızca infazı ilgilendirir, hak yoksunlukları sürer ve tekerrüre esas olur. İkisini de Meclis, üye tam sayısının beşte üç çoğunluğuyla çıkarır.",
+   "Ölüm. Şüpheli ölürse kovuşturmaya yer olmadığı kararı. Sanık ölürse dava düşer ama müsadere için davaya devam edilebilir. Hükümlü ölürse hapis ve ödenmemiş adli para cezası ortadan kalkar. Müsadere ve yargılama giderlerine ilişkin, önceden kesinleşmiş hüküm ise infaz edilir."
+  ],
+  "ono": [
+   "Şimdi çıkmış soru tekrarı. Şikâyet ve şikâyetten vazgeçme 7 kez çıktı.",
+   "Şikâyet süresi 6 ay. Hak düşürücüdür. Fiilin ve failin öğrenildiği günden başlar. Hakarette her hâlde fiilden itibaren 2 yılı geçemez. Hak sahiplerinden birinin süreyi kaçırması diğerlerinin hakkını düşürmez.",
+   "Şikâyet bölünemez. Suç ortaklarından bir kısmını şikâyet edip bir kısmını dışarıda bırakamazsın. Vazgeçme de böyledir. İştirakte biri hakkındaki vazgeçme diğerlerini de kapsar.",
+   "Vazgeçme hükmün kesinleşmesinden önce yapılmalı. Kesinleşmeden sonraki vazgeçme infaza engel olmaz. Vazgeçme, kabul etmeyen sanığı etkilemez. Yani iki taraflı bir işlemdir. Vazgeçen, şahsi haklarından da vazgeçtiğini ayrıca açıklarsa hukuk mahkemesinde de dava açamaz.",
+   "Uzlaştırma, 5 kez. Şikâyete bağlı suçlarda uygulanır. Cinsel dokunulmazlığa karşı suçlar, ısrarlı takip ve hakaret hariç. Şikâyete bağlı olmasa da kapsamda olanlar arasında taksirle yaralama, tehdidin birinci fıkrası, konut dokunulmazlığının ihlali, basit hırsızlık, güveni kötüye kullanma ve basit dolandırıcılık var. Uzlaştırma kapsamındaki suç, kapsam dışı bir suçla birlikte aynı mağdura karşı işlenirse uzlaştırma uygulanmaz.",
+   "Önödeme, 4 kez. Yalnız adli para cezasını gerektiren veya hapis cezasının üst sınırı 6 ayı aşmayan suçlarda uygulanır. Uzlaştırma kapsamındaki suçta uygulanmaz. Hakaret artık önödemeye tabidir, kamu görevlisine görevinden dolayı hakaret hariç. Savcının bildiriminden itibaren ödeme süresi 10 gündür. Ödenirse dava açılmaz. Dava açılmışsa düşer. Sayılan özel suçlar 5 yıl içinde tekrarlanırsa aynı suçtan yeniden önödeme uygulanmaz."
+  ],
+  "kab": [
+   "Şimdi çıkmış soru tekrarı. Kabahatler son dönemde birkaç sınavda birden çıktı ve soru hep suçla farkından geliyor.",
+   "Kabahat nedir? Karşılığında idari yaptırım uygulanan haksızlık.",
+   "Kanunilik. Suç yalnızca kanunla konur. Kabahatte ise kanun çerçeveyi çizer, içeriği idarenin genel ve düzenleyici işlemiyle doldurulabilir. Ama yaptırımın türü, süresi ve miktarı ikisinde de ancak kanunla belirlenir.",
+   "Kusur. Suçta kural kasttır, taksir istisnadır. Kabahat ise kanunda aksi yazmıyorsa hem kasten hem taksirle işlenebilir.",
+   "Yaş. 15 yaşını doldurmamış çocuğa idari para cezası verilemez.",
+   "Teşebbüs. Kabahate teşebbüs kural olarak cezalandırılmaz. İlgili kanun ayrıca öngörürse cezalandırılır.",
+   "Amaç. Toplum düzenini, genel ahlakı, genel sağlığı, çevreyi ve ekonomik düzeni korumak. Genel ahlak ve ekonomik düzen yalnızca Kabahatler Kanununda geçer, Ceza Kanununun amaç maddesinde yoktur."
+  ]
+ }
+}
