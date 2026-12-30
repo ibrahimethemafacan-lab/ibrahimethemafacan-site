@@ -138,7 +138,8 @@
     "saat": "10:00",
     "baslik": "İşsizlik oranı (Kasım)",
     "etiket": "Türkiye",
-    "not": "Önceki: %8,3"
+    "not": "Önceki: %8,3",
+    "sonuc": "İşsizlik oranı 0,9 puan artışla %9,3'e çıktı (Ekim %8,4'e revize); 2023 yazından bu yana en yüksek seviye."
   },
   {
     "tarih": "2026-12-31",
