@@ -251,3 +251,21 @@ Deneme: `python3 scripts/bekci.py --yerel --simdi "2027-01-08 09:00"`. Tatiller 
 ## Krediler sekmesi (`araclar/makro.html#krediler`) — otomatik
 Veri: `veriler/krediler.json` (son 130 hafta; faizler TP.KTF10/11/12/17, takip oranı = takipteki/(canlı+takipteki), TP.HPBITABLO6.*).
 `scripts/krediler_json.py` TCMB haftalık iş akışının içinde her perşembe çalışır; Bekçi izler. Elle yapılacak bir şey yok.
+
+## Şirketler ve Sektörler (hisseler/sektorler/)
+
+Bölüm: `index.html` (ana sayfa), `makro/`, `cimento/`, `gida/`, `elektrik/`, `bankacilik/`, `otomotiv/`, `havayolu/`, `sigorta/`, `gyo/`. Sayfalar elle düzenlenir; üretici betik yoktur. Şirket kartları ilgili sektör sayfasında `<article class="sk" id="s-KOD">` olarak durur.
+
+**İçerik kuralları**
+- Hedef fiyat, öneri, tahmin, çarpan ve değerleme yok. Aracı kurum adı ve raporu anılmaz. Şirketin kendi hedefi ancak "şirketin hedefi" diye yazılır.
+- Rakam birincil kaynaktan alınır (kurumun ya da derneğin sitesi, KAP, EVDS); basın yalnız sağlama içindir. Teyit edilemeyen rakam yazılmaz, eskisi dönemiyle birlikte kalır. "Teyit bekliyor" gibi etiket konmaz.
+- Kaynak satırında yalnız kurum adı bulunur. Cümleler sade Türkçe ve kendi cümlemizdir.
+- Depo herkese açıktır: ham not, rapor metni, kaynak defteri eklenmez.
+
+**Bir göstergeyi güncellerken**
+1. Panodaki kartı (`<div class="card">`): dönem, değer, yön etiketi, açıklama. Mini grafik (`<svg>` polyline) varsa en eski noktayı at, yenisini ekle, noktaları yeniden ölçekle.
+2. Aynı rakam sayfada başka nerede geçiyorsa (pano özeti, "Küresel resim", şirket kartlarındaki "neyi izlemeli" maddeleri, makro sayfası) `grep` ile bul ve hepsini birlikte değiştir. Özet cümlesinin yönü hâlâ doğru mu oku.
+3. Sayfadaki ilk "Son güncelleme" tarihini, ana sayfada o sektör kutusundaki tarihi değiştir. Sayfanın "Son değişenler" listesine ve ana sayfadaki `ul.dgs` listesine en üste tek cümle ekle; ana sayfada en fazla 8 satır kalsın.
+4. Sağlama: yeni değer öncekinden olağandışı sapıyorsa ikinci kaynağa bak; açıklanamıyorsa yazma. Aylık değer ile yılbaşından bugüne değeri karıştırma, dönem adını yaz.
+
+**Bitiş:** `python3 scripts/seo.py`; Playwright ile 390 ve 1100 pikselde değişen sayfalar ve ana sayfa (sayfa hatası yok, yatay taşma yok, `#s-KOD` kartı ve `details` açılıyor, `#ara` çalışıyor); commit, push, yayın kontrolü.
