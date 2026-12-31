@@ -146,14 +146,16 @@
     "saat": "10:00",
     "baslik": "Dış ticaret dengesi (Kasım)",
     "etiket": "Türkiye",
-    "not": "Beklenti: 10,4 milyar $ açık"
+    "not": "Beklenti: 10,4 milyar $ açık",
+    "sonuc": "Açık beklentiye paralel 10,4 milyar $ oldu, yıllık %30,1 büyüdü; ihracat %9,1, ithalat %14,6 arttı."
   },
   {
     "tarih": "2026-12-31",
     "saat": "14:30",
     "baslik": "Haftalık TCMB verileri: yabancı işlemleri ve rezervler",
     "etiket": "Türkiye",
-    "url": "/araclar/makro.html#haftalik"
+    "url": "/araclar/makro.html#haftalik",
+    "sonuc": "Yabancılar 247 milyon $'lık hisse, 46 milyon $'lık DİBS aldı; brüt rezerv 146,4 milyar $'a yükseldi."
   },
   {
     "tarih": "2027-01-01",
