@@ -189,6 +189,11 @@ def main():
             if satis: q = -q
             if any(z[0] == d and z[1] == kisi and abs(z[2] - q) < 1 for z in rec['x']):
                 atlanan.append((y, 'zaten var')); continue
+            # sık görülen iki hata: TL tutarının adet diye yazılması, düzeltilen bildirimin iki kez sayılması
+            if q / c > 0.01:
+                print('UYARI eki oku (TL tutarı mı, pay adedi mi; virman ya da grup içi devir mi):', s, d, kisi, round(q))
+            if any(z[1] == kisi and abs(int(z[0][8:]) - int(d[8:])) <= 3 and z[0][:7] == d[:7] and (z[0] == d or abs(z[2] - q) < 1) for z in rec['x']):
+                print('UYARI aynı kişinin yakın tarihli kaydı var, düzeltme ya da tekrar bildirimi olabilir:', s, d, kisi, round(q))
             rec['x'].append([d, kisi, round(q), round(p, 4), round(p, 4)])
             rec['x'].sort(key=lambda z: (z[0], z[1]), reverse=True)
             hesap_t(rec, c); eklenen.append(('ortak', s, d, kisi, round(q), round(p, 4)))

@@ -188,6 +188,10 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 - Rüçhan hakkı alımları (Şekerbank vakfı, 30 Ekim 2026: 0,91 TL'den 7 milyon rüçhan): hisse alımı değildir.
 - Ekte "virman" ya da "devir" yazan alımlar (BİM, 19 Ekim 2026: Naspak'ın aile içinden devraldığı 4 milyon pay). Büyük ve tek fiyatlı ortak alımında eki mutlaka oku.
 - Kardemir: bildirim üç kodla (KRDMA, KRDMB, KRDMD) gelir; payın hangi gruptan olduğunu bildirimden oku ve o koda yaz. Fiyatsız gelen Matriks kaydı atlanmasın, eki oku.
+- Grup içi devirler: AYCES (Yaşar Holding'in grup şirketlerine satışı), CELHA (Aslan Lena'nın ortaklarına virmanı), KRPLS (Korozo Ambalaj'ın bağlı ortaklığına virmanı; satış da yazılmaz).
+- Kişi adıyla gelen fon bildirimi: MAVI (Gökhan Muhtaranlar imzası, alıcı Macar HOLD fonları).
+- **Adet yerine TL tutarı**: veri akışı bazı bildirimlerde işlem bedelini adet sanıyor (BLUME, TKFEN, KMPUR, BEGYO örnekleri). Adedi ekteki tablonun "net nominal" sütunundan al; adet o günkü işlem hacmini aşıyorsa kesin yanlıştır.
+- **Düzeltme ve tekrar bildirimleri**: ekte "Düzeltme mi? EVET" yazıyorsa eski kaydı sil (BALSU 29 Eylül, GENIL 30 Ekim, OZKGY 29 Eylül). Önceki günleri de listeleyen bildirimde yalnız yeni günü ekle (SSAAT).
 - Emin olmadığın kayıt: ekleme, özet mesajında kullanıcıya sor.
 
 **Sermaye artırımı**
