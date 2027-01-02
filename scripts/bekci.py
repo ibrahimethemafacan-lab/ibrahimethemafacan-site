@@ -51,7 +51,7 @@ def yaz(d):
 def tatiller():
     """Gündem takvimindeki 'Borsa İstanbul kapalı' günleri"""
     try:
-        return {x['tarih'] for x in oku('gundem/takvim.json') if 'kapalı' in x['baslik'].lower() and 'borsa istanbul' in x['baslik'].lower()}
+        return {x['tarih'] for x in oku('gundem/takvim.json') if 'kapalı' in x['baslik'] and 'Borsa İstanbul' in x['baslik']}
     except Exception:
         return set()
 

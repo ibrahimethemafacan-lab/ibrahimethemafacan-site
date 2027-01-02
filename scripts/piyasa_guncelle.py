@@ -7,6 +7,7 @@ kapanis.json örneği (hepsi gün sonu kapanışı; Matriks kodları):
 {
   "tarih": "13 Kasım 2026",
   "GLDGR": 6563.27, "XAGTRY": 2605.11, "USDTRY": 50.149, "XU100": 11482.6, "XU030": 14290.2,
+  "XU100_GETIRI": 23544.66, "XU030_GETIRI": 30094.8,   # BIST getiri endeksleri; verilmezse fiyat endeksiyle taşınır (ForInvest XU100_CFNNTLTL, XU030_CFNNTLTL)
   "NDX": 26989.99, "BTC": 75882,
   "SPX500": 7381.27, "DJIC": 51285.73, "DAX": 25820.36, "UKX": 10673.94, "PX1": 8139.0,
   "NIKX": 57434.77, "KOSPI": 5059.69, "SHCOMP": 3649.18, "XAUUSD": 4070.73, "XAGUSD": 51.95,
@@ -80,12 +81,18 @@ def main():
         for c in W['fx']:
             W['fx'][c][1] = SK[FXK[c]]
     U = K['USDTRY']; y0 = G['y0']
+    # Getiri endeksi verilmediyse (ForInvest erişimi yoksa) son bilinen değer fiyat endeksiyle taşınır:
+    # aradaki temettüler eksik kalır, gerçek değer verilen ilk çalıştırmada kendiliğinden düzelir.
+    for e in ('XU100', 'XU030'):
+        if e + '_GETIRI' not in K:
+            K[e + '_GETIRI'] = round(B['son_kapanis'][e + '_GETIRI'] * K[e] / B['son_kapanis'][e], 2)
+            print('UYARI: %s_GETIRI verilmedi; son değer fiyat endeksiyle taşındı: %s' % (e, K[e + '_GETIRI']))
 
     # ---- getiriler.html ----
     ratios = {
         'altin': K['GLDGR'] / y0['GLDGR'], 'gumus': K['XAGTRY'] / y0['XAGTRY'], 'usd': U / y0['USDTRY'],
         'ndx': K['NDX'] * U / (y0['NDX'] * y0['USDTRY']), 'btc': K['BTC'] * U / (y0['BTC'] * y0['USDTRY']),
-        'bist': G['temettu']['bist'] * K['XU100'] / y0['XU100'], 'bist30': G['temettu']['bist30'] * K['XU030'] / y0['XU030'],
+        'bist': K['XU100_GETIRI'] / y0['XU100_GETIRI'], 'bist30': K['XU030_GETIRI'] / y0['XU030_GETIRI'],
         'mevduat': 1 + G['mevduat_ytd'] / 100, 'tufe': G['tufe_ratio'],
     }
     ytd = {}; cum = {}

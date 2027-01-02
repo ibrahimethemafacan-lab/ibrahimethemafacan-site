@@ -26,6 +26,8 @@ Dünya sekmesinde Bitcoin ve Ethereum da var: kapanis.json içinde `BTC` ve `ETH
 1. Kapanışları çek (Matriks `historicalData`, interval daily, rawBars true, o günün tarihi):
    GLDGR, XAGTRY, USDTRY, XU100, XU030, NDX, SPX500, DJIC, DAX, UKX, PX1, NIKX, KOSPI, SHCOMP, XAUUSD, XAGUSD, BRENT, DXY,
    USTBOND10Y, EURUSD, GBPUSD, USDJPY, USDKRW, USDCNY (USDCNY günlük bazen boş → son dolu günü al).
+   **BIST getiri endeksleri:** `XU100_GETIRI` ve `XU030_GETIRI` = ForInvest `historicalData` codes ["XU100_CFNNTLTL","XU030_CFNNTLTL"], period 1440, o günün kapanışı. ForInvest bağlı değilse verme: betik son değeri fiyat endeksiyle taşır (temettü eksik kalır), özette belirt.
+   Getiriler sayfasındaki temettü dahil BIST satırları bunlarla hesaplanır (2 Ocak 2027'den beri; eski temettü çarpanı kaldırıldı). Yıl devrinde bu ikisinin de tabanı (`y0`) yenilenir.
    BTC: Fintables `SELECT zaman_utc,kapanis FROM mumlar_gunluk_gh WHERE kod='BTCUSDT' AND zaman_utc>=TIMESTAMP '<tarih-3gün>' ORDER BY zaman_utc`;
    İstanbul günü D'nin kapanışı = zaman_utc (D-1) 21:00 satırı.
    52 hafta zirvesi grafiği (`"zirve"` anahtarı): Matriks `foreignMarkets` marketType=snapshot, symbols 10'ar

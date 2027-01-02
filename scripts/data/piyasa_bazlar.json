@@ -1,9 +1,9 @@
 {
  "_not": "Getiriler ve Dünya piyasaları hesaplarının sabitleri. piyasa_guncelle.py okur ve günceller.",
  "son_tarih": "31 Aralık 2026",
- "og_v": 40,
+ "og_v": 41,
  "getiriler": {
-  "_not": "2025 sonu kapanışları (ytd tabanı) ve 2018 başından 2025 sonuna kümülatif getiri (%). bist/bist30: 2026 temettü düzeltme çarpanı ayrıca.",
+  "_not": "2025 sonu kapanışları (ytd tabanı) ve 2018 başından 2025 sonuna kümülatif getiri (%). BIST satırları temettü dahil getiri endeksiyle (XU100_GETIRI, XU030_GETIRI) hesaplanır.",
   "y0": {
    "GLDGR": 5951.91895,
    "XAGTRY": 3050.12573,
@@ -11,7 +11,9 @@
    "NDX": 25249.84961,
    "BTC": 88258.12,
    "XU100": 11165.44043,
-   "XU030": 13960.88965
+   "XU030": 13960.88965,
+   "XU100_GETIRI": 22166.66,
+   "XU030_GETIRI": 24224.97
   },
   "c25": {
    "altin": 3648,
@@ -23,10 +25,6 @@
    "bist": 1119,
    "bist30": 975.3,
    "tufe": 973.2
-  },
-  "temettu": {
-   "bist": 1.006,
-   "bist30": 1.16
   },
   "mevduat_ytd": 54.6,
   "tufe_ratio": 1.28937,
@@ -220,6 +218,8 @@
   "GBPUSD": 1.2673,
   "USDJPY": 162.986,
   "USDKRW": 1330.93,
-  "USDCNY": 6.6688
+  "USDCNY": 6.6688,
+  "XU100_GETIRI": 23544.66,
+  "XU030_GETIRI": 30094.8
  }
 }
