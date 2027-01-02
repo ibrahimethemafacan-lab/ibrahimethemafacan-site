@@ -185,6 +185,7 @@ Sayfa: `hisseler/geri-alimlar.html`, veri: `hisseler/geri-alim.json`. Sayfanın 
 - Fonların pay sahipliği oran bildirimleri (i-SPK.15.2, %3-%5 eşiği): işlem değil, durum bildirimi.
 - Ortaklar arası devirler: aynı gün aynı fiyattan bir ortağın sattığını öbürünün alması (BINHO örneği). Şirketin geri alınmış payını aynı gün ortağına satması da böyle (FRIGO, 3 Eylül 2026): ekleme, özet mesajında belirt.
 - Tabloda alımı OLMAYAN kişilerin satışları, fiyatı olmayan alım bildirimleri, program açılış/kapanış duyuruları (işlem içermez).
+- Rüçhan hakkı alımları (Şekerbank vakfı, 30 Ekim 2026: 0,91 TL'den 7 milyon rüçhan): hisse alımı değildir.
 - Ekte "virman" ya da "devir" yazan alımlar (BİM, 19 Ekim 2026: Naspak'ın aile içinden devraldığı 4 milyon pay). Büyük ve tek fiyatlı ortak alımında eki mutlaka oku.
 - Kardemir: bildirim üç kodla (KRDMA, KRDMB, KRDMD) gelir; payın hangi gruptan olduğunu bildirimden oku ve o koda yaz. Fiyatsız gelen Matriks kaydı atlanmasın, eki oku.
 - Emin olmadığın kayıt: ekleme, özet mesajında kullanıcıya sor.
